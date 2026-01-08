@@ -1,5 +1,8 @@
 [Home](https://github.com/southoz/ArkOS-G80CA-MB/wiki)
 
+
+The Below Guides are for ArkOS-G80CA and need to be updated
+
 ### Guides
 
 * [Firmware Installation](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Firmware-Installation)
