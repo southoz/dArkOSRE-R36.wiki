@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Welcome to the ArkOS-G80CA-MB wiki!
 
 ## Firmware
@@ -40,3 +41,6 @@ Most users rely on the **on-screen percentage** (Settings → Show Battery → I
 * I used the wrong DTB, and now my screen has fuzzy lines around the border! - Power off, remove the battery, wait 10 minutes, then try with the correct DTB.
 * I don't like the grey overlay or shaders used on handhelds! - See the guide [here](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Disable-Overlays)
 
+=======
+Welcome to the dArkOS-G80CA-SE wiki!
+>>>>>>> 6a4d9fa479c9d3ff158ca25b317a5e65bb63d291
