@@ -19,8 +19,8 @@ The device's LED is fully managed by dArkOS Battery LED services.
 | Color     | Status                  |
 |-----------|-------------------------|
 | **Blue**  | Normal operation (battery ≥20%) |
-| **Red** (blinking) | Low battery warning (<20%, or critically low voltage) |
-| **Red/Pink** | Charging (plugged in) |
+| **Violet** & **Red** (blinking) | Low battery warning (<20%, or critically low voltage) |
+| **Pink** & **Blue** (blinking) | Charging (plugged in) |
 
 ## 📥 Installation & Updates
 - **Fresh Install**: [Firmware Installation Guide](https://github.com/southoz/dArkOS-G80CA-SE/wiki/Firmware-Installation)
