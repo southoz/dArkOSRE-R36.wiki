@@ -1,3 +1,12 @@
+## ⚠️ Important Installation Warnings
+
+Before flashing — **very important** to avoid bricking or failed installs:
+
+- **Do NOT** have the charger plugged in during the whole flashing & first-boot process
+- **Remove the Second SD Card** if installed and wait until the installation is complete before re-inserting.
+- The ArkOS Wiki recommends **avoiding Balena Etcher** for this device (many users report failures)
+- If you use the **Second SD Card**, follow the instructions below.
+
 ## Step-by-Step Installation
 
 1. Download the latest image from:  
@@ -29,6 +38,7 @@
 You can use a second SD card (SD2) to store your games (ROMs), BIOS files, and extra data. This keeps your main OS card (with themes and settings) uncluttered. However, on G80CA devices, there can sometimes be boot issues like missing themes if the cards aren't set up right. To avoid this, give your second SD card a unique name (label) like "ROMS2" – don't use "EASYROMS" like the main card.
 
 #### Step 1: Prepare Your Second SD Card on Your Computer
+
 - **Get a Good SD Card**: Use a high-quality one (e.g., SanDisk or Samsung, 64GB+). Insert it into your computer.
 - **Format It** (This erases everything on the card – back up first!):
   - **Windows**: 
@@ -48,6 +58,7 @@ You can use a second SD card (SD2) to store your games (ROMs), BIOS files, and e
     - Click Erase.
 
 #### Step 2: Switch to the Second SD Card on Your Device
+
 - Power off your G80CA completely.
 - Insert the prepared second SD card.
 - Power on.
