@@ -27,10 +27,10 @@ The device's LED is fully managed by dArkOS Battery LED services.
 | **Pink** & **Blue** (blinking) | Charging (plugged in) |
 
 ## 📥 Installation & Updates
-- **Fresh Install**: [Firmware Installation Guide](https://github.com/southoz/dArkOS-G80CA-SE/wiki/Firmware-Installation)
+- **Fresh Install**: [Firmware Installation Guide](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Firmware-Installation)
   - Supports **Panel 8** (standard DTB) & **Panel 9** (DTB swap required).
   - Use Balena Etcher; verify SHA1 hash; first boot expands partitions.
-- **Upgrade (Preserve ROMs)**: [Firmware Upgrade Guide](https://github.com/southoz/dArkOS-G80CA-SE/wiki/Firmware-Upgrade-Guide)
+- **Upgrade (Preserve ROMs)**: [Firmware Upgrade Guide](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Firmware-Upgrade-Guide)
   - Dual-SD setup recommended (OS on right slot, ROMs on left EASYROMS).
 
 ## ⚠️ Known Limitations & Issues
