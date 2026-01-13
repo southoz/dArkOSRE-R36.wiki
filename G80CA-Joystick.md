@@ -1,7 +1,7 @@
 ## 🎮 Controller / Key Mapping (SDL)
 
 <p align="center">
-<img width="408" height="640" alt="image" src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/front.png" /><img width="408" height="640" alt="image" src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/rear.png" />
+<img width="408" height="640" alt="image" src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/Front.png" /><img width="408" height="640" alt="image" src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/rear.png" />
 </p>
 
 Buttons have been aligned as closely as possible to the **RG351MP** layout.  
