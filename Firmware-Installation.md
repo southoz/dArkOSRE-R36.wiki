@@ -1,7 +1,7 @@
 ## Step-by-Step Installation
 
 1. Download the latest image from:  
-   → [Releases page](https://github.com/southoz/dArkOS-G80CA/releases)
+   → [Releases page](https://github.com/southoz/dArkOS-G80CA-RE/releases)
 
 2. Extract the `.img` file using **7-Zip** (or similar)
 
