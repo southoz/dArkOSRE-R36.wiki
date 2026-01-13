@@ -1,29 +1,28 @@
-## SDL Joystick Details
-| Raw Joystick Button | Standard GameController Name (what games see) | Typical Physical Location on "play_joystick" | Notes / Seen in log? |
-|----------------------|------------------------------------------------|-------------------------------------------------------------|----------------------|
-| button 00           | a                                              | A (bottom, green/cross)                                    | Yes                 |
-| button 01           | b                                              | B (right, red/circle)                                      | Yes                 |
-| button 02           | x                                              | X (left, blue/square)                                      | Yes                 |
-| button 03           | y                                              | Y (top, yellow/triangle)                                   | Yes                 |
-| button 04           | leftshoulder                                   | L1 / Left bumper                                           | Yes                 |
-| button 05           | rightshoulder                                  | R1 / Right bumper                                          | Yes                 |
-| button 06           | lefttrigger (as axis 04)                       | Left lower trigger (digital on/off)                        | Yes                 |
-| button 07           | righttrigger (as axis 05)                      | Right lower trigger (digital on/off)                       | Yes                 |
-| button 08           | back                                           | Select / Back / View                                       | Yes                 |
-| button 09           | start                                          | Start / Options                                            | Yes                 |
-| button 11           | leftstick                                      | Left analog stick press                                    | Yes                 |
-| button 12           | rightstick                                     | Right analog stick press                                   | Yes                 |
-| button 13           | — (not mapped)                                 | **Central logo / Home / Guide / Mode button**              | **Yes — unmapped**  |
-| button 14           | dpup                                           | D-pad Up                                                   | Yes                 |
-| button 15           | dpdown                                         | D-pad Down                                                 | Yes                 |
-| button 16           | dpleft                                         | D-pad Left                                                 | Yes                 |
-| button 17           | dpright                                        | D-pad Right                                                | Yes                 |
+## 🎮 Controller / Key Mapping (SDL)
 
-### Analogue Axes Reference Table
+Buttons have been aligned as closely as possible to the **RG351MP** layout.  
+Analogue tuning is not yet implemented.
 
-| Stick Part       | Standard GameController Name | Raw Joystick Axis | Axis Index | Values (positive/negative) | Typical Behavior / Notes |
-|-------------------|--------------------------------|-------------------|------------|--------------------------------------------|--------------------------|
-| **Left Stick Horizontal** | `leftx` (axis 00)            | axis 00          | 00        | +32767, -32768 | Left ↔ Right |
-| **Left Stick Vertical**   | `lefty` (axis 01)            | axis 01          | 01        | +32767, -32768 | Up ↓ Down |
-| **Right Stick Horizontal**| `rightx` (axis 02)           | axis 02          | 02        | +32767, -32768 | Left ↔ Right |
-| **Right Stick Vertical**  | `righty` (axis 03)           | axis 03          | 03        | +32767, -32768 | Up ↓ Down |
+| G80CA Button          | SDL Mapping / Name                  | Type / Value          |
+|-----------------------|-------------------------------------|-----------------------|
+| A (Right)             | `b`                                 | button 01             |
+| B (Bottom)            | `a`                                 | button 00             |
+| X (Top)               | `x`                                 | button 02             |
+| Y (Left)              | `y`                                 | button 03             |
+| L1                    | `leftshoulder`                      | button 09             |
+| R1                    | `rightshoulder`                     | button 10             |
+| L2                    | `lefttrigger`                       | axis 04 → 32767       |
+| R2                    | `righttrigger`                      | axis 05 → 32767       |
+| L3                    | —                                   | button 14             |
+| R3                    | —                                   | button 15             |
+| D-Pad Up              | `dpup`                              | button 11             |
+| D-Pad Down            | `dpdown`                            | button 12             |
+| D-Pad Left            | `dpleft`                            | button 13             |
+| D-Pad Right           | `dpright`                           | button 14             |
+| Start                 | —                                   | button 13 (Joystick)  |
+| Select                | —                                   | button 12 (Joystick)  |
+| Function              | —                                   | button 16 (Joystick)  |
+| Left Analog (all dir) | `leftx` / `lefty`                   | axis 00 / 01          |
+| Right Analog (all dir)| `rightx` / `righty`                 | axis 03 / 02          |
+
+**Note:** Axis directions/inversions have been adjusted to match typical RG351MP expectations.
