@@ -1,4 +1,4 @@
-# Firmware Upgrade Guide for ArkOS on G80CA-MB
+# Firmware Upgrade Guide for dArkOS on G80CA-MB
 
 This guide assumes you already have ArkOS installed and are upgrading to a newer firmware version. It builds on the initial installation process but focuses on preserving your data, especially ROMs. Always back up important data before proceeding, as flashing the firmware card will erase content.
 
@@ -7,17 +7,17 @@ This guide assumes you already have ArkOS installed and are upgrading to a newer
 - A computer with an SD card reader.
 - (If using Option 2) Sufficient storage space on your computer to back up your ROMs (size depends on your collection).
 - Download tools:
-  - New firmware image → from [GitHub Releases](https://github.com/southoz/ArkOS-G80CA-MB/releases)
+  - New firmware image → from [GitHub Releases](https://github.com/southoz/dArkOS-G80CA-RE/releases)
   - 7-Zip (for decompressing) → https://7-zip.org/download.html
   - Balena Etcher (for flashing) → https://etcher.balena.io/
 
 **Important**: This is for **G80CA-MB** boards (Panel 8 or Panel 9 variants). If your device is Panel 9, you'll need the DTB tweak after flashing, just like during initial installation. Identify your panel type from your original setup or device specs.
 
 Choose the option below based on your ROM storage setup:
-- **Option 1**: If your ROMs are on a second SD card (left slot, labelled EASYROMS) — simpler, no ROM backup needed.
+- **Option 1**: If your ROMs are on a second SD card (left slot, labelled ROMS) — simpler, no ROM backup needed.
 - **Option 2**: If your ROMs are on the same SD card as the OS/firmware (right slot) — requires backing up and restoring ROMs.
 
-## Option 1: ROMs on Second SD Card (EASYROMS Setup)
+## Option 1: ROMs on Second SD Card (ROMS Setup)
 This is the recommended setup. Your ROMs are separate, so upgrading just involves reflashing the OS card without affecting ROMs.
 
 1. **Power Off and Remove Cards**
@@ -41,7 +41,7 @@ This is the recommended setup. Your ROMs are separate, so upgrading just involve
    - Click **Select target** → choose your OS SD card (double-check — it will be erased!).
    - Click **Flash!** and wait (5–15 minutes).
 
-5. **Panel 9 Devices Only – DTB Fix** (Skip if Panel 8)
+5. **Panel 9 Devices Only – DTB Fix** (TBA)
    - After flashing, safely eject and re-insert the SD card — your computer will show a **BOOT** partition.
    - Download the special Panel 9 DTB file: [rf3536k4ka.dtb.panel9fnfix.1512MHz](https://github.com/southoz/ArkOS-G80CA-MB/blob/main/DTB/Panel%209/rf3536k4ka.dtb.panel9fnfix.1512MHz)
    - Copy it to the **BOOT** partition root.
@@ -81,12 +81,7 @@ If your ROMs are stored on the OS card's ROMs partition, you must back them up f
    - Click **Select target** → choose your SD card (double-check — it will erase everything, including your old ROMs!).
    - Click **Flash!** and wait (5–15 minutes).
 
-5. **Panel 9 Devices Only – DTB Fix** (Skip if Panel 8)
-   - After flashing, safely eject and re-insert the SD card — your computer will show a **BOOT** partition.
-   - Download the special Panel 9 DTB file: [rf3536k4ka.dtb.panel9fnfix.1512MHz](https://github.com/southoz/ArkOS-G80CA-MB/blob/main/DTB/Panel%209/rf3536k4ka.dtb.panel9fnfix.1512MHz)
-   - Copy it to the **BOOT** partition root.
-   - Delete the original `rf3536k4ka.dtb` (Panel 8 version).
-   - Rename the new file to `rf3536k4ka.dtb`.
+5. **Panel 9 Devices Only – DTB Fix** (TBA)
 
 6. **Restore Your ROMs**
    - After flashing (and DTB fix if needed), safely eject and re-insert the SD card.
