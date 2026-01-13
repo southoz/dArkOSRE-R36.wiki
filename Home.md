@@ -1,5 +1,9 @@
 # 🕹️ dArkOS-G80CA-SE Wiki
 
+<p align="center">
+<img width="408" height="640" alt="image" src="https://github.com/user-attachments/assets/d0334598-9296-466f-8e6e-4ca2e15daf70" />
+</p>
+
 **Customized dArkOS firmware for G80CA-MB V1.2 R36S clones**
 **Bringing the pure dArkOS experience to your RK3326-based handheld.** Perfect for retro emulation on G80CA hardware with tweaks for seamless performance, controls, and battery management.
 
@@ -29,12 +33,10 @@ The device's LED is fully managed by dArkOS Battery LED services.
 - **Upgrade (Preserve ROMs)**: [Firmware Upgrade Guide](https://github.com/southoz/dArkOS-G80CA-SE/wiki/Firmware-Upgrade-Guide)
   - Dual-SD setup recommended (OS on right slot, ROMs on left EASYROMS).
 
-**⚠️ Pro Tip**: Releases coming soon—watch the repo!
-
 ## ⚠️ Known Limitations & Issues
 - **Battery**: Percentage indicator inaccurate; early shutdown testing (3300mV cutoff).
-- **Panel 9**: Requires DTB replacement post-flash.
-- More TBA as testing progresses.
+- **Panel 9**: not currently supported.
+- USB Tethering
 
 ## 🛠️ Troubleshooting
 Common fixes at your fingertips:
