@@ -1,22 +1,36 @@
-[Home](https://github.com/southoz/ArkOS-G80CA-MB/wiki)
-
-
-The Below Guides are for ArkOS-G80CA and need to be updated
+[Home](https://github.com/southoz/dArkOS-G80CA-RE/wiki)
 
 ### Guides
 
-* [Firmware Installation](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Firmware-Installation)
-* [Firmware Upgrade](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Firmware-Upgrade-Guide)
-* [Disable Overlays](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Disable-Overlays)
+* [Firmware Installation](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Firmware-Installation)
+* [Firmware Upgrade](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Firmware-Upgrade-Guide)
 
 ### Arcade Systems
+
+### Console Systems
+
+### Handheld Systems
+
+### Ports and Recompilations
+
+### Advanced
+
+* [G80CA Joystick Mapping](https://github.com/southoz/dArkOS-G80CA-RE/wiki/G80CA-Joystick)
+* [Working with DTB Files](https://github.com/southoz/dArkOS-G80CA-RE/wiki/z-Working-with-DTB-Files)
+
+
+The guides below are for ArkOS-G80CA and need to be integrated into 
+
+### Guides
+
+* [Disable Overlays](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Disable-Overlays)
+
 * [Arcade (arcade)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Arcade-(arcade))
 * [CAPCOM Play System 1 (cps1)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/CAPCOM-Play-System-1-(cps1))
 * [CAPCOM Play System 2 (cps2)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/CAPCOM-Play-System-2-(cps2))
 * [CAPCOM Play System 3 (cps3)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/CAPCOM-Play-System-3-(cps3))
 * [MAME 2003 (mame2003)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/MAME-2003-(mame2003))
 * [MAME 2010 (mame)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/MAME-2010-(mame))
-### Console Systems
 * [Amiga CD32 (amigacd32)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Amiga-CD32-(amigacd32))
 * [Atari 2600 (atari2600)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Atari-2600-(atari2600))
 * [Atari 5200 (atari5200)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Atari-5200-(atari5200))
@@ -66,11 +80,6 @@ The Below Guides are for ArkOS-G80CA and need to be updated
 * [MSX (msx)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/MSX-(msx))
 * [MSX2 (msx2)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/MSX2-(msx2))
 * [ZX Spectrum (zxspectrum)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/ZX-Spectrum-(zxspectrum))
-### Ports and Recompilations
 * [Doom (doom)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Doom-(doom))
 * [Ports (ports)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Ports-(ports))
 
-### Advanced
-
-* [G80CA Joystick Mapping](https://github.com/southoz/ArkOS-G80CA-MB/wiki/G80CA-Joystick)
-* [Working with DTB Files](https://github.com/southoz/ArkOS-G80CA-MB/wiki/z-Working-with-DTB-Files)
