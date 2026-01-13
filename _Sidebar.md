@@ -25,7 +25,6 @@ The guides below are for ArkOS-G80CA and need to be integrated into
 ### Guides
 
 * [Disable Overlays](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Disable-Overlays)
-
 * [Arcade (arcade)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Arcade-(arcade))
 * [CAPCOM Play System 1 (cps1)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/CAPCOM-Play-System-1-(cps1))
 * [CAPCOM Play System 2 (cps2)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/CAPCOM-Play-System-2-(cps2))
