@@ -1,80 +1,64 @@
-## Prerequisites
-- A microSD card (16GB or larger, good quality recommended — SanDisk or Kingston work well).
-- A computer with an SD card reader.
-- Download tools:
-  - Firmware image → from [GitHub Releases](https://github.com/southoz/ArkOS-G80CA-MB/releases)
-  - 7-Zip (for decompressing) → https://7-zip.org/download.html
-  - Balena Etcher (for flashing) → https://etcher.balena.io/
-
-**Important**: This is for **G80CA-MB** boards (often Panel 8 or Panel 9 variants). Panel 9 devices need an extra DTB tweak after flashing.
-
 ## Step-by-Step Installation
 
-1. **Download and Decompress the Firmware**
+1. Download the latest image from:  
+   → [Releases page](https://github.com/southoz/dArkOS-G80CA/releases)
 
-- Go to https://github.com/southoz/ArkOS-G80CA-MB/releases
-- Download the latest .img.xz (or similar compressed) file.
+2. Extract the `.img` file using **7-Zip** (or similar)
 
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/ebef4832-3180-47e1-93b8-95a1f58cb18e" 
-       width="401" height="103" alt="Firmware download button">
-</p>
+3. Verify the file integrity (recommended):  
+   Compare the hash with the value published in the release notes
 
-- Use 7-Zip to extract it → right-click → 7-Zip → Extract Here from Windows Explorer or open the file in the 7-Zip client.
+4. Flash the image to a good-quality microSD card using one of these tools (all confirmed working):
+   - USB Image Tool
+   - Raspberry Pi Imager
+   - Rufus (Windows)
+   - **Avoid** Balena Etcher if possible
 
-<p align="center">
-<img width="527" height="136" alt="image" src="https://github.com/user-attachments/assets/d3c17020-1d15-4445-b15e-b3a410140bae" />
-</p>
+5. Insert the card (no second ROM card yet) → power on
 
-- You should now have a .img file (e.g., ArkOS_...img).
+6. First boot:  
+   → Blue screen appears → device expands partitions → auto-reboots
 
-2. **(Optional but recommended) Verify the File**
-- Check the SHA1 hash (listed on the release page) matches your extracted file to ensure no corruption.
+7. Second boot:  
+   → Blue screen again → expands `roms.tar` to EASYROMS partition → auto-reboots
 
-<p align="center">
-<img width="580" height="136" alt="image" src="https://github.com/user-attachments/assets/efa98e03-62d2-48e6-922c-98999b78b266" />
-</p>
+8. Final boot → you should land in EmulationStation 
 
-3. **Flash the Image to the SD Card**
-- Open Balena Etcher.
-- Click **Flash from file** → select your extracted .img.
-- Click **Select target** → choose your SD card (double-check — it will be erased!).
-- Click **Flash!** and wait (5–15 minutes).
+### Adding ROMs on Second SD Card (Optional)
 
-<p align="center">
-<img width="500" height="315" alt="image" src="https://github.com/user-attachments/assets/49c35b43-7e2f-4bfb-8cfe-e6aeaf670a7e" />
-</p>
+You can use a second SD card (SD2) to store your games (ROMs), BIOS files, and extra data. This keeps your main OS card (with themes and settings) uncluttered. However, on G80CA devices, there can sometimes be boot issues like missing themes if the cards aren't set up right. To avoid this, give your second SD card a unique name (label) like "ROMS2" – don't use "EASYROMS" like the main card.
 
-4. **Panel 9 Devices Only – Important DTB Fix**  (Skip this step entirely if you have a Panel 8 device.)
-- After flashing, re-insert the SD card (or safely eject + re-insert) — your computer will show a **BOOT** partition.
-- Download the special Panel 9 DTB file: [rf3536k4ka.dtb.panel9fnfix.1512MHz](https://github.com/southoz/ArkOS-G80CA-MB/blob/main/DTB/Panel%209/rf3536k4ka.dtb.panel9fnfix.1512MHz)
-- Copy it to the **BOOT** partition root.
-- **Delete** the original file named `rf3536k4ka.dtb` (this is the Panel 8 version).
-- **Rename** your new file → from `rf3536k4ka.dtb.panel9fnfix.1512MHz` → to `rf3536k4ka.dtb`.
+#### Step 1: Prepare Your Second SD Card on Your Computer
+- **Get a Good SD Card**: Use a high-quality one (e.g., SanDisk or Samsung, 64GB+). Insert it into your computer.
+- **Format It** (This erases everything on the card – back up first!):
+  - **Windows**: 
+    - Open File Explorer, right-click the SD card drive → Format.
+    - File system: exFAT (best for games).
+    - Allocation unit: Default.
+    - Volume label: Type "ROMS2" (or something unique like "GAMES").
+    - Quick format: Checked.
+    - Click Start.
+  - **Mac**:
+    - Open Disk Utility (search in Spotlight).
+    - Select your SD card on the left (be careful – pick the right one!).
+    - Click Erase.
+    - Name: "ROMS2" (or unique name).
+    - Format: exFAT.
+    - Scheme: Master Boot Record.
+    - Click Erase.
 
-<p align="center">
-<img width="632" height="113" alt="image" src="https://github.com/user-attachments/assets/6325790e-de05-4db5-b921-e4501caca27c" />
-</p>
+#### Step 2: Switch to the Second SD Card on Your Device
+- Power off your G80CA completely.
+- Insert the prepared second SD card.
+- Power on.
+- In EmulationStation (the main menu), press **START** → **Options** → **Advanced** → **Switch to SD2 for Roms**.
+  - This sets up the card for games.
+- Shutdown and eject the card.
+- **Add Your Games**: Copy your ROMs, BIOS, etc., to folders on the card.
+- Eject the card safely and remove it.
+- After starting, your games should show up. Themes (from the main card) should still work.
 
-5. **Insert and Boot**
-- Safely eject the SD card.
-- Insert it into the **right-hand TF slot** 
-- Power on the device.
-- First boot will take **1–2 minutes** — it expands partitions and sets up. 
-
-## Recommended: Dual SD Card Setup for ROMs (Highly Suggested!)
-Use a second SD card in the **left slot** so ROMs aren't on the OS card (makes updates much easier).
-
-- Format the second card as **exFAT**.
-- Name/volume label it exactly **EASYROMS**.
-- Download and extract [EASYROMS.zip](https://drive.google.com/file/d/1Tkn4rv_trnzZfxxZE23sAd3qW1402fxI/view?usp=sharing) to the root of this card.
-- Insert into **left slot**.
-- If the system is not reading from the second SD card, select "Options" -> "Advanced" -> "Switch to SD2 for ROMs" 
-
-## Stuck on Logo During First Boot
-- Bad FLash:
-   - Check the hash of the extracted image and ensure it matches the release page.
-   - Reflash with Balana Ethcher as described above. Ensure you let the verify stage run and make sure the flash is successful. Users who have used Rufus have reported this issue.
-- Bad SD Card.
-   - Users have reported that the issue was resolved by using a different SD card.
-
+**Tips**: 
+- Use the same format (exFAT) for easy file copying from your computer.
+- If you mess up, run **Switch to Main SD for Roms** to go back.
+- For more help, check the dArkOS wiki or community forums (links below).
