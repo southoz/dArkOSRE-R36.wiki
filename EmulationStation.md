@@ -9,7 +9,7 @@ ArkOS uses EmulationStation-FCAMOD to organize your ROMs into systems (e.g., NES
 2. **Browsing Systems and Games**: Systems appear as a carousel or list (depending on your theme). Use the D-Pad or left analog stick to navigate. Highlight a system and press the confirm button to enter its game list.
 3. **Launching a Game**: Highlight a game and press the confirm button to start it in the appropriate emulator (e.g., RetroArch for most systems).
 4. **Accessing Menus**: Press **Start** to open the main EmulationStation menu for options like UI settings, scraping games, or quitting. For ArkOS-specific settings (e.g., Wi-Fi, Bluetooth, file manager), navigate to the **Options** section in the interface.
-5. **Exiting Games**: While in a game, use the hotkey combo (typically **FN + Start** twice) to return to EmulationStation. This varies slightly by emulator—see emulator-specific hotkeys below.
+5. **Exiting Games**: While in a game, use the hotkey combo (typically **Start + Select**) to return to EmulationStation. This varies slightly by emulator—see emulator-specific hotkeys on the respective Wiki page.
 6. **Customization**:
    - **Themes**: Go to Start > UI Settings > Theme Set to change themes. Use ThemeMaster (accessible via Options > Advanced) to download more.
    - **Scraping**: Start > Scraper to fetch game artwork and info from online databases.
@@ -40,8 +40,8 @@ The table below lists the G80CA buttons relevant to navigating and controlling E
 | R1 | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_r1.png" alt="Button R1" height="50"> | Page Down / Jump Next | Scroll down a page or jump to next letter. |
 | L2 | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_l2.png" alt="Button L2" height="50"> | (Emulator-Specific) | Not used in ES interface; often for emulator menus (e.g., screen swap in Drastic). |
 | R2 | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_r2.png" alt="Button R2" height="50"> | (Emulator-Specific) | Not used in ES; used in emulators (e.g., fast forward toggle). |
-| L3 (Left Thumb Press) | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/thumb_left.png" alt="Thumb Left" height="50"> | (Emulator-Specific) | Not standard in ES; may open menus in some emulators. |
-| R3 (Right Thumb Press) | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/thumb_right.png" alt="Thumb Right" height="50"> | (System Shortcut Modifier) | Hold + D-Pad/Power for brightness or shutdown (ArkOS-wide, not ES-specific). |
+| L3 (Left Thumb Press) | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_l3.png" alt="Thumb Left" height="50"> | (Emulator-Specific) | Not standard in ES; may open menus in some emulators. |
+| R3 (Right Thumb Press) | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_r3.png" alt="Thumb Right" height="50"> | (System Shortcut Modifier) | Hold + D-Pad/Power for brightness or shutdown (ArkOS-wide, not ES-specific). |
 | Function (FN) | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_F1.png" alt="Button F1" height="50"> | Hotkey Modifier | Hold for system shortcuts (e.g., FN + D-Pad Up/Down for brightness; FN + Start x2 to exit games). Not directly used in ES navigation. |
 | Left Analog | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/thumb_left.png" alt="Thumb Left" height="50"> | Alternate Navigation | Analog movement for scrolling lists (smoother than D-Pad for large collections). |
 | Right Analog | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/thumb_right.png" alt="Thumb Right" height="50"> | (Emulator-Specific) | Not used in ES; often for mouse/stylus in emulators. |
@@ -49,7 +49,7 @@ The table below lists the G80CA buttons relevant to navigating and controlling E
 **Notes on Table**:
 - Controls are based on standard EmulationStation mappings adapted for the G80CA's layout and ArkOS defaults. If you've remapped inputs (via Start > Input Device Settings), actions may differ.
 - In file manager (Options > File Manager): L1/R1 for page up/down, X/Y for actions like copy/delete.
-- For kid/kiosk mode: Use Konami code (Up, Up, Down, Down, Left, Right, Left, Right, B, A on left analog) to exit.
+- For kid/kiosk mode: Use Konami code (Up, Up, Down, Down, Left, Right, Left, Right, B, A on left analogue) to exit.
 
 ## Common Hotkeys (ArkOS-Wide, Including During Games)
 These use the **Function (FN)** button as the modifier on G80CA/R36S devices:
@@ -63,16 +63,9 @@ These use the **Function (FN)** button as the modifier on G80CA/R36S devices:
 - **FN + B**: Restart game or access RetroArch menu.
 - **FN + Left Stick Press**: Toggle fast forward.
 
-Emulator-specific examples:
-- **Drastic (DS)**: R2 to swap screens, L2 for single/dual view, Right Stick for stylus.
-- **PPSSPP (PSP)**: Right Stick Press for menu.
-- **RetroArch**: FN for fast forward hold.
-
 ## Tips and Troubleshooting
 - **Controller Config**: If buttons feel off, go to Start > Input Device Settings to remap.
 - **Hotkey Change**: If you prefer Select over FN as the hotkey, access RetroArch settings (FN + X) and change the menu button.
 - **Large Libraries**: Enable "Parse Gamelists Only" (Start > Advanced) for faster loading.
 - **Resources**: Check the [ArkOS Wiki](https://github.com/christianhaitian/arkos/wiki) for more, or community forums like r/R36S on Reddit.
 - **Updates**: Use Options > Update ArkOS for the latest features.
-
-Happy gaming! If issues arise, report them on the dArkOS-G80CA-RE GitHub. 🎮
