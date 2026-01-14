@@ -11,11 +11,12 @@
 - **Base**: Modified aArkOS RG351MP firmware with dArkOS hardware layer compatibility.
 - **Target**: G80CA-MB V1.2 clones (R36S-style devices with Panel 8 or 9 screens).
 - **Key Enhancements**:
-  - Function button integration: Access emulator menus + EmulationStation brightness control.
+  - Function button integration.
+  - Support for Hotkey Volume, Brightness and Gamma controls.
   - Native joystick mapping (RG351MP layout).
   - Full Wi-Fi support (rtl8192cu, rtl8821cu, rtl8812au, mt7601u).
   - Audio (speakers + headphones).
-  - Optimized battery charging (800mAh).
+  - Optimised battery charging (800mAh) and shutdown voltages.
 
 ## 🔋 LED Behavior
 The device's LED is fully managed by dArkOS Battery LED services.
@@ -34,8 +35,7 @@ The device's LED is fully managed by dArkOS Battery LED services.
   - Dual-SD setup recommended (OS on right slot, ROMs on left EASYROMS).
 
 ## ⚠️ Known Limitations & Issues
-- **Battery**: Percentage indicator inaccurate; early shutdown testing (3300mV cutoff).
-- **Panel 9**: not currently supported.
+- **Panel 9**: not currently supported, if you have a Panel 9 device and want to be involved, raise an issue.
 - USB Tethering
 
 ## 🛠️ Troubleshooting
@@ -49,7 +49,7 @@ Common fixes at your fingertips:
 | **Stuck on logo** | Verify image hash, reflash, try new SD card (SanDisk/Kingston recommended). |
 
 ## 🌐 Resources
-- [Repository](https://github.com/southoz/dArkOS-G80CA-SE) – Source, files, & updates.
+- [Repository](https://github.com/southoz/dArkOS-G80CA-RE) – Source, files, & updates.
 - [Upstream dArkOS](https://github.com/christianhaitian/dArkOS)
 - Communities: r/R36S, r/SBCGaming, Retro Handhelds Discord.
 
@@ -57,4 +57,4 @@ Common fixes at your fingertips:
 
 ---
 
-*Last updated: Jan 8, 2026. Questions? Open an issue or ping @retrooz.* ✨
+*Last updated: Jan 8, 2026. Questions? Open an issue or ping @southoz.* ✨
