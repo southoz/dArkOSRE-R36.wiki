@@ -3,7 +3,7 @@
 This guide assumes you already have ArkOS installed and are upgrading to a newer firmware version. It builds on the initial installation process but focuses on preserving your data, especially ROMs. Always back up important data before proceeding, as flashing the firmware card will erase content.
 
 ## Prerequisites
-- Your current ArkOS SD card (the firmware/OS card).
+- Your current dArkOS SD card (the firmware/OS card).
 - A computer with an SD card reader.
 - (If using Option 2) Sufficient storage space on your computer to back up your ROMs (size depends on your collection).
 - Download tools:
@@ -21,32 +21,27 @@ Choose the option below based on your ROM storage setup:
 This is the recommended setup. Your ROMs are separate, so upgrading just involves reflashing the OS card without affecting ROMs.
 
 1. **Power Off and Remove Cards**
-   - Safely shut down your device (from the ArkOS menu: Options → Shutdown).
+   - Safely shut down your device (from the dArkOS menu: Options → Quit → Shutdown).
    - Remove the firmware/OS SD card from the right-hand TF slot. Leave the EASYROMS card in the left slot or set it aside (it won't be touched).
 
 2. **Download and Decompress the New Firmware**
-   - Go to https://github.com/southoz/ArkOS-G80CA-MB/releases
+   - Go to https://github.com/southoz/dArkOS-G80CA-RE/releases
    - Download the latest .img.xz (or similar compressed) file.
    - Use 7-Zip to extract it → right-click → 7-Zip → Extract Here.
 
-   You should now have a .img file (e.g., ArkOS_...img).
+   You should now have a .img file (e.g., dArkOS_G80CA-RE_trixie_15012026.img).
 
 3. **(Optional but Recommended) Verify the File**
    - Check the SHA1 hash (listed on the release page) matches your extracted file.
 
 4. **Flash the New Image to the OS SD Card**
    - Insert your current OS SD card into your computer.
-   - Open Balena Etcher.
-   - Click **Flash from file** → select your extracted .img.
-   - Click **Select target** → choose your OS SD card (double-check — it will be erased!).
-   - Click **Flash!** and wait (5–15 minutes).
+   - Flash with your favourite flashing utility.
 
 5. **Panel 9 Devices Only – DTB Fix** (TBA)
    - After flashing, safely eject and re-insert the SD card — your computer will show a **BOOT** partition.
-   - Download the special Panel 9 DTB file: [rf3536k4ka.dtb.panel9fnfix.1512MHz](https://github.com/southoz/ArkOS-G80CA-MB/blob/main/DTB/Panel%209/rf3536k4ka.dtb.panel9fnfix.1512MHz)
+   - Download the special Panel 9 DTB file: 
    - Copy it to the **BOOT** partition root.
-   - Delete the original `rf3536k4ka.dtb` (Panel 8 version).
-   - Rename the new file to `rf3536k4ka.dtb`.
 
 6. **Insert and Boot**
    - Safely eject the SD card.
@@ -66,20 +61,18 @@ If your ROMs are stored on the OS card's ROMs partition, you must back them up f
    - Copy all contents (ROM files, folders, saves, etc.) to a folder on your computer. This may take time depending on size — ensure the backup is complete and verified.
 
 2. **Download and Decompress the New Firmware**
-   - Go to https://github.com/southoz/ArkOS-G80CA-MB/releases
+   - Go to https://github.com/southoz/dArkOS-G80CA-RE/releases
    - Download the latest .img.xz (or similar compressed) file.
    - Use 7-Zip to extract it → right-click → 7-Zip → Extract Here.
 
-   You should now have a .img file (e.g., ArkOS_...img).
+   You should now have a .img file (e.g.,dArkOS_G80CA-RE_trixie_15012026.img).
 
 3. **(Optional but Recommended) Verify the File**
    - Check the SHA1 hash (listed on the release page) matches your extracted file.
 
-4. **Flash the New Image to the SD Card**
-   - With the SD card still in your computer, open Balena Etcher.
-   - Click **Flash from file** → select your extracted .img.
-   - Click **Select target** → choose your SD card (double-check — it will erase everything, including your old ROMs!).
-   - Click **Flash!** and wait (5–15 minutes).
+4. **Flash the New Image to the OS SD Card**
+   - Insert your current OS SD card into your computer.
+   - Flash with your favourite flashing utility.
 
 5. **Panel 9 Devices Only – DTB Fix** (TBA)
 
