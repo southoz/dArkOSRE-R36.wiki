@@ -4,6 +4,7 @@
 
 * [Firmware Installation](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Firmware-Installation)
 * [Firmware Upgrade](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Firmware-Upgrade-Guide)
+* [Audio and Screen Controls](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Audio-and-Screen-Control) 
 * [EmulationStation](https://github.com/southoz/dArkOS-G80CA-RE/wiki/EmulationStation)
 
 ### Arcade Systems
