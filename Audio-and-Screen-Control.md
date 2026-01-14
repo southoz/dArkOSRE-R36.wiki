@@ -21,17 +21,19 @@ These adjust volume levels or toggle mute while holding the Hotkey (R3).
 
 | Button/Combination | Image | Action | Description/Notes |
 |--------------------|-------|--------|-------------------|
-| Hotkey + D-Pad Right or R1 (Volume Up) | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/dpad_right.png" alt="D-Pad Right" height="50"> <br> or <br> <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_r1.png" alt="Button R1" height="50"> | Increase Volume | Hold for incremental changes. Affects all audio output (games, menus, system sounds). |
-| Hotkey + D-Pad Left or L1 (Volume Down) | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/dpad_left.png" alt="D-Pad Left" height="50"> <br> or <br> <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_l1.png" alt="Button L1" height="50"> | Decrease Volume | Hold for incremental changes. |
+| Hotkey + R1 (Volume Up) | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_r1.png" alt="Button R1" height="50"> | Increase Volume | Hold for incremental changes. Affects all audio output (games, menus, system sounds). |
+| Hotkey + L1 (Volume Down) | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_l1.png" alt="Button L1" height="50"> | Decrease Volume | Hold for incremental changes. |
 | Hotkey + L3 (Mute) | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_l3.png" alt="Thumb Left" height="50"> | Toggle Mute | Silences all audio output. Press again (with Hotkey) to unmute. Useful for quick silence without adjusting volume sliders. |
 
 ## Screen Controls
-These adjust screen brightness while holding the Hotkey (R3).
+These adjust screen brightness or gamma while holding the Hotkey (R3).
 
 | Button/Combination | Image | Action | Description/Notes |
 |--------------------|-------|--------|-------------------|
 | Hotkey + D-Pad Up or R2 (Brightness Up) | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/dpad_up.png" alt="D-Pad Up" height="50"> <br> or <br> <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_r2.png" alt="Button R2" height="50"> | Increase Brightness | Hold for incremental changes. Brightens the screen for better visibility in bright environments. |
 | Hotkey + D-Pad Down or L2 (Brightness Down) | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/dpad_down.png" alt="D-Pad Down" height="50"> <br> or <br> <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_l2.png" alt="Button L2" height="50"> | Decrease Brightness | Hold for incremental changes. Dims the screen to save battery or reduce eye strain in low-light conditions. |
+| Hotkey + D-Pad Right (Gamma Up) | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/dpad_right.png" alt="D-Pad Right" height="50"> | Increase Gamma | Tap for incremental changes. Adjusts screen gamma (range: 0.4 to 1.8). Adjustments are not permanent and reset to 1.0 on reboot. |
+| Hotkey + D-Pad Left (Gamma Down) | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/dpad_left.png" alt="D-Pad Left" height="50"> | Decrease Gamma | Tap for incremental changes. Adjusts screen gamma (range: 0.4 to 1.8). Adjustments are not permanent and reset to 1.0 on reboot. |
 
 ## Tips and Troubleshooting
 - **Holding Duration**: Hold R3 firmly while pressing the secondary button to avoid misinputs. Adjustments apply immediately.
