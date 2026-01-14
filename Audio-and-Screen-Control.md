@@ -4,6 +4,11 @@ The **ogage** process in dArkOS handles audio and screen adjustments on the G80C
 
 Note: These mappings are based on dArkOS defaults for the G80CA on the dArkOSRE firmware. If you've remapped controls via Start > Input Device Settings, actions may vary. The ogage process runs in the background to manage hardware-level changes efficiently. For emulator-specific audio settings, refer to RetroArch or standalone emulator configs.
 
+<p align="center">
+<img width="408" height="640" alt="image" src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/Front.png" />  <img width="408" height="640" alt="image" src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/rear.png" />
+</p>
+
+
 ## Key Hotkey: R3 (Modifier)
 Hold **R3** (right thumbstick press) while pressing the secondary buttons listed below to activate the controls.
 
