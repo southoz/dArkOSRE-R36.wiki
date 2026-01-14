@@ -37,5 +37,5 @@ These adjust screen brightness while holding the Hotkey (R3).
 - **Holding Duration**: Hold R3 firmly while pressing the secondary button to avoid misinputs. Adjustments apply immediately.
 - **Battery Impact**: Frequent brightness changes can affect battery life—use conservatively.
 - **Conflicts with Emulators**: Is minimised through the use of R3 as the hotkey and avoids EmulationStation hotkey of L3
-- **Related Hotkeys**: For other system shortcuts, see the [Basics of EmulationStation FCAMOD](Basics-of-EmulationStation-FCAMOD) page.
+- **Related Hotkeys**: For other system shortcuts, see the [Basics of EmulationStation FCAMOD](https://github.com/southoz/dArkOS-G80CA-RE/wiki/EmulationStation) page.
 - **Resources**: Visit the [ArkOS Wiki](https://github.com/christianhaitian/arkos/wiki) for ogage source details or r/R36S on Reddit for community tips.
