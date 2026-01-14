@@ -5,10 +5,10 @@
 ArkOS uses EmulationStation-FCAMOD to organise your ROMs into systems (e.g., NES, PlayStation, Arcade), scrape metadata (artwork, descriptions), and provide a clean, controller-friendly UI. On the G80CA (an RK3326-based handheld similar to the R36S or RG351MP), controls are mapped to match typical retro handheld layouts, with the Function (FN) button serving as a global hotkey modifier for system-wide shortcuts.
 
 ## Getting Started
-1. **Boot into EmulationStation**: After installing ArkOS and powering on your G80CA, you'll automatically enter EmulationStation. If it's your first boot, it may prompt you to configure your controller (follow on-screen instructions to map buttons).
+1. **Boot into EmulationStation**: After installing dArkOS and powering on your G80CA, you'll automatically enter EmulationStation. If it's your first boot, it may prompt you to configure your controller (follow on-screen instructions to map buttons).
 2. **Browsing Systems and Games**: Systems appear as a carousel or list (depending on your theme). Use the D-Pad or left analogue stick to navigate. Highlight a system and press the confirm button to enter its game list.
 3. **Launching a Game**: Highlight a game and press the confirm button to start it in the appropriate emulator (e.g., RetroArch for most systems).
-4. **Accessing Menus**: Press **Start** to open the main EmulationStation menu for options like UI settings, scraping games, or quitting. For ArkOS-specific settings (e.g., Wi-Fi, Bluetooth, file manager), navigate to the **Options** section in the interface.
+4. **Accessing Menus**: Press **Start** to open the main EmulationStation menu for options like UI settings, scraping games, or quitting. For dArkOS-specific settings (e.g., Wi-Fi, Bluetooth, file manager), navigate to the **Options** section in the interface.
 5. **Exiting Games**: While in a game, use the hotkey combo (typically **Start + Select**) to return to EmulationStation. This varies slightly by emulator—see emulator-specific hotkeys on the respective Wiki page.
 6. **Customization**:
    - **Themes**: Go to Start > UI Settings > Theme Set to change themes. Use ThemeMaster (accessible via Options > Advanced) to download more.
@@ -19,7 +19,7 @@ ArkOS uses EmulationStation-FCAMOD to organise your ROMs into systems (e.g., NES
 ## Key Features of FCAMOD
 - **Core Overrides**: Right-click a system or game (or use game options) to switch emulator cores (e.g., from libretro to standalone for better performance).
 - **Performance Tweaks**: Handles thousands of games without lag, ideal for large SD card collections.
-- **Integration with ArkOS**: Seamless access to tools like PortMaster (for installing ports/games) and file management.
+- **Integration with dArkOS**: Seamless access to tools like PortMaster (for installing ports/games) and file management.
 
 ## Navigation and Control Table
 The table below lists the G80CA buttons relevant to navigating and controlling EmulationStation-FCAMOD. Mappings are based on the device's Nintendo-style layout (A on right, B on bottom, X on top, Y on left). The Function (FN) button is used as a modifier for system shortcuts, but basic navigation uses standard buttons. Images are referenced from the dArkOS-G80CA-RE wiki for visual reference.
@@ -47,11 +47,11 @@ The table below lists the G80CA buttons relevant to navigating and controlling E
 | Right Analog | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/thumb_right.png" alt="Thumb Right" height="50"> | (Emulator-Specific) | Not used in ES; often for mouse/stylus in emulators. |
 
 **Notes on Table**:
-- Controls are based on standard EmulationStation mappings adapted for the G80CA's layout and ArkOS defaults. If you've remapped inputs (via Start > Input Device Settings), actions may differ.
+- Controls are based on standard EmulationStation mappings adapted for the G80CA's layout and dArkOS defaults. If you've remapped inputs (via Start > Input Device Settings), actions may differ.
 - In file manager (Options > File Manager): L1/R1 for page up/down, X/Y for actions like copy/delete.
 - For kid/kiosk mode: Use Konami code (Up, Up, Down, Down, Left, Right, Left, Right, B, A on left analogue) to exit.
 
-## Common Hotkeys (ArkOS-Wide, Including During Games)
+## Common Hotkeys (dArkOS-Wide, Including During Games)
 These use the **Function (FN)** button as the modifier on G80CA/R36S devices:
 - **FN + D-Pad Up/Down**: Adjust screen brightness.
 - **FN + Power**: Access settings menu or safe shutdown (hold for shutdown).
