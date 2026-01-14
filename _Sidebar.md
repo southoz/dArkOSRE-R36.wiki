@@ -21,7 +21,7 @@
 * [Working with DTB Files](https://github.com/southoz/dArkOS-G80CA-RE/wiki/z-Working-with-DTB-Files)
 
 
-The guides below are for ArkOS-G80CA and need to be integrated into 
+The guides below are for ArkOS-G80CA; once they are above this marker, they are relevant.
 
 ### Guides
 
