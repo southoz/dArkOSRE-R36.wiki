@@ -43,8 +43,7 @@ The table below lists the G80CA buttons relevant to navigating and controlling E
 | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_l3.png" alt="Thumb Left" height="50"> | (Emulator-Specific) | Not standard in ES; may open menus in some emulators. |
 | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_r3.png" alt="Thumb Right" height="50"> | (System Shortcut Modifier) | Hold + D-Pad/Power for brightness or shutdown (ArkOS-wide, not ES-specific). |
 | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_F1.png" alt="Button F1" height="50"> | Hotkey Modifier | Hold for system shortcuts (e.g., FN + D-Pad Up/Down for brightness; FN + Start x2 to exit games). Not directly used in ES navigation. |
-| <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/thumb_left.png" alt="Thumb Left" height="50"> | Alternate Navigation | Analog movement for scrolling lists (smoother than D-Pad for large collections). |
-| <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/thumb_right.png" alt="Thumb Right" height="50"> | (Emulator-Specific) | Not used in ES; often for mouse/stylus in emulators. |
+| <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/thumb_left.png" alt="Thumb Left" height="50"> | Alternate Navigation | Analogue movement for scrolling lists (smoother than D-Pad for large collections). |
 
 **Notes on Table**:
 - Controls are based on standard EmulationStation mappings adapted for the G80CA's layout and dArkOS defaults. If you've remapped inputs (via Start > Input Device Settings), actions may differ.
