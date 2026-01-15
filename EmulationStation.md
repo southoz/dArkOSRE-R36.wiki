@@ -22,7 +22,12 @@ ArkOS uses EmulationStation-FCAMOD to organise your ROMs into systems (e.g., NES
 - **Integration with dArkOS**: Seamless access to tools like PortMaster (for installing ports/games) and file management.
 
 ## Navigation and Control Table
-The table below lists the G80CA buttons relevant to navigating and controlling EmulationStation-FCAMOD. Mappings are based on the device's Nintendo-style layout (A on right, B on bottom, X on top, Y on left). The Function (FN) button is used as a modifier for system shortcuts, but basic navigation uses standard buttons. Images are referenced from the dArkOS-G80CA-RE wiki for visual reference.
+
+<p align="center">
+<img width="204" height="320" alt="image" src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/Front.png" />  <img width="204" height="320" alt="image" src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/rear.png" />
+</p>
+
+The table below lists the G80CA buttons relevant to navigating and controlling EmulationStation-FCAMOD. Mappings are based on the device's Nintendo-style layout (A on right, B on bottom, X on top, Y on left). The Function (R3) button is used as a modifier for system shortcuts, but basic navigation uses standard buttons. Images are referenced from the dArkOS-G80CA-RE wiki for visual reference.
 
 | Button    | Action in EmulationStation | Description/Notes |
 |-----------|----------------------------|-------------------|
