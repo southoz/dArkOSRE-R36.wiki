@@ -9,8 +9,6 @@
 | ROMs Folder | psp                                       |
 | Linux Path | /roms/psp                                  |
 
-The PPSSPP controls service has been disabled in the default emulator setup. Its functions are now integrated directly into the emulator for a smoother experience.
-
 ---
 
 ## Controls
