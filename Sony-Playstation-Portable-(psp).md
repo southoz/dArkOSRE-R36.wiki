@@ -17,7 +17,7 @@
 
 
 <p align="center">
-<img width="627" height="209" alt="image" src="https://github.com/user-attachments/assets/7af58845-107f-4e6f-8010-4d87d1a3ad76" /> 
+<img width="628" height="628" alt="image" src="https://github.com/user-attachments/assets/7af58845-107f-4e6f-8010-4d87d1a3ad76" /> 
 </p>
 <p align="center">
 <img width="204" height="320" alt="image" src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/Front.png" />  <img width="204" height="320" alt="image" src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/rear.png" />
