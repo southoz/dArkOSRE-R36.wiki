@@ -13,6 +13,8 @@
 
 ### Handheld Systems
 
+* [Sony Playstation Portable (psp)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Sony-Playstation-Portable-(psp))
+
 ### Ports and Recompilations
 
 ### Advanced
@@ -69,7 +71,6 @@ The guides below are for ArkOS-G80CA; once they are above this marker, they are 
 * [Sega Game Gear (gamegear)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Sega-Game-Gear-(gamegear))
 * [SNK Neo Geo Pocket (ngp)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/SNK-Neo-Geo-Pocket-(ngp))
 * [SNK Neo Geo Pocket Color (ngpc)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/SNK-Neo-Geo-Pocket-Color-(ngpc))
-* [Sony Playstation Portable (psp)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Sony-Playstation-Portable-(psp))
 ### Computer Systems
 * [Amiga (amiga)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Amiga-(amiga))
 * [Amstrad CPC (amstradcpc)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Amstrad-CPC-(amstradcpc))
