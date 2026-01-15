@@ -4,19 +4,24 @@
 
 | Emulator | [PPSSPP](https://github.com/hrydgard/ppsspp) |
 |----------|---------------------------------------------|
-| Version  | 1.19.3                                      |
+| Version  | 1.19.2                                      |
 | Backend  | Simple DirectMedia Layer                    |
-| ArkOS Details | [Christian's GitHub](https://github.com/christianhaitian/arkos/wiki/ArkOS-Emulators-and-Ports-information#playstation-portable-psp) |
-| EASYROMS Folder | psp                                        |
+| ROMs Folder | psp                                       |
 | Linux Path | /roms/psp                                  |
-
-The PPSSPP controls service has been disabled when using the default emulator. The service's functions are now integrated directly into the emulator.
 
 ---
 
 ## Controls
 
-![PSP Config](https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/psp/psp-config.png)
+
+
+
+<p align="center">
+<img width="627" height="209" alt="image" src="https://github.com/user-attachments/assets/7af58845-107f-4e6f-8010-4d87d1a3ad76" /> 
+</p>
+<p align="center">
+<img width="204" height="320" alt="image" src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/Front.png" />  <img width="204" height="320" alt="image" src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/rear.png" />
+</p>
 
 ### Emulator Game Controls
 
