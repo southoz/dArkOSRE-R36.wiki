@@ -14,7 +14,10 @@
 
 ***
 ## Controls
-![](https://docs.libretro.com/image/controller/saturn.png)
+
+<p align="center">
+<img width="605" height="352" alt="image" src="https://github.com/user-attachments/assets/b7f9c261-9818-4f06-8505-a63c3395fea9" />
+</p>
 
 ### Emulator Game Controls
 
