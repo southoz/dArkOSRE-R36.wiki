@@ -73,7 +73,7 @@ Use these controls to navigate the PPSSPP in-emulator menu.
 
 ### Key Directories and Setup
 
-The `ppsspp.ini` and `ppsspp.ini.sdl` files are automatically installed in `/roms/psp/ppsspp/PSP/SYSTEM` on first launch of the PSP emulator.
+The `ppsspp.ini` and `ppsspp.ini.sdl` files are automatically installed in `/roms/psp/ppsspp/PSP/SYSTEM` on first launch of the PSP emulator. Make sure you delete any existing `ppsspp.ini`, `ppsspp.ini.sdl` and `controls.ini` files from other firmwares.
 
 When launching PPSSPP from EmulationStation via `/usr/local/bin/ppsspp.sh`, the script handles configuration switching:
 - It copies `/roms/psp/ppsspp/PSP/SYSTEM/ppsspp.ini.sdl` to `/roms/psp/ppsspp/PSP/SYSTEM/ppsspp.ini` (for compatibility with the GO version).
