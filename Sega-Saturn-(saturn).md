@@ -54,7 +54,7 @@
 
 ### Start Script
 
-/usr/local/bin/saturn.sh
+/usr/local/bin/saturn.sh  
 [View on GitHub](https://github.com/southoz/dArkOS-G80CA-RE/blob/main/files/ROOTFS/usr/local/bin/saturn.sh)
 
 ### Default Configuration
