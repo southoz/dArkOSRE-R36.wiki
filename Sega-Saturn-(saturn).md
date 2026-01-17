@@ -4,7 +4,7 @@
 |-------------|------------------------------|
 | Version | 1.9.0 |
 | ArkOS Details | [Christians GitHub](https://github.com/christianhaitian/arkos/wiki/ArkOS-Emulators-and-Ports-information#sega-saturn) |
-| EASYROMS Folder | saturn |
+| ROMS Folder | saturn |
 | Linux Path | /roms/saturn|
 | BIOS File | /bios/saturn_bios.bin |
 
