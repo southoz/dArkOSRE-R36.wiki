@@ -1,3 +1,5 @@
+# Yabasanshiro Emulator Guide for G80CA
+
 ## Emulator Details
 
 | Emulator| yabasanshiro |
