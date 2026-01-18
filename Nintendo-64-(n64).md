@@ -29,30 +29,6 @@ When using a real N64 joystick, there are two modes: Analogue and Z Trigger or D
 <img width="600" height="600" alt="image" src="https://github.com/user-attachments/assets/85e703f7-f69a-488d-8d4c-66825913562c" />
 </p>
 
-### EmulationStation Controls
-
-| Button | Image | Action in EmulationStation | Description/Notes |
-|--------|-------|----------------------------|-------------------|
-| D-Pad Up | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/dpad_up.png" alt="D-Pad Up" height="50"> | Navigate Up | Move up in game lists, menus, or system carousels. |
-| D-Pad Down | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/dpad_down.png" alt="D-Pad Down" height="50"> | Navigate Down | Move down in lists or menus. |
-| D-Pad Left | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/dpad_left.png" alt="D-Pad Left" height="50"> | Navigate Left / Previous System | Move left in carousels or jump to previous system/letter. |
-| D-Pad Right | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/dpad_right.png" alt="D-Pad Right" height="50"> | Navigate Right / Next System | Move right in carousels or jump to next system/letter. |
-| A (Right) | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_a.png" alt="Button A" height="50"> | Confirm / Select | Launch a game, enter a menu, or confirm actions (e.g., in settings). |
-| B (Bottom) | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_b.png" alt="Button B" height="50"> | Back / Cancel | Exit a menu, go back to previous screen, or cancel operations. |
-| X (Top) | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_x.png" alt="Button X" height="50"> | Pick Random Game | Selects and highlights a random game in the current list. |
-| Y (Left) | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_y.png" alt="Button Y" height="50"> | Toggle Favorite | Add/remove the highlighted game to/from Favorites. |
-| Start | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_start.png" alt="Button Start" height="50"> | Open Main Menu | Access EmulationStation menu for UI settings, scraper, quit, etc. |
-| Select | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_select.png" alt="Button Select" height="50"> | Game Options | Open context menu for the highlighted game (edit metadata, delete, etc.). |
-| L1 | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_l1.png" alt="Button L1" height="50"> | Page Up / Jump Previous | Scroll up a page in lists or jump to the previous alphabet letter in game lists. |
-| R1 | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_r1.png" alt="Button R1" height="50"> | Page Down / Jump Next | Scroll down a page or jump to next letter. |
-| L2 | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_l2.png" alt="Button L2" height="50"> | (Emulator-Specific) | Not used in ES interface; often for emulator menus (e.g., screen swap in Drastic). |
-| R2 | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_r2.png" alt="Button R2" height="50"> | (Emulator-Specific) | Not used in ES; used in emulators (e.g., fast forward toggle). |
-| L3 (Left Thumb Press) | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_l3.png" alt="Thumb Left" height="50"> | (Emulator-Specific) | Not standard in ES; may open menus in some emulators. |
-| R3 (Right Thumb Press) | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_r3.png" alt="Thumb Right" height="50"> | (System Shortcut Modifier) | Hold + D-Pad/Power for brightness or shutdown (ArkOS-wide, not ES-specific). |
-| Function (FN) | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_F1.png" alt="Button F1" height="50"> | Hotkey Modifier | Hold for system shortcuts (e.g., FN + D-Pad Up/Down for brightness; FN + Start x2 to exit games). Not directly used in ES navigation. |
-| Left Analog | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/thumb_left.png" alt="Thumb Left" height="50"> | Alternate Navigation | Analog movement for scrolling lists (smoother than D-Pad for large collections). |
-| Right Analog | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/thumb_right.png" alt="Thumb Right" height="50"> | (Emulator-Specific) | Not used in ES; often for mouse/stylus in emulators. |
-
 ### Emulator Game Controls
 
 | N64 | N64 Image | G80CA-MB | G80CA Image |
