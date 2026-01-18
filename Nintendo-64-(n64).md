@@ -14,7 +14,10 @@ The Rice video plugin, while fast, does not support on-screen display of mupen64
 
 ***
 ## Controls
-![](https://github.com/user-attachments/assets/aab1e152-9c08-498f-898f-d782caf3d44a)
+
+<p align="center">
+<img width="600" height="600" alt="image" src="https://github.com/user-attachments/assets/85e703f7-f69a-488d-8d4c-66825913562c" />
+</p>
 
 ### Emulator Game Controls
 
