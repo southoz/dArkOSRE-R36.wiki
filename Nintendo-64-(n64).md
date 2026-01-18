@@ -11,7 +11,12 @@
 
 ## Ergonomics
 
-When using a real N64 joystick, there are two modes: Analogue and Z Trigger or D-Pad and Left Trigger. For this reason, Z Trigger is mapped to L1 and Left Trigger is mapped to L2. This mapping makes the G80CA-MB more ergonomic.
+When using a real N64 joystick, there are three modes: 
+* Analogue and Z Trigger (left).
+* D-Pad and Analogue (centre). 
+* D-Pad and Left Trigger (right). 
+
+For this reason, Z Trigger is mapped to L1 and Left Trigger is mapped to L2. This mapping makes the G80CA-MB more ergonomic for playing most N64 games.
 
 <p align="center">
 <img width="925" height="238" alt="image" src="https://github.com/user-attachments/assets/147b6bdd-cc83-49d3-aab6-0df96f06c2c6" />
@@ -78,6 +83,10 @@ The Rice video plugin, while fast, does not support on-screen display of mupen64
 *** 
 
 ## Files and configuration
-### Directories
 
 To support per-game configurations on first boot, the play_joystick entry is extracted from/opt/mupen64plus/InputAutoCfg.ini and copied to /roms/n64/control/Sample.ini. The file /opt/mupen64plus/InputAutoCfg.ini is copied to a separate file, deleted, and a symbolic link is created from /roms/n64/control/Sample.ini to /opt/mupen64plus/InputAutoCfg.ini
+
+For detailed views of the configuration files (e.g., `controls.ini`, `ppsspp.ini.sdl`), check the GitHub repository:
+
+- [mupen64plus.cfg](https://github.com/southoz/dArkOS-G80CA-RE/blob/main/files/ROOTFS/home/ark/.config/mupen64plus/mupen64plus.cfg)
+- [Default-InputAutoCfg.in](https://github.com/southoz/dArkOS-G80CA-RE/blob/main/files/ROOTFS/opt/mupen64plus/Default-InputAutoCfg.ini)
