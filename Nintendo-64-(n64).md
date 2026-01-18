@@ -6,8 +6,8 @@
    * Select N64
    * Change **EMULATOR** to **STANDALONE-RICE**
 
-* [Mupen64Plus](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Nintendo-64-%28n64%29/_edit#mupen64plus-emulator-guide-for-g80ca)
-* [Parallel 64]()
+* [Mupen64Plus](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Nintendo-64-(n64)#mupen64plus-emulator-guide-for-g80ca)
+* [Parallel 64](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Nintendo-64-(n64)#retroarch-parallel-64-emulator-guide-for-g80ca)
 
 ## Ergonomics
 
