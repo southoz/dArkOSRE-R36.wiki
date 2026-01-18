@@ -8,9 +8,18 @@
 | EASYROMS Folder | n64 |
 | Linux Path | /roms/n64 |
 
-When using a real N64 joystick, there are two modes: Analogue and Z Trigger or D-Pad and Left Trigger. For this reason, Z Trigger is mapped to L1 and Left Trigger is mapped to L2. This mapping makes it more ergonomic on the G80CA-MB.
+
 
 The Rice video plugin, while fast, does not support on-screen display of mupen64plus messages, including save state, load state, and increment state.
+
+***
+## Erganomics
+
+When using a real N64 joystick, there are two modes: Analogue and Z Trigger or D-Pad and Left Trigger. For this reason, Z Trigger is mapped to L1 and Left Trigger is mapped to L2. This mapping makes the G80CA-MB more ergonomic.
+
+<p align="center">
+<img width="925" height="238" alt="image" src="https://github.com/user-attachments/assets/147b6bdd-cc83-49d3-aab6-0df96f06c2c6" />
+<p>
 
 ***
 ## Controls
