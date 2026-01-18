@@ -12,6 +12,7 @@
 
 ### Console Systems
 
+* [Nintendo 64 (n64)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Nintendo-64-(n64))
 * [Sega Saturn (saturn)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Sega-Saturn-(saturn))
 
 ### Handheld Systems
@@ -27,7 +28,7 @@
 
 ### In development
 
-* [Nintendo 64 (n64)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Nintendo-64-(n64))
+* [Sega Dreamcast (dc)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Sega-Dreamcast-(dc))
 
 The guides below are for ArkOS-G80CA; once they are above this marker, they are relevant.
 
@@ -60,7 +61,6 @@ The guides below are for ArkOS-G80CA; once they are above this marker, they are 
 * [Sega Genesis (genesis)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Sega-Genesis-(genesis))
 * [Sega CD (segacd)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Sega-CD-(segacd))
 * [Sega 32x (sega32x)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Sega-32x-(sega32x))
-* [Sega Dreamcast (dc)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Sega-Dreamcast-(dc))
 * [SNK Neo Geo (neogeo)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/SNK-Neo-Geo-(neogeo))
 * [SNK Neo Geo CD (neogeocd)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/SNK-Neo-Geo-CD-(neogeocd))
 * [Sony Playstation (psx)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Sony-Playstation-(psx))
