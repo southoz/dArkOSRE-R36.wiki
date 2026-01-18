@@ -27,7 +27,7 @@
 
 ### In development
 
-* [Nintendo 64 (n64)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Nintendo-64-(n64))
+* [Nintendo 64 (n64)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Nintendo-64-(n64))
 
 The guides below are for ArkOS-G80CA; once they are above this marker, they are relevant.
 
