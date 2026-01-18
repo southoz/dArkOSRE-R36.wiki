@@ -23,15 +23,17 @@ Before flashing — **very important** to avoid bricking or failed installs:
    - Rufus (Windows)
    - **Avoid** Balena Etcher if possible
 
-5. Insert the card (no second ROM card yet) → power on
+5. **Panel 9 only.** Copy the dtb files from [here](https://github.com/southoz/dArkOS-G80CA-RE/tree/main/files/DTB/Panel9) to the BOOT partition.
 
-6. First boot:  
+6. Insert the card (no second ROM card yet) → power on
+
+7. First boot:  
    → Blue screen appears → device expands partitions → auto-reboots
 
-7. Second boot:  
+8. Second boot:  
    → Blue screen again → expands `roms.tar` to EASYROMS partition → auto-reboots
 
-8. Final boot → you should land in EmulationStation 
+9. Final boot → you should land in EmulationStation 
 
 ### Adding ROMs on Second SD Card (Optional)
 
