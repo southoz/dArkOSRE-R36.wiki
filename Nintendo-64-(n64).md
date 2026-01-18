@@ -24,23 +24,6 @@ For this reason, Z Trigger is mapped to L1 and Left Trigger is mapped to L2. Thi
 
 ***
 
-# Mupen64Plus Emulator Guide for G80CA
-
-## Emulator Details
-
-| Emulator| [mupen64plus](https://github.com/mupen64plus) |
-|-------------|------------------------------|
-| Version | 2.0 |
-| Plugin | Rice |
-| ArkOS Details | [Christians GitHub](https://github.com/christianhaitian/arkos/wiki/ArkOS-Emulators-and-Ports-information#nintendo-64) |
-| EASYROMS Folder | n64 |
-| Linux Path | /roms/n64 |
-
-
-The Rice video plugin, while fast, does not support on-screen display of mupen64plus messages, including save state, load state, and increment state.
-
-***
-
 ## Controls
 
 <p align="center">
@@ -49,44 +32,85 @@ The Rice video plugin, while fast, does not support on-screen display of mupen64
 
 ### Emulator Game Controls
 
-| N64 | N64 Image | G80CA-MB | G80CA Image |
-|-----------|-----------|------------------------------|-------------|
-| A Button | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/n64/n64_button_a.png" alt="N64 A Button" height="50"> | B Button (Bottom) | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_b.png" alt="G80CA B Button" height="50"> |
-| B Button | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/n64/n64_button_b.png" alt="N64 B Button" height="50"> | Y Button (Left) | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_y.png" alt="G80CA Y Button" height="50"> |
-| Left Shoulder | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/n64/n64_left_trigger.png" alt="N64 Left Shoulder" height="50"> | L2 Button | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_l2.png" alt="G80CA L2 Button" height="50"> |
-| Left Trigger | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/n64/n64_z_trigger.png" alt="N64 Z Trigger" height="50"> | L1 Button | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_l1.png" alt="G80CA L1 Button" height="50"> |
-| Right Shoulder | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/n64/n64_right_trigger.png" alt="N64 Right Shoulder" height="50"> | R1 Button | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_r1.png" alt="G80CA R1 Button" height="50"> |
-| D-Pad Up | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/n64/n64_dpad_up.png" alt="N64 D-Pad Up" height="50"> | D-Pad Up | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/dpad_up.png" alt="G80CA D-Pad Up" height="50"> |
-| D-Pad Down |  | D-Pad Down | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/dpad_down.png" alt="G80CA D-Pad Down" height="50"> |
-| D-Pad Left |  | D-Pad Left | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/dpad_left.png" alt="G80CA D-Pad Left" height="50"> |
-| D-Pad Right |  | D-Pad Right | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/dpad_right.png" alt="G80CA D-Pad Right" height="50"> |
-| Start | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/n64/n64_button_start.png" alt="N64 Start Button" height="50"> | Start Button | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_start.png" alt="G80CA Start Button" height="50"> |
-| Analogue Up | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/n64/n64_analog_stick.png" alt="N64 Analog Stick" height="50"> | Left Analogue Up | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/thumb_left.png" alt="G80CA Left Analog" height="50"> |
-| Analogue Down | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/n64/n64_analog_stick.png" alt="N64 Analog Stick" height="50"> | Left Analogue Down | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/thumb_left.png" alt="G80CA Left Analog" height="50"> |
-| Analogue Left | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/n64/n64_analog_stick.png" alt="N64 Analog Stick" height="50"> | Left Analogue Left | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/thumb_left.png" alt="G80CA Left Analog" height="50"> |
-| Analogue Right | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/n64/n64_analog_stick.png" alt="N64 Analog Stick" height="50"> | Left Analogue Right | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/thumb_left.png" alt="G80CA Left Analog" height="50"> |
-| C Button Up | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/n64/n64_button_c_up.png" alt="N64 C Up Button" height="50"> | Right Analogue Up | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/thumb_right.png" alt="G80CA Right Analog" height="50"> |
-| C Button Down | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/n64/n64_button_c_down.png" alt="N64 C Down Button" height="50"> | Right Analogue Down | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/thumb_right.png" alt="G80CA Right Analog" height="50"> |
-| C Button Left | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/n64/n64_button_c_left.png" alt="N64 C Left Button" height="50"> | Right Analogue Left | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/thumb_right.png" alt="G80CA Right Analog" height="50"> |
-| C Button Right | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/n64/n64_button_c_right.png" alt="N64 C Right Button" height="50"> | Right Analogue Right | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/thumb_right.png" alt="G80CA Right Analog" height="50"> |
-
-### Emulator Controls
-| Action | Key/Combination | Images |
-|--------------|------------------------------|--------|
-| Pause  | Function | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_F1.png" alt="G80CA Function Button" height="50"> | 
-| Quit | Start + Select | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_start.png" alt="G80CA Start Button" height="50"> + <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_select.png" alt="G80CA Select Button" height="50"> | 
-| Save State | Select + B Button | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_select.png" alt="G80CA Select Button" height="50"> + <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_b.png" alt="G80CA B Button" height="50"> | 
-| Load State | Select + A Button | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_select.png" alt="G80CA Select Button" height="50"> + <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_a.png" alt="G80CA A Button" height="50"> |
-| Next State | Select + Y Button | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_select.png" alt="G80CA Select Button" height="50"> + <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_y.png" alt="G80CA Y Button" height="50"> |
-| Gameshark | Select + X Button | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_select.png" alt="G80CA Select Button" height="50"> + <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_x.png" alt="G80CA X Button" height="50"> |
+| N64 Control | G80CA Control |
+|-------------|---------------|
+| <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/n64/n64_button_a.png" alt="N64 A Button" height="50"><br>A Button | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_b.png" alt="G80CA B Button" height="50"><br>B Button (Bottom) |
+| <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/n64/n64_button_b.png" alt="N64 B Button" height="50"><br>B Button | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_y.png" alt="G80CA Y Button" height="50"><br>Y Button (Left) |
+| <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/n64/n64_left_trigger.png" alt="N64 Left Shoulder" height="50"><br>Left Shoulder | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_l2.png" alt="G80CA L2 Button" height="50"><br>L2 Button |
+| <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/n64/n64_z_trigger.png" alt="N64 Z Trigger" height="50"><br>Left Trigger | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_l1.png" alt="G80CA L1 Button" height="50"><br>L1 Button |
+| <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/n64/n64_right_trigger.png" alt="N64 Right Shoulder" height="50"><br>Right Shoulder | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_r1.png" alt="G80CA R1 Button" height="50"><br>R1 Button |
+| <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/n64/n64_dpad_up.png" alt="N64 D-Pad Up" height="50"><br>D-Pad Up | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/dpad_up.png" alt="G80CA D-Pad Up" height="50"><br>D-Pad Up |
+| <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/n64/n64_dpad_down.png" alt="N64 D-Pad Down" height="50"><br>D-Pad Down | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/dpad_down.png" alt="G80CA D-Pad Down" height="50"><br>D-Pad Down |
+| <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/n64/n64_dpad_left.png" alt="N64 D-Pad Left" height="50"><br>D-Pad Left | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/dpad_left.png" alt="G80CA D-Pad Left" height="50"><br>D-Pad Left |
+| <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/n64/n64_dpad_right.png" alt="N64 D-Pad Right" height="50"><br>D-Pad Right | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/dpad_right.png" alt="G80CA D-Pad Right" height="50"><br>D-Pad Right |
+| <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/n64/n64_button_start.png" alt="N64 Start Button" height="50"><br>Start | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_start.png" alt="G80CA Start Button" height="50"><br>Start Button |
+| <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/n64/n64_analog_stick.png" alt="N64 Analog Stick" height="50"><br>Analogue Up | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/thumb_left.png" alt="G80CA Left Analog" height="50"><br>Left Analogue Up |
+| <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/n64/n64_analog_stick.png" alt="N64 Analog Stick" height="50"><br>Analogue Down | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/thumb_left.png" alt="G80CA Left Analog" height="50"><br>Left Analogue Down |
+| <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/n64/n64_analog_stick.png" alt="N64 Analog Stick" height="50"><br>Analogue Left | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/thumb_left.png" alt="G80CA Left Analog" height="50"><br>Left Analogue Left |
+| <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/n64/n64_analog_stick.png" alt="N64 Analog Stick" height="50"><br>Analogue Right | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/thumb_left.png" alt="G80CA Left Analog" height="50"><br>Left Analogue Right |
+| <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/n64/n64_button_c_up.png" alt="N64 C Up Button" height="50"><br>C Button Up | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/thumb_right.png" alt="G80CA Right Analog" height="50"><br>Right Analogue Up |
+| <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/n64/n64_button_c_down.png" alt="N64 C Down Button" height="50"><br>C Button Down | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/thumb_right.png" alt="G80CA Right Analog" height="50"><br>Right Analogue Down |
+| <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/n64/n64_button_c_left.png" alt="N64 C Left Button" height="50"><br>C Button Left | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/thumb_right.png" alt="G80CA Right Analog" height="50"><br>Right Analogue Left |
+| <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/n64/n64_button_c_right.png" alt="N64 C Right Button" height="50"><br>C Button Right | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/thumb_right.png" alt="G80CA Right Analog" height="50"><br>Right Analogue Right |
 
 *** 
+# Mupen64Plus Emulator Guide for G80CA
+
+## Emulator Details
+
+| Emulator| [mupen64plus](https://github.com/mupen64plus) |
+|-------------|------------------------------|
+| Version | 2.0 |
+| Plugin | Rice |
+| EASYROMS Folder | n64 |
+| Linux Path | /roms/n64 |
+
+
+The Rice video plugin, while fast, does not support on-screen display of mupen64plus messages, including save state, load state, and increment state.
+
+***
+
+### Emulator Hotkeys
+
+These combinations allow quick access to emulator features like saving/loading states and fast-forwarding.
+
+| Action          | Key/Combination                                                                 |
+|-----------------|---------------------------------------------------------------------------------|
+| Pause     | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_F1.png" alt="Function" height="50">        |
+| Quit PSP        | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_start.png" alt="Start" height="50"> + <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_select.png" alt="Select" height="50"> |
+| Reset PSP       | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_l3.png" alt="L3" height="50"> + <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_r2.png" alt="R2" height="50"> |
+| Save State      | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_l3.png" alt="L3" height="50"> + <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_b.png" alt="B" height="50"> (Bottom) |
+| Load State      | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_l3.png" alt="L3" height="50"> + <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_a.png" alt="A" height="50"> (Right) |
+| Prev State      | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_l3.png" alt="L3" height="50"> + <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_y.png" alt="Y" height="50"> (Left) |
+| Next State      | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_l3.png" alt="L3" height="50"> + <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_x.png" alt="X" height="50"> (Top) |
+| Screenshot      | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_l3.png" alt="L3" height="50"> + <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_select.png" alt="Select" height="50"> |
+
+***
 
 ## Files and configuration
 
 To support per-game configurations on first boot, the play_joystick entry is extracted from/opt/mupen64plus/InputAutoCfg.ini and copied to /roms/n64/control/Sample.ini. The file /opt/mupen64plus/InputAutoCfg.ini is copied to a separate file, deleted, and a symbolic link is created from /roms/n64/control/Sample.ini to /opt/mupen64plus/InputAutoCfg.ini
 
-For detailed views of the configuration files (e.g., `controls.ini`, `ppsspp.ini.sdl`), check the GitHub repository:
+For detailed views of the configuration files (e.g., `mupen64plus.cfg`, `Default-InputAutoCfg.ini`), check the GitHub repository:
 
 - [mupen64plus.cfg](https://github.com/southoz/dArkOS-G80CA-RE/blob/main/files/ROOTFS/home/ark/.config/mupen64plus/mupen64plus.cfg)
 - [Default-InputAutoCfg.in](https://github.com/southoz/dArkOS-G80CA-RE/blob/main/files/ROOTFS/opt/mupen64plus/Default-InputAutoCfg.ini)
+
+***
+
+# Retroarch Parallel 64 Emulator Guide for G80CA
+
+## Emulator Details
+
+| Emulator| [Retroarch32](https://docs.libretro.com/) |
+|-------------|------------------------------|
+| Version | 1.2.1 |
+| Core | Parallel N64 |
+| ROMS Folder | n64 |
+| Linux Path | /roms/n64 |
+
+***
+
+### Emulator Hotkeys
+
+Retroarch hotkeys are found [here](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Retroarch)
