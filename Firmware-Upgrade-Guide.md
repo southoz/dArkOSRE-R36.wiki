@@ -38,9 +38,9 @@ This is the recommended setup. Your ROMs are separate, so upgrading just involve
    - Insert your current OS SD card into your computer.
    - Flash with your favourite flashing utility.
 
-5. **Panel 9 Devices Only – DTB Fix** (TBA)
+5. **Panel 9 Devices Only – DTB Fix**
    - After flashing, safely eject and re-insert the SD card — your computer will show a **BOOT** partition.
-   - Download the special Panel 9 DTB file: 
+   - Download the sPanel 9 DTB files from [here](https://github.com/southoz/dArkOS-G80CA-RE/tree/main/files/DTB/Panel9).
    - Copy it to the **BOOT** partition root.
 
 6. **Insert and Boot**
