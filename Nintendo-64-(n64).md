@@ -1,3 +1,24 @@
+# Nintendo 64 Emulations
+
+* The default emulator is the Retroarch Parallel 64 emulator; however, where compatible, the standalone mupen64plus with the rice video plugin is faster.
+* To change to mupen64plus:
+   * Select **Emulator Settings**
+   * Select N64
+   * Change **EMULATOR** to **STANDALONE-RICE**
+
+* [Mupen64Plus](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Nintendo-64-%28n64%29/_edit#mupen64plus-emulator-guide-for-g80ca)
+* [Parallel 64]()
+
+## Ergonomics
+
+When using a real N64 joystick, there are two modes: Analogue and Z Trigger or D-Pad and Left Trigger. For this reason, Z Trigger is mapped to L1 and Left Trigger is mapped to L2. This mapping makes the G80CA-MB more ergonomic.
+
+<p align="center">
+<img width="925" height="238" alt="image" src="https://github.com/user-attachments/assets/147b6bdd-cc83-49d3-aab6-0df96f06c2c6" />
+<p>
+
+***
+
 # Mupen64Plus Emulator Guide for G80CA
 
 ## Emulator Details
@@ -14,15 +35,7 @@
 The Rice video plugin, while fast, does not support on-screen display of mupen64plus messages, including save state, load state, and increment state.
 
 ***
-## Ergonomics
 
-When using a real N64 joystick, there are two modes: Analogue and Z Trigger or D-Pad and Left Trigger. For this reason, Z Trigger is mapped to L1 and Left Trigger is mapped to L2. This mapping makes the G80CA-MB more ergonomic.
-
-<p align="center">
-<img width="925" height="238" alt="image" src="https://github.com/user-attachments/assets/147b6bdd-cc83-49d3-aab6-0df96f06c2c6" />
-<p>
-
-***
 ## Controls
 
 <p align="center">
@@ -38,7 +51,7 @@ When using a real N64 joystick, there are two modes: Analogue and Z Trigger or D
 | Left Shoulder | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/n64/n64_left_trigger.png" alt="N64 Left Shoulder" height="50"> | L2 Button | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_l2.png" alt="G80CA L2 Button" height="50"> |
 | Left Trigger | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/n64/n64_z_trigger.png" alt="N64 Z Trigger" height="50"> | L1 Button | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_l1.png" alt="G80CA L1 Button" height="50"> |
 | Right Shoulder | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/n64/n64_right_trigger.png" alt="N64 Right Shoulder" height="50"> | R1 Button | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_r1.png" alt="G80CA R1 Button" height="50"> |
-| D-Pad Up |  | D-Pad Up | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/dpad_up.png" alt="G80CA D-Pad Up" height="50"> |
+| D-Pad Up | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/n64/n64_dpad_up.png" alt="N64 D-Pad Up" height="50"> | D-Pad Up | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/dpad_up.png" alt="G80CA D-Pad Up" height="50"> |
 | D-Pad Down |  | D-Pad Down | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/dpad_down.png" alt="G80CA D-Pad Down" height="50"> |
 | D-Pad Left |  | D-Pad Left | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/dpad_left.png" alt="G80CA D-Pad Left" height="50"> |
 | D-Pad Right |  | D-Pad Right | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/dpad_right.png" alt="G80CA D-Pad Right" height="50"> |
