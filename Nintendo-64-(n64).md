@@ -9,6 +9,9 @@
 * [Mupen64Plus](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Nintendo-64-(n64)#mupen64plus-emulator-guide-for-g80ca)
 * [Parallel 64](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Nintendo-64-(n64)#retroarch-parallel-64-emulator-guide-for-g80ca)
 
+* The in-game [controls](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Nintendo-64-(n64)#controls) for both emulators are consistent.
+
+
 ## Ergonomics
 
 When using a real N64 joystick, there are three modes: 
