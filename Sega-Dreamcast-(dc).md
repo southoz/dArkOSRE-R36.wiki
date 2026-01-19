@@ -39,7 +39,7 @@
 | Analog Right | Left Analogue Right |
 
 ***
-
+# Retroarch Parallel 64 Emulator Guide for G80CA
 
 ## Emulator Details
 
