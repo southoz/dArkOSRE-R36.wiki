@@ -5,7 +5,7 @@
 * To change to mupen64plus:
    * Select **Emulator Settings**
    * Select Dreamcast
-   * Change **EMULATOR** to **Retrorun32**
+   * Change **EMULATOR** to **RETRORUN32**
 
 * [Retroarch Flycast](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Sega-Dreamcast-(dc)#retroarch-flycast-emulator-guide-for-g80ca)
 * [Retrorun](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Sega-Dreamcast-(dc)#retrorun32-flycast-emulator-guide-for-g80ca)
@@ -84,7 +84,7 @@ BIOS Files must be included for full-speed emulation.
 
 | Action          | Key/Combination                                                                 |
 |-----------------|---------------------------------------------------------------------------------|
-| Quit Dreamcast  | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_start.png" alt="Start" height="50"> + <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_select.png" alt="Select" height="50"> |
+| Quit Dreamcast<br>(Press Twice)</br>  | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_start.png" alt="Start" height="50"> + <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_select.png" alt="Select" height="50"> |
 
 *** 
 
