@@ -21,24 +21,23 @@
 </p>
 
 ### Emulator Game Controls
-
-| Dreamcast | G80CA-MB |
-|-------------|------------------------------|
-| Circle | A Button (Right) |
-| Square | B Button (Bottom) |
-| Triangle | X Button (Top) |
-| Square | Y Button (Left) |
-| Left Trigger | L1 Button |
-| Right Trigger | R1 Button |
-| D-Pad Up | D-Pad Up |
-| D-Pad Down | D-Pad Down |
-| D-Pad Left | D-Pad Left |
-| D-Pad Right | D-Pad Right |
-| Start | Start Button |
-| Analog Up | Left Analogue Up |
-| Analog Down | Left Analogue Down |
-| Analog Left | Left Analogue Left |
-| Analog Right | Left Analogue Right |
+| Dreamcast Control | G80CA Control |
+|-------------|---------------|
+| <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/dreamcast/dreamcast_button_b.png" alt="Dreamcast B Button" height="50"><br>B Button (Right) | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_a.png" alt="G80CA A Button" height="50"><br>A Button (Right) |
+| <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/dreamcast/dreamcast_button_a.png" alt="Dreamcast A Button" height="50"><br>A Button (Bottom) | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_b.png" alt="G80CA B Button" height="50"><br>B Button (Bottom) |
+| <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/dreamcast/dreamcast_button_y.png" alt="Dreamcast Y Button" height="50"><br>Y Button (Top) | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_x.png" alt="G80CA X Button" height="50"><br>X Button (Top) |
+| <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/dreamcast/dreamcast_button_x.png" alt="Dreamcast X Button" height="50"><br>X Button (Left) | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_y.png" alt="G80CA Y Button" height="50"><br>Y Button (Left) |
+| <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/dreamcast/dreamcast_left_trigger.png" alt="Dreamcast Left Trigger" height="50"><br>Left Trigger | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_l1.png" alt="G80CA L1 Button" height="50"><br>L1 Button |
+| <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/dreamcast/dreamcast_right_trigger.png" alt="Dreamcast Right Trigger" height="50"><br>Right Trigger | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_r1.png" alt="G80CA R1 Button" height="50"><br>R1 Button |
+| <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/dreamcast/dreamcast_dpad_up.png" alt="Dreamcast D-Pad Up" height="50"><br>D-Pad Up | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/dpad_up.png" alt="G80CA D-Pad Up" height="50"><br>D-Pad Up |
+| <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/dreamcast/dreamcast_dpad_down.png" alt="Dreamcast D-Pad Down" height="50"><br>D-Pad Down | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/dpad_down.png" alt="G80CA D-Pad Down" height="50"><br>D-Pad Down |
+| <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/dreamcast/dreamcast_dpad_left.png" alt="Dreamcast D-Pad Left" height="50"><br>D-Pad Left | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/dpad_left.png" alt="G80CA D-Pad Left" height="50"><br>D-Pad Left |
+| <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/dreamcast/dreamcast_dpad_right.png" alt="Dreamcast D-Pad Right" height="50"><br>D-Pad Right | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/dpad_right.png" alt="G80CA D-Pad Right" height="50"><br>D-Pad Right |
+| <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/dreamcast/dreamcast_button_start.png" alt="Dreamcast Start Button" height="50"><br>Start | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_start.png" alt="G80CA Start Button" height="50"><br>Start Button |
+| <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/dreamcast/dreamcast_analog_stick.png" alt="Dreamcast Analog Stick" height="50"><br>Analog Up | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/thumb_left.png" alt="G80CA Left Analog" height="50"><br>Left Analogue Up |
+| <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/dreamcast/dreamcast_analog_stick.png" alt="Dreamcast Analog Stick" height="50"><br>Analog Down | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/thumb_left.png" alt="G80CA Left Analog" height="50"><br>Left Analogue Down |
+| <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/dreamcast/dreamcast_analog_stick.png" alt="Dreamcast Analog Stick" height="50"><br>Analog Left | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/thumb_left.png" alt="G80CA Left Analog" height="50"><br>Left Analogue Left |
+| <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/dreamcast/dreamcast_analog_stick.png" alt="Dreamcast Analog Stick" height="50"><br>Analog Right | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/thumb_left.png" alt="G80CA Left Analog" height="50"><br>Left Analogue Right |
 
 ***
 
@@ -46,7 +45,7 @@
 
 ## Emulator Details
 
-| Emulator | [Retroarch32](https://github.com/hrydgard/ppsspp) |
+| Emulator | [Retroarch32](https://docs.libretro.com/library/flycast/) |
 |-------------|------------------------------|
 | Core | Flycast |
 | Core Name | lr-flycast |
@@ -68,7 +67,7 @@ Retroarch hotkeys are found [here](https://github.com/southoz/dArkOS-G80CA-RE/wi
 
 ## Emulator Details
 
-| Emulator | [Retrorun32] |
+| Emulator | Retrorun32 |
 |-------------|------------------------------|
 | Core | Flycast |
 | Core Name | lr-flycast |
