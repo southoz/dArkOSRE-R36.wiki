@@ -1,6 +1,6 @@
 # Dreamcast Emulations
 
-* The default emulator is the Retroarch Flycast core; however, Retrorun32 is significantly faster. With Retrorun32 there is a need to sacrifice functionality for speed.
+* The default emulator is the Retroarch Flycast core; however, Retrorun32 is faster. With Retrorun32 there is a need to sacrifice some Retroarch functionality for speed.
 
 * To change to mupen64plus:
    * Select **Emulator Settings**
@@ -82,9 +82,7 @@ BIOS Files must be included for full-speed emulation.
 
 ### Emulator Hotkeys
 
-| Action          | Key/Combination                                                                 |
-|-----------------|---------------------------------------------------------------------------------|
-| Quit Dreamcast<br>(Press Twice)</br>  | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_start.png" alt="Start" height="50"> + <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_select.png" alt="Select" height="50"> |
+Retroarch hotkeys are found [here](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Retrorun-Hotkeys)
 
 *** 
 
