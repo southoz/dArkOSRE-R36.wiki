@@ -7,8 +7,8 @@
    * Select Dreamcast
    * Change **EMULATOR** to **Retrorun32**
 
-* [Retroarch Flycast](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Nintendo-64-(n64)#mupen64plus-emulator-guide-for-g80ca)
-* [Retrorun](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Nintendo-64-(n64)#retroarch-parallel-64-emulator-guide-for-g80ca)
+* [Retroarch Flycast](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Sega-Dreamcast-(dc)#retroarch-flycast-emulator-guide-for-g80ca)
+* [Retrorun](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Sega-Dreamcast-(dc)#retrorun32-flycast-emulator-guide-for-g80ca)
 
 * The in-game [controls](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Nintendo-64-(n64)#controls) for both emulators are consistent.
 
