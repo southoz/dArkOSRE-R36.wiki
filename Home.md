@@ -8,7 +8,7 @@
 **Bringing the pure dArkOS experience to your RK3326-based handheld.** Perfect for retro emulation on G80CA hardware with tweaks for seamless performance, controls, and battery management.
 
 ## 🚀 Quick Overview
-- **Base**: Modified aArkOS RG351MP firmware with dArkOS hardware layer compatibility.
+- **Base**: Modified dArkOS RG351MP firmware with dArkOS hardware layer compatibility.
 - **Target**: G80CA-MB V1.2 clones (R36S-style devices with Panel 8 or 9 screens).
 - **Key Enhancements**:
   - Function button integration.
@@ -30,12 +30,10 @@ The device's LED is fully managed by dArkOS Battery LED services.
 ## 📥 Installation & Updates
 - **Fresh Install**: [Firmware Installation Guide](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Firmware-Installation)
   - Supports **Panel 8** (standard DTB) & **Panel 9** (DTB swap required).
-  - Use Balena Etcher; verify SHA1 hash; first boot expands partitions.
 - **Upgrade (Preserve ROMs)**: [Firmware Upgrade Guide](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Firmware-Upgrade-Guide)
   - Dual-SD setup recommended (OS on right slot, ROMs on left EASYROMS).
 
 ## ⚠️ Known Limitations & Issues
-- **Panel 9**: not currently supported, if you have a Panel 9 device and want to be involved, raise an issue.
 - USB Tethering
 
 ## 🛠️ Troubleshooting
