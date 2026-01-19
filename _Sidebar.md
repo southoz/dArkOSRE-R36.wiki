@@ -17,6 +17,7 @@
 
 ### Handheld Systems
 
+* [Sega Dreamcast (dc)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Sega-Dreamcast-(dc))
 * [Sony Playstation Portable (psp)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Sony-Playstation-Portable-(psp))
 
 ### Ports and Recompilations
@@ -28,7 +29,7 @@
 
 ### In development
 
-* [Sega Dreamcast (dc)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Sega-Dreamcast-(dc))
+* [Nintendo DS (nds)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Nintendo-DS-(nds))
 
 The guides below are for ArkOS-G80CA; once they are above this marker, they are relevant.
 
@@ -71,7 +72,6 @@ The guides below are for ArkOS-G80CA; once they are above this marker, they are 
 * [Nintendo GameBoy (gb)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Nintendo-GameBoy-(gb))
 * [Nintendo Gameboy Advanced (gba)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Nintendo-Gameboy-Advanced-(gba))
 * [Nintendo Gameboy Color (gbc)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Nintendo-Gameboy-Color-(gbc))
-* [Nintendo DS (nds)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Nintendo-DS-(nds))
 * [Sega Game Gear (gamegear)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Sega-Game-Gear-(gamegear))
 * [SNK Neo Geo Pocket (ngp)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/SNK-Neo-Geo-Pocket-(ngp))
 * [SNK Neo Geo Pocket Color (ngpc)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/SNK-Neo-Geo-Pocket-Color-(ngpc))
