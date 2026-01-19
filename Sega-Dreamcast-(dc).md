@@ -16,7 +16,9 @@
 
 ## Controls
 
+<p align = "center">
 <img width="600" height="600" alt="image" src="https://github.com/user-attachments/assets/e485f932-a44a-4f58-84c6-d7876d5ba05e" />
+</p>
 
 ### Emulator Game Controls
 
@@ -39,11 +41,34 @@
 | Analog Right | Left Analogue Right |
 
 ***
-# Retroarch Parallel 64 Emulator Guide for G80CA
+
+# Retroarch Flycast Emulator Guide for G80CA
 
 ## Emulator Details
 
 | Emulator | [Retroarch32](https://github.com/hrydgard/ppsspp) |
+|-------------|------------------------------|
+| Core | Flycast |
+| Core Name | lr-flycast |
+| ROMS Folder | dreamcast |
+| Linux Path | /roms/dreamcast |
+| BIOS File | /bios/dc/dc_boot.bin |
+| BIOS File | /bios/dc/dc_flash.bin |
+
+BIOS Files must be included for full-speed emulation.
+
+***
+### Emulator Hotkeys
+
+Retroarch hotkeys are found [here](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Retroarch)
+
+*** 
+
+# Retrorun32 Flycast Emulator Guide for G80CA
+
+## Emulator Details
+
+| Emulator | [Retrorun32] |
 |-------------|------------------------------|
 | Core | Flycast |
 | Core Name | lr-flycast |
