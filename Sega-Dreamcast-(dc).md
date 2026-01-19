@@ -17,7 +17,7 @@
 ## Controls
 
 <p align = "center">
-<img width="600" height="600" alt="image" src="https://github.com/user-attachments/assets/e485f932-a44a-4f58-84c6-d7876d5ba05e" />
+<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/e485f932-a44a-4f58-84c6-d7876d5ba05e" />
 </p>
 
 ### Emulator Game Controls
@@ -80,9 +80,12 @@ Retroarch hotkeys are found [here](https://github.com/southoz/dArkOS-G80CA-RE/wi
 BIOS Files must be included for full-speed emulation.
 
 ***
+
 ### Emulator Hotkeys
 
-Retroarch hotkeys are found [here](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Retroarch)
+| Action          | Key/Combination                                                                 |
+|-----------------|---------------------------------------------------------------------------------|
+| Quit Dreamcast  | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_start.png" alt="Start" height="50"> + <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_select.png" alt="Select" height="50"> |
 
 *** 
 
