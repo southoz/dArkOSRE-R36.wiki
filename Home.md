@@ -1,4 +1,4 @@
-# 🕹️ dArkOS-G80CA-SE Wiki
+# 🕹️ dArkOS-G80CA-RE Wiki
 
 <p align="center">
 <img width="408" height="640" alt="image" src="https://github.com/user-attachments/assets/d0334598-9296-466f-8e6e-4ca2e15daf70" />
