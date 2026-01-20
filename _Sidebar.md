@@ -14,11 +14,12 @@
 ### Console Systems
 
 * [Nintendo 64 (n64)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Nintendo-64-(n64))
+* [Sega Dreamcast (dc)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Sega-Dreamcast-(dc))
 * [Sega Saturn (saturn)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Sega-Saturn-(saturn))
 
 ### Handheld Systems
 
-* [Sega Dreamcast (dc)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Sega-Dreamcast-(dc))
+* [Nintendo DS (nds)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Nintendo-DS-(nds))
 * [Sony Playstation Portable (psp)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Sony-Playstation-Portable-(psp))
 
 ### Ports and Recompilations
@@ -30,7 +31,7 @@
 
 ### In development
 
-* [Nintendo DS (nds)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Nintendo-DS-(nds))
+
 
 The guides below are for ArkOS-G80CA; once they are above this marker, they are relevant.
 
