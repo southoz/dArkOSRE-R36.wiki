@@ -20,6 +20,7 @@
 ### Handheld Systems
 
 * [Nintendo DS (nds)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Nintendo-DS-(nds))
+* [Nintendo Gameboy Advanced (gba)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Nintendo-Gameboy-Advanced-(gba))
 * [Sony Playstation Portable (psp)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Sony-Playstation-Portable-(psp))
 
 ### Ports and Recompilations
@@ -32,7 +33,8 @@
 ### In development
 
 * [Sony Playstation (psx)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Sony-Playstation-(psx))
-* [Nintendo Gameboy Advanced (gba)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Nintendo-Gameboy-Advanced-(gba))
+* [Super Nintendo Entertainment System (snes)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Nintendo-Super-Nintendo-Entertainment-System-(snes))
+* [Nintendo Super Famicom (sfc)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Nintendo-Super-Famicom-(sfc))
 
 The guides below are for ArkOS-G80CA; once they are above this marker, they are relevant.
 
@@ -57,8 +59,6 @@ The guides below are for ArkOS-G80CA; once they are above this marker, they are 
 * [Nintendo Entertainment System (nes)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Nintendo-Entertainment-System-(nes))
 * [Nintendo Famicom (famicom)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Nintendo-Famicom-(famicom))
 * [Nintendo Famicom Disk System (fds)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Nintendo-Famicom-Disk-System-(fds))
-* [Nintendo Super Nintendo Entertainment System (snes)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Nintendo-Super-Nintendo-Entertainment-System-(snes))
-* [Nintendo Super Famicom (sfc)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Nintendo-Super-Famicom-(sfc))
 * [Sega SG‐1000 (sg‐1000)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Sega-SG%E2%80%901000-(sg%E2%80%901000))
 * [Sega Master System (mastersystem)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Sega-Master-System-(mastersystem))
 * [Sega Megadrive (megadrive)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Sega-Megadrive-(megadrive))
