@@ -31,7 +31,8 @@
 
 ### In development
 
-
+* [Sony Playstation (psx)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Sony-Playstation-(psx))
+* [Nintendo Gameboy Advanced (gba)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Nintendo-Gameboy-Advanced-(gba))
 
 The guides below are for ArkOS-G80CA; once they are above this marker, they are relevant.
 
@@ -66,17 +67,17 @@ The guides below are for ArkOS-G80CA; once they are above this marker, they are 
 * [Sega 32x (sega32x)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Sega-32x-(sega32x))
 * [SNK Neo Geo (neogeo)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/SNK-Neo-Geo-(neogeo))
 * [SNK Neo Geo CD (neogeocd)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/SNK-Neo-Geo-CD-(neogeocd))
-* [Sony Playstation (psx)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Sony-Playstation-(psx))
+
 ### Handheld Systems
 * [Atari Lynx (atarilynx}](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Atari-Lynx-(atarilynx))
 * [Bandai WonderSwan (wonderswan)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Bandai-WonderSwan-(wonderswan))
 * [Bandai WonderSwan Color (wonderswancolor)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Bandai-WonderSwan-Color-(wonderswancolor))
 * [Nintendo GameBoy (gb)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Nintendo-GameBoy-(gb))
-* [Nintendo Gameboy Advanced (gba)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Nintendo-Gameboy-Advanced-(gba))
 * [Nintendo Gameboy Color (gbc)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Nintendo-Gameboy-Color-(gbc))
 * [Sega Game Gear (gamegear)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Sega-Game-Gear-(gamegear))
 * [SNK Neo Geo Pocket (ngp)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/SNK-Neo-Geo-Pocket-(ngp))
 * [SNK Neo Geo Pocket Color (ngpc)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/SNK-Neo-Geo-Pocket-Color-(ngpc))
+
 ### Computer Systems
 * [Amiga (amiga)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Amiga-(amiga))
 * [Amstrad CPC (amstradcpc)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Amstrad-CPC-(amstradcpc))
