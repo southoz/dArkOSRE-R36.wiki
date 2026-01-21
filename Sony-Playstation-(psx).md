@@ -1,13 +1,15 @@
 ## Emulator Details
 
-| Emulator| [Retroarch32](https://github.com/hrydgard/ppsspp) |
+| Emulator| [Retroarch32](https://docs.libretro.com/library/pcsx_rearmed/) |
 |-------------|------------------------------|
 | Core | PSX Rearmed Rumble |
 | Core Name | PCSX-Rearmed |
-| ArkOS Details | [Christians GitHub](https://github.com/christianhaitian/arkos/wiki/ArkOS-Emulators-and-Ports-information#playstation-1-psx) |
-| EASYROMS Folder | psx |
+| ROMS Folder | psx |
 | Linux Path | /roms/psx |
 | BIOS File | /bios/psxonpsp660.bin |
+
+* Controller remap has been created to default to dualshock controller.
+* Show BIOS has been enabled in Core Options for nostalgia reasons.
 
 ***
 
@@ -45,117 +47,6 @@
 | Right Analog Right | Right Analogue Right |
 
 ### Emulator Controls
-| Action | Key/Combination |
-|-|-|
-| Retroarch Menu | Function | 
-| Quit Retroarch | Start + Select | 
-| Save State | Select+ B Button | 
-| Load State | Select + A Button |
-| Prev State | Select + Y Button | 
-| Next State | Select + X Button | 
-| Fast Fwd | Select + D-Pad Right |
-| Rewind | Select + D-Pad Left | 
 
-*** 
-
-## Retroarch Core options
-
-### PSX Rearmed Core Options 
-/home/ark/.config/retroarch32/retroarch-core-options.cfg
-
-```
-pcsx_rearmed_analog_axis_modifier = "circle"
-pcsx_rearmed_analog_combo = "l1+r1+select"
-pcsx_rearmed_async_cd = "sync"
-pcsx_rearmed_bios = "auto"
-pcsx_rearmed_cd_readahead = "12"
-pcsx_rearmed_cd_turbo = "disabled"
-pcsx_rearmed_crosshair1 = "disabled"
-pcsx_rearmed_crosshair2 = "disabled"
-pcsx_rearmed_display_fps_v2 = "disabled"
-pcsx_rearmed_display_internal_fps = "disabled"
-pcsx_rearmed_dithering = "enabled"
-pcsx_rearmed_drc = "enabled"
-pcsx_rearmed_drc_thread = "auto"
-pcsx_rearmed_duping_enable = "enabled"
-pcsx_rearmed_exception_emulation = "disabled"
-pcsx_rearmed_fractional_framerate = "auto"
-pcsx_rearmed_frameskip = "0"
-pcsx_rearmed_frameskip_interval = "3"
-pcsx_rearmed_frameskip_threshold = "33"
-pcsx_rearmed_frameskip_type = "disabled"
-pcsx_rearmed_gpu_slow_llists = "auto"
-pcsx_rearmed_gpu_unai_blending = "enabled"
-pcsx_rearmed_gpu_unai_fast_lighting = "enabled"
-pcsx_rearmed_gpu_unai_ilace_force = "disabled"
-pcsx_rearmed_gpu_unai_lighting = "enabled"
-pcsx_rearmed_gpu_unai_pixel_skip = "disabled"
-pcsx_rearmed_gteregsunneeded = "disabled"
-pcsx_rearmed_gunconadjustratiox = "1.00"
-pcsx_rearmed_gunconadjustratioy = "1.00"
-pcsx_rearmed_gunconadjustx = "0"
-pcsx_rearmed_gunconadjusty = "0"
-pcsx_rearmed_icache_emulation = "enabled"
-pcsx_rearmed_idiablofix = "disabled"
-pcsx_rearmed_input_sensitivity = "1.00"
-pcsx_rearmed_inuyasha_fix = "disabled"
-pcsx_rearmed_konamigunadjustx = "0"
-pcsx_rearmed_konamigunadjusty = "0"
-pcsx_rearmed_memcard2 = "disabled"
-pcsx_rearmed_multitap = "disabled"
-pcsx_rearmed_multitap1 = "auto"
-pcsx_rearmed_multitap2 = "auto"
-pcsx_rearmed_negcon_deadzone = "0"
-pcsx_rearmed_negcon_response = "linear"
-pcsx_rearmed_neon_enhancement_enable = "disabled"
-pcsx_rearmed_neon_enhancement_no_main = "disabled"
-pcsx_rearmed_neon_enhancement_tex_adj_v2 = "enabled"
-pcsx_rearmed_neon_interlace_enable_v2 = "auto"
-pcsx_rearmed_nocdaudio = "enabled"
-pcsx_rearmed_nocompathacks = "disabled"
-pcsx_rearmed_nogteflags = "disabled"
-pcsx_rearmed_nosmccheck = "disabled"
-pcsx_rearmed_nostalls = "disabled"
-pcsx_rearmed_noxadecoding = "enabled"
-pcsx_rearmed_pad1type = "standard"
-pcsx_rearmed_pad2type = "standard"
-pcsx_rearmed_pad3type = "none"
-pcsx_rearmed_pad4type = "none"
-pcsx_rearmed_pad5type = "none"
-pcsx_rearmed_pad6type = "none"
-pcsx_rearmed_pad7type = "none"
-pcsx_rearmed_pad8type = "none"
-pcsx_rearmed_pe2_fix = "disabled"
-pcsx_rearmed_psxclock = "57"
-pcsx_rearmed_region = "auto"
-pcsx_rearmed_screen_centering = "auto"
-pcsx_rearmed_screen_centering_x = "0"
-pcsx_rearmed_screen_centering_y = "0"
-pcsx_rearmed_show_bios_bootlogo = "disabled"
-pcsx_rearmed_show_gpu_unai_settings = "disabled"
-pcsx_rearmed_show_input_settings = "disabled"
-pcsx_rearmed_show_overscan = "disabled"
-pcsx_rearmed_spu_interpolation = "simple"
-pcsx_rearmed_spu_reverb = "enabled"
-pcsx_rearmed_spu_thread = "disabled"
-pcsx_rearmed_spuirq = "disabled"
-pcsx_rearmed_vibration = "enabled"
-```
-
-### Core Configuration Directory Overides
-/home/ark/.config/retroarch/config/PCSX-ReARMed/psx.cfg
-
-```
-input_analog_deadzone = "0.200000"
-input_analog_sensitivity = "0.600000"
-state_slot = "0"
-```
-
-### PSX Rearmed Controller Remap 
-/home/ark/.config/retroarch32/config/remaps/TBA
-
-```
-TBA
-```
 
 
