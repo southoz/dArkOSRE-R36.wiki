@@ -3,10 +3,8 @@
 | Emulator| [Drastic](https://github.com/lcdyk0517) |
 |-|-|
 | Version | 2.5.2.0 |
-| EASYROMS Folder | nds |
+| ROMS Folder | nds |
 | Linux Path | /roms/nds |
-| BIOS File | /bios/nds_bios_arm7.bin |
-| BIOS File | /bios/nds_bios_arm9.bin |
 
 * Exit Emulator through the Drastic Menu via the function key.
 
@@ -22,13 +20,14 @@
 | NDS | G80CA-MB |
 |-|-|
 | A Button | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_a.png" alt="Button A" height="50"> |
-| B Button | B Button (Bottom) |
+| B Button | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_b.png" alt="Button B" height="50"> |
 | X Button | X Button (Top) |
 | Y Button | Y Button (Left) |
-| Left Sholder | L1 Button |
-| Right Sholder | R1 Button |
+| Left Sholder | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_l1.png" alt="Button L1" height="50"> |
+| Right Sholder | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_r1.png" alt="Button R1" height="50"> |
+| L2 | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_l2.png" alt="Button L2" height="50"> |
 | D-Pad Up | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/dpad_up.png" alt="D-Pad Up" height="50">  |
-| D-Pad Down | D-Pad Down |
+| D-Pad Down | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/dpad_down.png" alt="D-Pad Down" height="50"> |
 | D-Pad Left | D-Pad Left |
 | D-Pad Right | D-Pad Right |
 | Select | Select Button |
@@ -45,8 +44,9 @@ Swap Layout will change between screens when a single screen is focused.
 | Action  | Key |
 |-|-|
 | Drastic Menu | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_F1.png" alt="Button F1" height="50">  | 
-| Focus Screen | R2 | 
-| Swap Layout | L2 | 
+| Quit Drastic  | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_start.png" alt="Start" height="50"> + <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_select.png" alt="Select" height="50"> |
+| Focus Screen | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_r2.png" alt="Button R2" height="50"> | 
+| Swap Layout | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_l2.png" alt="Button L2" height="50"> | 
 | Switch NDS Screens | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_r3.png" alt="Thumb Right" height="50"> |
 
 ### Drastic Menu Controls
@@ -56,10 +56,10 @@ The back button serves as a delete key in some submenus and should not be confus
 | Drastic | G80CA-MB |
 |-|-|
 | Select | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_a.png" alt="Button A" height="50"> |
-| Back/Delete | B Button (Down) |
+| Back/Delete | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_b.png" alt="Button B" height="50"> |
 | Exit | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_F1.png" alt="Button F1" height="50"> |
 | Menu Up | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/dpad_up.png" alt="D-Pad Up" height="50">  |
-| Menu Down | D-Pad Down |
+| Menu Down | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/dpad_down.png" alt="D-Pad Down" height="50"> |
 | Menu Left | D-Pad Left |
 | Menu Right | D-Pad Right |
 
