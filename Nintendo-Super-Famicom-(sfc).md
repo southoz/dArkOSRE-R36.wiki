@@ -1,95 +1,39 @@
 ## Emulator Details
 
-| Emulator| [Retroarch](https://github.com/hrydgard/ppsspp) |
+| Emulator| [Retroarch](https://docs.libretro.com/library/snes9x/) |
 |-------------|------------------------------|
 | Core | Snes 9x |
 | Core Name | lr-snes9x |
-| ArkOS Details | [Christians GitHub](https://github.com/christianhaitian/arkos/wiki/ArkOS-Emulators-and-Ports-information#super-nintendo-entertainment-system-snessuper-famicom-sfc) |
-| EASYROMS Folder | sfc |
-| Linux Path | /roms/sfc |
+| ROMS Folder | snes|
+| Linux Path | /roms/snes |
 
 ***
 
 ## Controls
 
-![](https://docs.libretro.com/image/controller/snes.png)
+<p align="center">
+<img width="640" height="298" alt="image" src="https://github.com/user-attachments/assets/d9ee46c5-a8da-4d1e-a9e3-422c4476e2ef" />
+<p>
 
 ### Emulator Game Controls
 
-| SNES | G80CA-MB |
-|-|-|
-| Y Button | Y Button (Left) |
-| B Button | B Button (Bottom) |
-| A Button | A Button (Right) |
-| X Button | X Button (Top) |
-| Left Sholder | L1 |
-| Right Sholder | R1 |
-| D-Pad Up | D-Pad Up |
-| D-Pad Down | D-Pad Down |
-| D-Pad Left | D-Pad Left |
-| D-Pad Right | D-Pad Right |
-| Start | Start Button |
-| Select | Selects Button |
+| SFC Control | G80CA Control |
+|--------------|---------------|
+| Y Button | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_y.png" alt="G80CA Y Button" height="50"><br>Y Button (Left) |
+| B Button | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_b.png" alt="G80CA B Button" height="50"><br>B Button (Bottom) |
+| A Button | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_a.png" alt="G80CA A Button" height="50"><br>A Button (Right) |
+| X Button | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_x.png" alt="G80CA X Button" height="50"><br>X Button (Top) |
+| Left Shoulder | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_l1.png" alt="G80CA L1 Button" height="50"><br>L1 Button |
+| Right Shoulder | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_r1.png" alt="G80CA R1 Button" height="50"><br>R1 Button |
+| D-Pad Up | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/dpad_up.png" alt="G80CA D-Pad Up" height="50"><br>D-Pad Up |
+| D-Pad Down | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/dpad_down.png" alt="G80CA D-Pad Down" height="50"><br>D-Pad Down |
+| D-Pad Left | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/dpad_left.png" alt="G80CA D-Pad Left" height="50"><br>D-Pad Left |
+| D-Pad Right | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/dpad_right.png" alt="G80CA D-Pad Right" height="50"><br>D-Pad Right |
+| Start | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_start.png" alt="G80CA Start Button" height="50"><br>Start Button |
+| Select | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_select.png" alt="G80CA Select Button" height="50"><br>Select Button |
 
-### Emulator Controls
-| Action | Key/Combination |
-|-|-|
-| Retroarch Menu | Function | 
-| Quit Retroarch | Start + Select | 
-| Save State | Select+ B Button | 
-| Load State | Select + A Button |
-| Prev State | Select + Y Button | 
-| Next State | Select + X Button | 
-| Fast Fwd | Select + D-Pad Right |
-| Rewind | Select + D-Pad Left | 
+***
 
-*** 
+### Emulator Hotkeys
 
-## Retroarch Core options
-
-### Snes 9x Core Options 
-/home/ark/.config/retroarch/retroarch-core-options.cfg
-
-```
-snes9x_aspect = "4:3"
-snes9x_audio_interpolation = "gaussian"
-snes9x_blargg = "disabled"
-snes9x_block_invalid_vram_access = "enabled"
-snes9x_echo_buffer_hack = "disabled"
-snes9x_gfx_clip = "enabled"
-snes9x_gfx_hires = "enabled"
-snes9x_gfx_transp = "enabled"
-snes9x_hires_blend = "disabled"
-snes9x_justifier1_color = "Blue"
-snes9x_justifier1_crosshair = "4"
-snes9x_justifier2_color = "Pink"
-snes9x_justifier2_crosshair = "4"
-snes9x_layer_1 = "enabled"
-snes9x_layer_2 = "enabled"
-snes9x_layer_3 = "enabled"
-snes9x_layer_4 = "enabled"
-snes9x_layer_5 = "enabled"
-snes9x_lightgun_mode = "Lightgun"
-snes9x_overclock_cycles = "disabled"
-snes9x_overclock_superfx = "100%"
-snes9x_overscan = "enabled"
-snes9x_randomize_memory = "disabled"
-snes9x_reduce_sprite_flicker = "disabled"
-snes9x_region = "auto"
-snes9x_rifle_color = "White"
-snes9x_rifle_crosshair = "2"
-snes9x_show_advanced_av_settings = "disabled"
-snes9x_show_lightgun_settings = "disabled"
-snes9x_sndchan_1 = "enabled"
-snes9x_sndchan_2 = "enabled"
-snes9x_sndchan_3 = "enabled"
-snes9x_sndchan_4 = "enabled"
-snes9x_sndchan_5 = "enabled"
-snes9x_sndchan_6 = "enabled"
-snes9x_sndchan_7 = "enabled"
-snes9x_sndchan_8 = "enabled"
-snes9x_superscope_color = "White"
-snes9x_superscope_crosshair = "2"
-snes9x_superscope_reverse_buttons = "disabled"
-snes9x_up_down_allowed = "disabled"
-```
+Retroarch hotkeys are found [here](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Retroarch)
