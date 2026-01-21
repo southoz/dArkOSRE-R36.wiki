@@ -32,7 +32,7 @@
 ### In development
 
 * [Sony Playstation (psx)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Sony-Playstation-(psx))
-* [Nintendo Gameboy Advanced (gba)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Nintendo-Gameboy-Advanced-(gba))
+* [Nintendo Gameboy Advanced (gba)](https://github.com/southoz/sArkOS-G80CA-RE/wiki/Nintendo-Gameboy-Advanced-(gba))
 
 The guides below are for ArkOS-G80CA; once they are above this marker, they are relevant.
 
