@@ -14,6 +14,8 @@
 ### Console Systems
 
 * [Nintendo 64 (n64)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Nintendo-64-(n64))
+* [Super Nintendo Entertainment System (snes)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Nintendo-Super-Nintendo-Entertainment-System-(snes))
+* [Nintendo Super Famicom (sfc)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Nintendo-Super-Famicom-(sfc))
 * [Sega Dreamcast (dc)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Sega-Dreamcast-(dc))
 * [Sega Saturn (saturn)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Sega-Saturn-(saturn))
 
@@ -33,8 +35,13 @@
 ### In development
 
 * [Sony Playstation (psx)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Sony-Playstation-(psx))
-* [Super Nintendo Entertainment System (snes)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Nintendo-Super-Nintendo-Entertainment-System-(snes))
-* [Nintendo Super Famicom (sfc)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Nintendo-Super-Famicom-(sfc))
+* [Nintendo Entertainment System (nes)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Nintendo-Entertainment-System-(nes))
+* [Nintendo Famicom (famicom)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Nintendo-Famicom-(famicom))
+* [Nintendo Famicom Disk System (fds)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Nintendo-Famicom-Disk-System-(fds))
+* [Sega Megadrive (megadrive)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Sega-Megadrive-(megadrive))
+* [Sega Genesis (genesis)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Sega-Genesis-(genesis))
+* [Sega CD (segacd)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Sega-CD-(segacd))
+* [Sega 32x (sega32x)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Sega-32x-(sega32x))
 
 The guides below are for ArkOS-G80CA; once they are above this marker, they are relevant.
 
@@ -56,15 +63,8 @@ The guides below are for ArkOS-G80CA; once they are above this marker, they are 
 * [NEC PC Engine CD (pcenginecd)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/NEC-PC-Engine-CD-(pcenginecd))
 * [NEC Turbografx 16 (turbografx)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/NEC-Turbografx-16-(turbografx))
 * [NEC Turbografx 16 CD (turbografxcd)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/NEC-Turbografx-16-CD-(turbografxcd))
-* [Nintendo Entertainment System (nes)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Nintendo-Entertainment-System-(nes))
-* [Nintendo Famicom (famicom)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Nintendo-Famicom-(famicom))
-* [Nintendo Famicom Disk System (fds)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Nintendo-Famicom-Disk-System-(fds))
 * [Sega SG‐1000 (sg‐1000)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Sega-SG%E2%80%901000-(sg%E2%80%901000))
 * [Sega Master System (mastersystem)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Sega-Master-System-(mastersystem))
-* [Sega Megadrive (megadrive)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Sega-Megadrive-(megadrive))
-* [Sega Genesis (genesis)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Sega-Genesis-(genesis))
-* [Sega CD (segacd)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Sega-CD-(segacd))
-* [Sega 32x (sega32x)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Sega-32x-(sega32x))
 * [SNK Neo Geo (neogeo)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/SNK-Neo-Geo-(neogeo))
 * [SNK Neo Geo CD (neogeocd)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/SNK-Neo-Geo-CD-(neogeocd))
 
