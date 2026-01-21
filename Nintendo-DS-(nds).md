@@ -6,8 +6,8 @@
 | ROMS Folder | nds |
 | Linux Path | /roms/nds |
 
-* Drastic does not support combo keys. There are some Reddit posts suggesting that select + R1 and select + R2 are for game saves, but I was unable to make it work.
-* The drastic menu test is almost unreadable as it appears to be compiled for a 480x320 screen. This is a common complaint, and I was unable to change fonts because it is compiled into the binary.
+* Drastic does not support combo keys. There are some Reddit posts suggesting that select + R1 and select + R2 are for game saves, but I couldn't get it to work.
+* The drastic menu text is almost unreadable as it appears to be compiled for a 480x320 screen. This is a common complaint, and I was unable to change fonts because it is compiled into the binary.
 
 
 ***
