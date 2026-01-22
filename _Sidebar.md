@@ -18,6 +18,7 @@
 * [Nintendo Super Famicom (sfc)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Nintendo-Super-Famicom-(sfc))
 * [Sega Dreamcast (dc)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Sega-Dreamcast-(dc))
 * [Sega Saturn (saturn)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Sega-Saturn-(saturn))
+* [Sony Playstation (psx)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Sony-Playstation-(psx))
 
 ### Handheld Systems
 
@@ -34,7 +35,6 @@
 
 ### In development
 
-* [Sony Playstation (psx)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Sony-Playstation-(psx))
 * [Nintendo Entertainment System (nes)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Nintendo-Entertainment-System-(nes))
 * [Nintendo Famicom (famicom)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Nintendo-Famicom-(famicom))
 * [Nintendo Famicom Disk System (fds)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Nintendo-Famicom-Disk-System-(fds))
