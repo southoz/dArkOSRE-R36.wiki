@@ -9,11 +9,12 @@
 * **Advanced Drastic is not Drastic**, do not expect the screen manipulation to work in the same manner.
 * Hotkeys are supported, see below for details
 * 15 default screen views.
-* Customisable screen views.
+* Unlimited customisable screen views.
 * 9 Background Borders.
 * 6 Pointer options.
 * **Freeze the second screen** for faster emulation (on by default - unfreeze with R2).
 * Autostart last save (off by default).
+* Per game settings
 * Readable Menu
 
 ***
@@ -56,8 +57,8 @@ Swap Layout will change between screens when a single screen is focused.
 | Quit Drastic  | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_start.png" alt="Start" height="50"> + <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_select.png" alt="Select" height="50"> |
 | Freeze / Unfreeze<br>Second Screen</br> | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_r2.png" alt="Button R2" height="50"> | 
 | Switch DNS Screens | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_l2.png" alt="Button L2" height="50"> | 
-| Next View     | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_l3.png" alt="L3" height="50"> + <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_r1.png" alt="Button R1" height="50"> (Bottom) |
-| Previous View     | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_l3.png" alt="L3" height="50"> + <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_l1.png" alt="Button L1" height="50"> (Bottom) |
+| Next View     | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_l3.png" alt="L3" height="50"> + <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_r1.png" alt="Button R1" height="50"> |
+| Previous View     | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_l3.png" alt="L3" height="50"> + <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_l1.png" alt="Button L1" height="50"> |
 | Next Border    | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_l3.png" alt="L3" height="50"> + <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/dpad_right.png" alt="D-Pad Right" height="50"> |
 | Save State      | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_l3.png" alt="L3" height="50"> + <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_b.png" alt="B" height="50"> (Bottom) |
 | Load State      | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_l3.png" alt="L3" height="50"> + <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_a.png" alt="A" height="50"> (Right) |
