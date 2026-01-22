@@ -1,14 +1,20 @@
 ## Emulator Details
 
-| Emulator| [Drastic](https://github.com/lcdyk0517) |
+| Emulator| [Advanced Drastic](https://github.com/trngaje/advanced_drastic) |
 |-|-|
-| Version | 2.5.2.0 |
+| Version | 1.1-d-251109 |
 | ROMS Folder | nds |
 | Linux Path | /roms/nds |
 
-* Drastic does not support combo keys. There are some Reddit posts suggesting that select + R1 and select + R2 are for game saves, but I couldn't get it to work.
-* The drastic menu text is almost unreadable as it appears to be compiled for a 480x320 screen. This is a common complaint, and I was unable to change fonts because it is compiled into the binary.
-
+* **Advanced Drastic is not Drastic**, do not expect the screen manipulation to work in the same manner.
+* Hotkeys are supported, see below for details
+* 15 default screen views.
+* Customisable screen views.
+* 9 Background Borders.
+* 6 Pointer options.
+* **Freeze the second screen** for faster emulation (on by default - unfreeze with R2).
+* Autostart last save (off by default).
+* Readable Menu
 
 ***
 ## Controls
@@ -48,9 +54,13 @@ Swap Layout will change between screens when a single screen is focused.
 |-|-|
 | Drastic Menu | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_F1.png" alt="Button F1" height="50">  | 
 | Quit Drastic  | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_start.png" alt="Start" height="50"> + <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_select.png" alt="Select" height="50"> |
-| Focus Screen | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_r2.png" alt="Button R2" height="50"> | 
-| Swap Layout | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_l2.png" alt="Button L2" height="50"> | 
-| Switch NDS Screens | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_r3.png" alt="Thumb Right" height="50"> |
+| Freeze / Unfreeze<br>Second Screen</br> | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_r2.png" alt="Button R2" height="50"> | 
+| Switch DNS Screens | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_l2.png" alt="Button L2" height="50"> | 
+| Next View     | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_l3.png" alt="L3" height="50"> + <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_r1.png" alt="Button R1" height="50"> (Bottom) |
+| Previous View     | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_l3.png" alt="L3" height="50"> + <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_l1.png" alt="Button L1" height="50"> (Bottom) |
+| Next Border    | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_l3.png" alt="L3" height="50"> + <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/dpad_right.png" alt="D-Pad Right" height="50"> |
+| Save State      | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_l3.png" alt="L3" height="50"> + <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_b.png" alt="B" height="50"> (Bottom) |
+| Load State      | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_l3.png" alt="L3" height="50"> + <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_a.png" alt="A" height="50"> (Right) |
 
 ### Drastic Menu Controls
 
@@ -65,10 +75,3 @@ The back button serves as a delete key in some submenus and should not be confus
 | Menu Down | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/dpad_down.png" alt="D-Pad Down" height="50"> |
 | Menu Left | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/dpad_right.png" alt="D-Pad Right" height="50"> |
 | Menu Right | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/dpad_right.png" alt="G80CA D-Pad Right" height="50"> |
-
-*** 
-
-### Drastic Configuration
-
-/opt/drastic/config/drastic.cfg 
-[View on GitHub](https://github.com/southoz/dArkOS-G80CA-RE/blob/main/files/ROOTFS/opt/drastic/config/drastic.cfg)
