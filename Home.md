@@ -5,7 +5,7 @@
 </p>
 
 **Customized dArkOS firmware for G80CA-MB V1.2 R36S clones**
-**Bringing the pure dArkOS experience to your RK3326-based handheld.** Perfect for retro emulation on G80CA hardware with tweaks for seamless performance, controls, and battery management.
+**Bringing the bests dArkOS experience to your G80CA.** Perfect for retro emulation on G80CA hardware with tweaks for seamless performance, controls, and battery management.
 
 ## 🚀 Quick Overview
 - **Base**: Modified dArkOS RG351MP firmware with dArkOS hardware layer compatibility.
