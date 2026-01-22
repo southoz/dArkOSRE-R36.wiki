@@ -63,7 +63,7 @@ Swap Layout will change between screens when a single screen is focused.
 | Save State      | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_l3.png" alt="L3" height="50"> + <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_b.png" alt="B" height="50"> (Bottom) |
 | Load State      | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_l3.png" alt="L3" height="50"> + <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_a.png" alt="A" height="50"> (Right) |
 
-### Drastic Menu Controls
+### Menu Controls
 
 The back button serves as a delete key in some submenus and should not be confused with the exit or previous menu options.
 
