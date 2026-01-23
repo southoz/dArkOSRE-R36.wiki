@@ -9,12 +9,12 @@ Before flashing — **very important** to avoid bricking or failed installs:
 
 ## Step-by-Step Installation
 
-1. Download the latest image from:  
+#### Step 1: Download the latest image from:  
    → [Releases page](https://github.com/southoz/dArkOS-G80CA-RE/releases)
 
-2. Extract the `.img` file using **7-Zip** (or similar)
+#### Step 2:  Extract the `.img` file using **7-Zip** (or similar)
 
-3. Check the hash (Optional but recommended).
+#### Step 3:  Check the hash (Optional but recommended).
 
 a. Using Windows Powershell
 
@@ -32,23 +32,23 @@ b Using the 7-Zip Shell plugin by holding Shift  →  right-clicking on the file
 <img width="376" height="150" alt="image" src="https://github.com/user-attachments/assets/bd72bdd0-7c18-4916-9864-8cb34149fa44" />
 </p>
 
-4. Flash the image to a good-quality microSD card using one of these tools (all confirmed working):
+#### Step 4:  Flash the image to a good-quality microSD card using one of these tools (all confirmed working):
    - USB Image Tool (My preference for working with images)
    - Raspberry Pi Imager
    - Rufus (Windows)
    - **Avoid** Balena Etcher if possible
 
-5. **Panel 9 only.** Copy the dtb files from [here](https://github.com/southoz/dArkOS-G80CA-RE/tree/main/files/DTB/Panel9) to the BOOT partition.
+#### Step 5:  **Panel 9 only.** Copy the dtb files from [here](https://github.com/southoz/dArkOS-G80CA-RE/tree/main/files/DTB/Panel9) to the BOOT partition.
 
-6. Insert the card (no second ROM card yet) → power on
+#### Step 6:  Insert the card (no second ROM card yet) → power on
 
-7. First boot:  
+#### Step 7:  First boot:  
    → Logo → Black Screen → Blue screen appears after 30 Seconds → device expands partitions → auto-reboots
 
-8. Second boot:  
+#### Step 8:  Second boot:  
    → Logo → Black Screen → Blue screen again → expands `roms.tar` to EASYROMS partition → auto-reboots
 
-9. Final boot → you should land in EmulationStation 
+#### Step 9:  Final boot → you should land in EmulationStation 
 
 ### Adding ROMs on Second SD Card (Optional)
 
