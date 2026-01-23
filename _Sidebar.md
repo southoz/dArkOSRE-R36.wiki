@@ -8,6 +8,9 @@
 * [EmulationStation](https://github.com/southoz/dArkOS-G80CA-RE/wiki/EmulationStation)
 * [Retroarch Hotkeys](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Retroarch)
 
+### Help
+* [Missing partition in Windows](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Show-Hidden-Partitions-in-Windows)
+
 ### Arcade Systems
 
 ### Console Systems
