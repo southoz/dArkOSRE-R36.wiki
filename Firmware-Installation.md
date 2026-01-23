@@ -14,24 +14,34 @@ Before flashing — **very important** to avoid bricking or failed installs:
 
 2. Extract the `.img` file using **7-Zip** (or similar)
 
-3. Verify the file integrity (recommended):  
+3. Check the hash (Optional but recommended).
+
+```
+PS C:\temp> Get-FileHash -Algorithm SHA1 -Path .\dArkOS_G80CA-RE_trixie_01142026.img
+
+Algorithm       Hash                                                                   Path
+---------       ----                                                                   ----
+SHA1            0D41C6A4E66B491B0C1C39EA653BA0437ADACE61                               C:\temp
+```
+
+4. Verify the file integrity (recommended):  
    Compare the hash with the value published in the release notes
 
-4. Flash the image to a good-quality microSD card using one of these tools (all confirmed working):
-   - USB Image Tool
+5. Flash the image to a good-quality microSD card using one of these tools (all confirmed working):
+   - USB Image Tool (My preference for working with images)
    - Raspberry Pi Imager
    - Rufus (Windows)
    - **Avoid** Balena Etcher if possible
 
-5. **Panel 9 only.** Copy the dtb files from [here](https://github.com/southoz/dArkOS-G80CA-RE/tree/main/files/DTB/Panel9) to the BOOT partition.
+6. **Panel 9 only.** Copy the dtb files from [here](https://github.com/southoz/dArkOS-G80CA-RE/tree/main/files/DTB/Panel9) to the BOOT partition.
 
-6. Insert the card (no second ROM card yet) → power on
+7. Insert the card (no second ROM card yet) → power on
 
-7. First boot:  
-   → Blue screen appears → device expands partitions → auto-reboots
+8. First boot:  
+   → Logo → Black Screen → Blue screen appears after 30 Seconds → device expands partitions → auto-reboots
 
 8. Second boot:  
-   → Blue screen again → expands `roms.tar` to EASYROMS partition → auto-reboots
+   → Logo → Black Screen → Blue screen again → expands `roms.tar` to EASYROMS partition → auto-reboots
 
 9. Final boot → you should land in EmulationStation 
 
