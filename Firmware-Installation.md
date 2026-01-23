@@ -43,7 +43,7 @@ SHA1            0D41C6A4E66B491B0C1C39EA653BA0437ADACE61                        
 #### Step 6:  Insert the card (no second ROM card yet) → power on
 
 #### Step 7:  First boot:  
-   → Logo → Black Screen → Blue screen appears after 30 Seconds → device expands partitions → auto-reboots
+   → Logo → Black Screen → Blue screen appears after 20 to 25 Seconds → device expands partitions → auto-reboots
 
 #### Step 8:  Second boot:  
    → Logo → Black Screen → Blue screen again → expands `roms.tar` to EASYROMS partition → auto-reboots
