@@ -16,6 +16,8 @@ Before flashing — **very important** to avoid bricking or failed installs:
 
 3. Check the hash (Optional but recommended).
 
+a. Using Windows Powershell
+
 ```
 PS C:\temp> Get-FileHash -Algorithm SHA1 -Path .\dArkOS_G80CA-RE_trixie_01142026.img
 
@@ -24,20 +26,23 @@ Algorithm       Hash                                                            
 SHA1            0D41C6A4E66B491B0C1C39EA653BA0437ADACE61                               C:\temp
 ```
 
-4. Verify the file integrity (recommended):  
-   Compare the hash with the value published in the release notes
+b Using the 7-Zip Shell plugin by holding Shift  →  right-clicking on the file image file  → 7-Zip  → CRC SHA  →  SHA 1
 
-5. Flash the image to a good-quality microSD card using one of these tools (all confirmed working):
+<p align="center">
+<img width="376" height="150" alt="image" src="https://github.com/user-attachments/assets/bd72bdd0-7c18-4916-9864-8cb34149fa44" />
+</p>
+
+4. Flash the image to a good-quality microSD card using one of these tools (all confirmed working):
    - USB Image Tool (My preference for working with images)
    - Raspberry Pi Imager
    - Rufus (Windows)
    - **Avoid** Balena Etcher if possible
 
-6. **Panel 9 only.** Copy the dtb files from [here](https://github.com/southoz/dArkOS-G80CA-RE/tree/main/files/DTB/Panel9) to the BOOT partition.
+5. **Panel 9 only.** Copy the dtb files from [here](https://github.com/southoz/dArkOS-G80CA-RE/tree/main/files/DTB/Panel9) to the BOOT partition.
 
-7. Insert the card (no second ROM card yet) → power on
+6. Insert the card (no second ROM card yet) → power on
 
-8. First boot:  
+7. First boot:  
    → Logo → Black Screen → Blue screen appears after 30 Seconds → device expands partitions → auto-reboots
 
 8. Second boot:  
