@@ -16,7 +16,7 @@ Before flashing — **very important** to avoid bricking or failed installs:
 
 #### Step 3:  Check the hash (Optional but recommended).
 
-a. Using Windows Powershell
+***a.*** Using Windows Powershell
 
 ```
 PS C:\temp> Get-FileHash -Algorithm SHA1 -Path .\dArkOS_G80CA-RE_trixie_01142026.img
@@ -26,7 +26,7 @@ Algorithm       Hash                                                            
 SHA1            0D41C6A4E66B491B0C1C39EA653BA0437ADACE61                               C:\temp
 ```
 
-b Using the 7-Zip Shell plugin by holding Shift  →  right-clicking on the file image file  → 7-Zip  → CRC SHA  →  SHA 1
+***b.*** Using the 7-Zip Shell plugin by holding Shift  →  right-clicking on the file image file  → 7-Zip  → CRC SHA  →  SHA 1
 
 <p align="center">
 <img width="376" height="150" alt="image" src="https://github.com/user-attachments/assets/bd72bdd0-7c18-4916-9864-8cb34149fa44" />
