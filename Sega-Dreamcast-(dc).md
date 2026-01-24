@@ -2,7 +2,7 @@
 
 * The default emulator is the Retroarch Flycast core; however, Retrorun32 is faster. With Retrorun32 there is a need to sacrifice some Retroarch functionality for speed.
 
-* To change to mupen64plus:
+* To change to Retrorun32:
    * Select **Emulator Settings**
    * Select Dreamcast
    * Change **EMULATOR** to **RETRORUN32**
