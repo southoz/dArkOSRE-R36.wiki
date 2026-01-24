@@ -17,7 +17,7 @@
 
 ### Emulator Game Controls
 
-| NES Control | G80CA Control |
+| Famicom Control | G80CA Control |
 |--------------|---------------|
 | B Button | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_b.png" alt="G80CA B Button" height="50"><br>B Button (Bottom) |
 | A Button | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_a.png" alt="G80CA A Button" height="50"><br>A Button (Right) |
