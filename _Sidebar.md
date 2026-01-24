@@ -44,6 +44,7 @@
 * [Nintendo GameBoy (gb)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Nintendo-GameBoy-(gb))
 * [Nintendo Gameboy Color (gbc)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Nintendo-Gameboy-Color-(gbc))
 * [Nintendo Gameboy Advanced (gba)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Nintendo-Gameboy-Advanced-(gba))
+* [Sega Game Gear (gamegear)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Sega-Game-Gear-(gamegear))
 * [Sony Playstation Portable (psp)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Sony-Playstation-Portable-(psp))
 
 ### Ports and Recompilations
@@ -55,8 +56,6 @@
 
 ### In development
 
-
-* [Sega Game Gear (gamegear)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Sega-Game-Gear-(gamegear))
 * [Commodore 64 (c64)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Commodore-64-(c64))
 * [Sega Master System (mastersystem)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Sega-Master-System-(mastersystem))
 * [NEC PCE Engine (pcengine)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/NEC-PCE-Engine-(pcengine))
