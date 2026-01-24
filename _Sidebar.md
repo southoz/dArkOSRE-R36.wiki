@@ -51,6 +51,18 @@
 
 ### In development
 
+* [SNK Neo Geo (neogeo)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/SNK-Neo-Geo-(neogeo))
+* [SNK Neo Geo CD (neogeocd)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/SNK-Neo-Geo-CD-(neogeocd))
+* [Nintendo GameBoy (gb)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Nintendo-GameBoy-(gb))
+* [Nintendo Gameboy Color (gbc)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Nintendo-Gameboy-Color-(gbc))
+* [Sega Game Gear (gamegear)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Sega-Game-Gear-(gamegear))
+* [Commodore 64 (c64)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Commodore-64-(c64))
+* [Sega Master System (mastersystem)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Sega-Master-System-(mastersystem))
+* [NEC PCE Engine (pcengine)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/NEC-PCE-Engine-(pcengine))
+* [NEC PC Engine CD (pcenginecd)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/NEC-PC-Engine-CD-(pcenginecd))
+* [NEC Turbografx 16 (turbografx)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/NEC-Turbografx-16-(turbografx))
+* [NEC Turbografx 16 CD (turbografxcd)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/NEC-Turbografx-16-CD-(turbografxcd))
+
 The guides below are for ArkOS-G80CA; once they are above this marker, they are relevant.
 
 ### Guides
@@ -60,22 +72,12 @@ The guides below are for ArkOS-G80CA; once they are above this marker, they are 
 * [Atari 5200 (atari5200)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Atari-5200-(atari5200))
 * [Atari 7800 (atari7800)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Atari-7800-(atari7800))
 * [Mattel Intellivision (intellivision)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Mattel-Intellivision-(intellivision))
-* [NEC PCE Engine (pcengine)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/NEC-PCE-Engine-(pcengine))
-* [NEC PC Engine CD (pcenginecd)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/NEC-PC-Engine-CD-(pcenginecd))
-* [NEC Turbografx 16 (turbografx)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/NEC-Turbografx-16-(turbografx))
-* [NEC Turbografx 16 CD (turbografxcd)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/NEC-Turbografx-16-CD-(turbografxcd))
 * [Sega SG‐1000 (sg‐1000)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Sega-SG%E2%80%901000-(sg%E2%80%901000))
-* [Sega Master System (mastersystem)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Sega-Master-System-(mastersystem))
-* [SNK Neo Geo (neogeo)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/SNK-Neo-Geo-(neogeo))
-* [SNK Neo Geo CD (neogeocd)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/SNK-Neo-Geo-CD-(neogeocd))
 
 ### Handheld Systems
 * [Atari Lynx (atarilynx}](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Atari-Lynx-(atarilynx))
 * [Bandai WonderSwan (wonderswan)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Bandai-WonderSwan-(wonderswan))
 * [Bandai WonderSwan Color (wonderswancolor)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Bandai-WonderSwan-Color-(wonderswancolor))
-* [Nintendo GameBoy (gb)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Nintendo-GameBoy-(gb))
-* [Nintendo Gameboy Color (gbc)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Nintendo-Gameboy-Color-(gbc))
-* [Sega Game Gear (gamegear)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Sega-Game-Gear-(gamegear))
 * [SNK Neo Geo Pocket (ngp)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/SNK-Neo-Geo-Pocket-(ngp))
 * [SNK Neo Geo Pocket Color (ngpc)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/SNK-Neo-Geo-Pocket-Color-(ngpc))
 
@@ -86,7 +88,6 @@ The guides below are for ArkOS-G80CA; once they are above this marker, they are 
 * [Atari 800 (atari800)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Atari-800-(atari800))
 * [Atari ST (atarist}](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Atari-ST-(atarist))
 * [BBC Micro (bbcmicro)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/BBC-Micro-(bbcmicro))
-* [Commodore 64 (c64)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Commodore-64-(c64))
 * [MSX (msx)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/MSX-(msx))
 * [MSX2 (msx2)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/MSX2-(msx2))
 * [ZX Spectrum (zxspectrum)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/ZX-Spectrum-(zxspectrum))
