@@ -61,36 +61,29 @@
 
 ### In development
 
-* [Commodore 64 (c64)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Commodore-64-(c64))
-
 The guides below are for ArkOS-G80CA; once they are above this marker, they are relevant.
 
-### Guides
-
+* [Commodore 64 (c64)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Commodore-64-(c64))
+* [Amiga (amiga)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Amiga-(amiga))
 * [Amiga CD32 (amigacd32)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Amiga-CD32-(amigacd32))
+* [ZX Spectrum (zxspectrum)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/ZX-Spectrum-(zxspectrum))
+* [Doom (doom)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Doom-(doom))
+* [SNK Neo Geo Pocket (ngp)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/SNK-Neo-Geo-Pocket-(ngp))
+* [SNK Neo Geo Pocket Color (ngpc)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/SNK-Neo-Geo-Pocket-Color-(ngpc))
+* [MSX (msx)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/MSX-(msx))
+* [MSX2 (msx2)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/MSX2-(msx2))
+* [Atari ST (atarist}](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Atari-ST-(atarist))
 * [Atari 2600 (atari2600)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Atari-2600-(atari2600))
 * [Atari 5200 (atari5200)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Atari-5200-(atari5200))
 * [Atari 7800 (atari7800)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Atari-7800-(atari7800))
 * [Mattel Intellivision (intellivision)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Mattel-Intellivision-(intellivision))
 * [Sega SG‐1000 (sg‐1000)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Sega-SG%E2%80%901000-(sg%E2%80%901000))
-
-
 * [Atari Lynx (atarilynx}](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Atari-Lynx-(atarilynx))
 * [Bandai WonderSwan (wonderswan)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Bandai-WonderSwan-(wonderswan))
 * [Bandai WonderSwan Color (wonderswancolor)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Bandai-WonderSwan-Color-(wonderswancolor))
-* [SNK Neo Geo Pocket (ngp)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/SNK-Neo-Geo-Pocket-(ngp))
-* [SNK Neo Geo Pocket Color (ngpc)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/SNK-Neo-Geo-Pocket-Color-(ngpc))
-
-
-* [Amiga (amiga)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Amiga-(amiga))
 * [Amstrad CPC (amstradcpc)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Amstrad-CPC-(amstradcpc))
 * [Apple II (apple2)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Apple-II-(apple2))
 * [Atari 800 (atari800)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Atari-800-(atari800))
-* [Atari ST (atarist}](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Atari-ST-(atarist))
 * [BBC Micro (bbcmicro)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/BBC-Micro-(bbcmicro))
-* [MSX (msx)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/MSX-(msx))
-* [MSX2 (msx2)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/MSX2-(msx2))
-* [ZX Spectrum (zxspectrum)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/ZX-Spectrum-(zxspectrum))
-* [Doom (doom)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Doom-(doom))
 * [Ports (ports)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Ports-(ports))
 
