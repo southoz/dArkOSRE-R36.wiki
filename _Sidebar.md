@@ -29,6 +29,8 @@
 * [Super Nintendo Entertainment System (snes)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Nintendo-Super-Nintendo-Entertainment-System-(snes))
 * [NEC PCE Engine (pcengine)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/NEC-PCE-Engine-(pcengine))
 * [NEC PC Engine CD (pcenginecd)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/NEC-PC-Engine-CD-(pcenginecd))
+* [NEC Turbografx 16 (turbografx)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/NEC-Turbografx-16-(turbografx))
+* [NEC Turbografx 16 CD (turbografxcd)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/NEC-Turbografx-16-CD-(turbografxcd))
 * [Nintendo Super Famicom (sfc)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Nintendo-Super-Famicom-(sfc))
 * [Sega Master System (mastersystem)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Sega-Master-System-(mastersystem))
 * [Sega Megadrive (megadrive)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Sega-Megadrive-(megadrive))
@@ -60,10 +62,6 @@
 ### In development
 
 * [Commodore 64 (c64)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Commodore-64-(c64))
-
-
-* [NEC Turbografx 16 (turbografx)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/NEC-Turbografx-16-(turbografx))
-* [NEC Turbografx 16 CD (turbografxcd)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/NEC-Turbografx-16-CD-(turbografxcd))
 
 The guides below are for ArkOS-G80CA; once they are above this marker, they are relevant.
 
