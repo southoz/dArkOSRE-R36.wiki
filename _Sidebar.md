@@ -35,6 +35,8 @@
 * [Sega Dreamcast (dc)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Sega-Dreamcast-(dc))
 * [Sega Saturn (saturn)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Sega-Saturn-(saturn))
 * [Sony Playstation (psx)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Sony-Playstation-(psx))
+* [SNK Neo Geo (neogeo)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/SNK-Neo-Geo-(neogeo))
+* [SNK Neo Geo CD (neogeocd)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/SNK-Neo-Geo-CD-(neogeocd))
 
 ### Handheld Systems
 
@@ -51,8 +53,6 @@
 
 ### In development
 
-* [SNK Neo Geo (neogeo)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/SNK-Neo-Geo-(neogeo))
-* [SNK Neo Geo CD (neogeocd)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/SNK-Neo-Geo-CD-(neogeocd))
 * [Nintendo GameBoy (gb)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Nintendo-GameBoy-(gb))
 * [Nintendo Gameboy Color (gbc)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Nintendo-Gameboy-Color-(gbc))
 * [Sega Game Gear (gamegear)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Sega-Game-Gear-(gamegear))
