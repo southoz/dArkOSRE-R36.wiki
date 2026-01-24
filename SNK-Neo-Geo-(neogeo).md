@@ -1,11 +1,10 @@
 ## Emulator Details
 
-| Emulator| [Retroarch](https://github.com/hrydgard/ppsspp) |
+| Emulator| [Retroarch](https://docs.libretro.com/library/fbneo/) |
 |-------------|------------------------------|
 | Core | Final Burn Neo|
-| Core Name | [lr-fbneo](https://docs.libretro.com/library/fbneo/)|
-| ArkOS Details | [Christians GitHub](https://github.com/christianhaitian/arkos/wiki/ArkOS-Emulators-and-Ports-information#neo-geo) |
-| EASYROMS Folder | neogeo|
+| Core Name | lr-fbneo |
+| ROMS Folder | neogeo|
 | Linux Path | /roms/neogeo |
 | BIOS File | neogeo.zip |
 
@@ -13,7 +12,9 @@
 
 ## Controls
 
-![](https://cdn.shopify.com/s/files/1/2280/4837/products/Neo-Geo-AES-Controller-FL_2048x2048.jpg?v=1650693530)
+<p align="centre">
+<img width="651" height="360" alt="image" src="https://github.com/user-attachments/assets/b28fe5ee-d3d6-48b9-af76-5195ec82b469" />
+</p>
 
 ### Emulator Game Controls
 
@@ -34,63 +35,8 @@
 | Pad BCD | L2 |
 | Pad ABC | R2 |
 
-### Emulator Controls
-| Action | Key/Combination |
-|-|-|
-| Retroarch Menu | Function | 
-| Quit Retroarch | Start + Select | 
-| Save State | Select+ B Button | 
-| Load State | Select + A Button |
-| Prev State | Select + Y Button | 
-| Next State | Select + X Button | 
-| Fast Fwd | Select + D-Pad Right |
-| Rewind | Select + D-Pad Left | 
+***
 
-*** 
+### Emulator Hotkeys
 
-## Retroarch Core options
-
-### Neo Geo Core Options 
-/home/ark/.config/retroarch/retroarch-core-options.cfg
-
-```
-fbneo-allow-depth-32 = "enabled"
-fbneo-analog-speed = "100%"
-fbneo-cpu-speed-adjust = "100%"
-fbneo-diagnostic-input = "Hold Start"
-fbneo-dipswitch-2020bb-Autofire = "Off"
-fbneo-dipswitch-2020bb-BIOS = "MVS Asia/Europe ver. 6 (1 slot)"
-fbneo-dipswitch-2020bb-Coin_chutes = "1"
-fbneo-dipswitch-2020bb-Coin_chutes_2 = "2"
-fbneo-dipswitch-2020bb-Commmunicaton = "Disabled"
-fbneo-dipswitch-2020bb-Free_play = "Off"
-fbneo-dipswitch-2020bb-Memory_card = "Writable"
-fbneo-dipswitch-2020bb-New_card_type = "Normal"
-fbneo-dipswitch-2020bb-Setting_mode = "Off"
-fbneo-dipswitch-2020bb-Stop_mode = "Off"
-fbneo-dipswitch-altbeast-Coin_A = "1 Coin  1 Credit"
-fbneo-dipswitch-altbeast-Coin_B = "1 Coin  1 Credit"
-fbneo-dipswitch-altbeast-Credits_needed = "1 to start, 1 to continue"
-fbneo-dipswitch-altbeast-Demo_Sounds = "On"
-fbneo-dipswitch-altbeast-Difficulty = "Normal"
-fbneo-dipswitch-altbeast-Energy_Meter = "3"
-fbneo-dipswitch-altbeast-Lives = "3"
-fbneo-dipswitch-bstars2-Autofire = "Off"
-fbneo-dipswitch-bstars2-BIOS = "MVS Asia/Europe ver. 6 (1 slot)"
-fbneo-dipswitch-bstars2-Coin_chutes = "1"
-fbneo-dipswitch-bstars2-Coin_chutes_2 = "2"
-fbneo-dipswitch-bstars2-Commmunicaton = "Disabled"
-fbneo-dipswitch-bstars2-Free_play = "Off"
-fbneo-dipswitch-bstars2-Memory_card = "Writable"
-fbneo-dipswitch-bstars2-New_card_type = "Normal"
-fbneo-dipswitch-bstars2-Setting_mode = "Off"
-fbneo-dipswitch-bstars2-Stop_mode = "Off"
-fbneo-fm-interpolation = "4-point 3rd order"
-fbneo-frameskip = "0"
-fbneo-hiscores = "enabled"
-fbneo-load-subsystem-from-parent = "enabled"
-fbneo-neogeo-mode = "DIPSWITCH"
-fbneo-sample-interpolation = "4-point 3rd order"
-fbneo-samplerate = "48000"
-fbneo-vertical-mode = "disabled"
-```
+Retroarch hotkeys are found [here](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Retroarch)
