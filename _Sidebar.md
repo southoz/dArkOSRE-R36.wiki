@@ -44,19 +44,18 @@
 
 ### In development
 
-
+* [Arcade (arcade)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Arcade-(arcade))
+* [CAPCOM Play System 1 (cps1)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/CAPCOM-Play-System-1-(cps1))
+* [CAPCOM Play System 2 (cps2)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/CAPCOM-Play-System-2-(cps2))
+* [CAPCOM Play System 3 (cps3)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/CAPCOM-Play-System-3-(cps3))
+* [MAME 2003 (mame2003)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/MAME-2003-(mame2003))
+* [MAME 2010 (mame)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/MAME-2010-(mame))
 
 The guides below are for ArkOS-G80CA; once they are above this marker, they are relevant.
 
 ### Guides
 
 * [Disable Overlays](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Disable-Overlays)
-* [Arcade (arcade)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Arcade-(arcade))
-* [CAPCOM Play System 1 (cps1)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/CAPCOM-Play-System-1-(cps1))
-* [CAPCOM Play System 2 (cps2)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/CAPCOM-Play-System-2-(cps2))
-* [CAPCOM Play System 3 (cps3)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/CAPCOM-Play-System-3-(cps3))
-* [MAME 2003 (mame2003)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/MAME-2003-(mame2003))
-* [MAME 2010 (mame)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/MAME-2010-(mame))
 * [Amiga CD32 (amigacd32)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Amiga-CD32-(amigacd32))
 * [Atari 2600 (atari2600)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Atari-2600-(atari2600))
 * [Atari 5200 (atari5200)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Atari-5200-(atari5200))
