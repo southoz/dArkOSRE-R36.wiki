@@ -16,6 +16,9 @@
 ### Console Systems
 
 * [Nintendo 64 (n64)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Nintendo-64-(n64))
+* [Nintendo Entertainment System (nes)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Nintendo-Entertainment-System-(nes))
+* [Nintendo Famicom (famicom)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Nintendo-Famicom-(famicom))
+* [Nintendo Famicom Disk System (fds)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Nintendo-Famicom-Disk-System-(fds))
 * [Super Nintendo Entertainment System (snes)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Nintendo-Super-Nintendo-Entertainment-System-(snes))
 * [Nintendo Super Famicom (sfc)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Nintendo-Super-Famicom-(sfc))
 * [Sega Dreamcast (dc)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Sega-Dreamcast-(dc))
@@ -37,9 +40,6 @@
 
 ### In development
 
-* [Nintendo Entertainment System (nes)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Nintendo-Entertainment-System-(nes))
-* [Nintendo Famicom (famicom)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Nintendo-Famicom-(famicom))
-* [Nintendo Famicom Disk System (fds)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Nintendo-Famicom-Disk-System-(fds))
 * [Sega Megadrive (megadrive)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Sega-Megadrive-(megadrive))
 * [Sega Genesis (genesis)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Sega-Genesis-(genesis))
 * [Sega CD (segacd)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Sega-CD-(segacd))
