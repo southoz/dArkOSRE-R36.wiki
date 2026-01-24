@@ -40,10 +40,10 @@
 
 ### In development
 
-* [Sega Megadrive (megadrive)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Sega-Megadrive-(megadrive))
-* [Sega Genesis (genesis)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Sega-Genesis-(genesis))
-* [Sega CD (segacd)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Sega-CD-(segacd))
-* [Sega 32x (sega32x)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Sega-32x-(sega32x))
+* [Sega Megadrive (megadrive)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Sega-Megadrive-(megadrive))
+* [Sega Genesis (genesis)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Sega-Genesis-(genesis))
+* [Sega CD (segacd)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Sega-CD-(segacd))
+* [Sega 32x (sega32x)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Sega-32x-(sega32x))
 
 The guides below are for ArkOS-G80CA; once they are above this marker, they are relevant.
 
