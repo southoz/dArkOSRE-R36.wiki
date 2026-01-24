@@ -12,7 +12,7 @@
 
 ## Controls
 
-<p align="centre">
+<p align="center">
 <img width="651" height="360" alt="image" src="https://github.com/user-attachments/assets/b28fe5ee-d3d6-48b9-af76-5195ec82b469" />
 </p>
 
