@@ -19,9 +19,9 @@
 
 | PC Engine | G80CA-MB |
 |-|-|
-| III Button | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_y.png" alt="G80CA Y Button" height="50"><br>Y Button (Left) |
 | I Button | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_b.png" alt="G80CA B Button" height="50"><br>B Button (Bottom) |
 | II Button | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_a.png" alt="G80CA A Button" height="50"><br>A Button (Right) |
+| III Button | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_y.png" alt="G80CA Y Button" height="50"><br>Y Button (Left) |
 | IV Button | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_x.png" alt="G80CA X Button" height="50"><br>X Button (Top) |
 | V Button | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_l1.png" alt="G80CA L1" height="50"><br>L1 |
 | VI Button | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_r1.png" alt="G80CA R1" height="50"><br>R1 |
