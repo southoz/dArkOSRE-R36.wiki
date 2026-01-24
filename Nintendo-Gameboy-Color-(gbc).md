@@ -13,7 +13,7 @@
 ## Controls
 
 <p align="center">
-<img width="261" height="437" alt="image" src="https://github.com/user-attachments/assets/b9b72fc1-5c99-4f6f-8dcc-1a65c268b3d3" />
+<img width="246" height="414" alt="image" src="https://github.com/user-attachments/assets/d3b7524e-fcf6-4566-8b70-4b12f6390a38" />
 <p>
 
 ### Emulator Game Controls
