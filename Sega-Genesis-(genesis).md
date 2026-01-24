@@ -4,8 +4,8 @@
 |-------------|------------------------------|
 | Core | Genesis GX Plus |
 | Core Name | lr-genesis_plus_gx |
-| ROMS Folder | megadrive |
-| Linux Path | /roms/megadrive |
+| ROMS Folder | genesis |
+| Linux Path | /roms/genesis |
 
 * Known as the Sega Genesis in the US
 
