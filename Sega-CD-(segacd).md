@@ -10,7 +10,7 @@
 | BIOS Files | /bios/bios_CD_E.bin |
 | BIOS Files | /bios/bios_CD_J.bin |
 
-* Known as the Sega Genesis in the US
+* Known as the Mega CD in PAL regions
 
 ***
 
@@ -20,7 +20,7 @@
 
 ### Emulator Game Controls
 
-| Megadrive Control | G80CA Control |
+| Sega CD Control | G80CA Control |
 |--------------------|---------------|
 | A Button | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_y.png" alt="G80CA Y Button" height="50"><br>Y Button (Left) |
 | B Button | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_b.png" alt="G80CA B Button" height="50"><br>B Button (Bottom) |
