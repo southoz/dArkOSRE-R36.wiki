@@ -18,22 +18,22 @@
 
 ### Emulator Game Controls
 
-| Neo Geo | G80CA-MB |
-|-|-|
-| Pad A | B Button (Bottom) |
-| Pad B | A Button (Right) |
-| Pad D | X Button (Top) |
-| Pad C | Y Button (Left) |
-| Joystick Up | Left Analogue Up |
-| Joystick Down | Left Analogue Down |
-| Joystick Left | Left Analogue Left |
-| Joystick Right | Left Analogue Right |
-| Start | Start Button |
-| Select | Select Button |
-| Pad CD | L1 |
-| Pad AB | R1 |
-| Pad BCD | L2 |
-| Pad ABC | R2 |
+| Neo Geo | G80CA |
+|-----------------|---------------|
+| Pad A | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_b.png" alt="G80CA B Button" height="50"><br>B Button (Bottom) |
+| Pad B | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_a.png" alt="G80CA A Button" height="50"><br>A Button (Right) |
+| Pad D | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_x.png" alt="G80CA X Button" height="50"><br>X Button (Top) |
+| Pad C | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_y.png" alt="G80CA Y Button" height="50"><br>Y Button (Left) |
+| Joystick Up | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/thumb_left.png" alt="G80CA Left Analogue" height="50"><br>Left Analogue Up |
+| Joystick Down | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/thumb_left.png" alt="G80CA Left Analogue" height="50"><br>Left Analogue Down |
+| Joystick Left | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/thumb_left.png" alt="G80CA Left Analogue" height="50"><br>Left Analogue Left |
+| Joystick Right | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/thumb_left.png" alt="G80CA Left Analogue" height="50"><br>Left Analogue Right |
+| Start | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_start.png" alt="G80CA Start Button" height="50"><br>Start Button |
+| Select | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_select.png" alt="G80CA Select Button" height="50"><br>Select Button |
+| Pad CD | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_l1.png" alt="G80CA L1" height="50"><br>L1 |
+| Pad AB | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_r1.png" alt="G80CA R1" height="50"><br>R1 |
+| Pad BCD | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_l2.png" alt="G80CA L2" height="50"><br>L2 |
+| Pad ABC | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_r2.png" alt="G80CA R2" height="50"><br>R2 |
 
 ***
 
