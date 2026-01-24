@@ -51,17 +51,17 @@
 
 ### In development
 
-* [SNK Neo Geo (neogeo)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/SNK-Neo-Geo-(neogeo))
-* [SNK Neo Geo CD (neogeocd)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/SNK-Neo-Geo-CD-(neogeocd))
-* [Nintendo GameBoy (gb)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Nintendo-GameBoy-(gb))
-* [Nintendo Gameboy Color (gbc)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Nintendo-Gameboy-Color-(gbc))
-* [Sega Game Gear (gamegear)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Sega-Game-Gear-(gamegear))
-* [Commodore 64 (c64)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Commodore-64-(c64))
-* [Sega Master System (mastersystem)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/Sega-Master-System-(mastersystem))
-* [NEC PCE Engine (pcengine)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/NEC-PCE-Engine-(pcengine))
-* [NEC PC Engine CD (pcenginecd)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/NEC-PC-Engine-CD-(pcenginecd))
-* [NEC Turbografx 16 (turbografx)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/NEC-Turbografx-16-(turbografx))
-* [NEC Turbografx 16 CD (turbografxcd)](https://github.com/southoz/ArkOS-G80CA-MB/wiki/NEC-Turbografx-16-CD-(turbografxcd))
+* [SNK Neo Geo (neogeo)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/SNK-Neo-Geo-(neogeo))
+* [SNK Neo Geo CD (neogeocd)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/SNK-Neo-Geo-CD-(neogeocd))
+* [Nintendo GameBoy (gb)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Nintendo-GameBoy-(gb))
+* [Nintendo Gameboy Color (gbc)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Nintendo-Gameboy-Color-(gbc))
+* [Sega Game Gear (gamegear)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Sega-Game-Gear-(gamegear))
+* [Commodore 64 (c64)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Commodore-64-(c64))
+* [Sega Master System (mastersystem)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Sega-Master-System-(mastersystem))
+* [NEC PCE Engine (pcengine)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/NEC-PCE-Engine-(pcengine))
+* [NEC PC Engine CD (pcenginecd)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/NEC-PC-Engine-CD-(pcenginecd))
+* [NEC Turbografx 16 (turbografx)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/NEC-Turbografx-16-(turbografx))
+* [NEC Turbografx 16 CD (turbografxcd)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/NEC-Turbografx-16-CD-(turbografxcd))
 
 The guides below are for ArkOS-G80CA; once they are above this marker, they are relevant.
 
