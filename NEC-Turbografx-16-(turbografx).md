@@ -17,7 +17,7 @@
 
 ### Emulator Game Controls
 
-| PC Engine | G80CA-MB |
+| Turbografx | G80CA-MB |
 |-|-|
 | I Button | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_b.png" alt="G80CA B Button" height="50"><br>B Button (Bottom) |
 | II Button | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_a.png" alt="G80CA A Button" height="50"><br>A Button (Right) |
