@@ -1,10 +1,9 @@
 ## Emulator Details
 
-| Emulator| [Retroarch](https://github.com/hrydgard/ppsspp) |
+| Emulator| [Retroarch](https://docs.libretro.com/library/mame2010/) |
 |-------------|------------------------------|
 | Core | Mame 2010 |
-| Core Name | [lr-mame2010](https://docs.libretro.com/library/mame2010/) |
-| ArkOS Details | [Christians GitHub](https://github.com/christianhaitian/arkos/wiki/ArkOS-Emulators-and-Ports-information#mame-2010) |
+| Core Name | lr-mame2010 |
 | EASYROMS Folder | mame |
 | Linux Path | /roms/mame |
 
@@ -47,3 +46,4 @@ Controls are set up automatically per game. If you don't like them and want to c
 ```
 aspect_ratio_index = "21"
 ```
+](https://docs.libretro.com/library/mame2003_plus/)
