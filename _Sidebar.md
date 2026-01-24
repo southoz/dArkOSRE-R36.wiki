@@ -13,6 +13,10 @@
 
 ### Arcade Systems
 
+* [Arcade (arcade)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Arcade-(arcade))
+* [MAME 2003 (mame2003)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/MAME-2003-(mame2003))
+* [MAME 2010 (mame)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/MAME-2010-(mame))
+
 ### Console Systems
 
 * [Nintendo 64 (n64)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Nintendo-64-(n64))
@@ -44,12 +48,9 @@
 
 ### In development
 
-* [Arcade (arcade)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Arcade-(arcade))
 * [CAPCOM Play System 1 (cps1)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/CAPCOM-Play-System-1-(cps1))
 * [CAPCOM Play System 2 (cps2)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/CAPCOM-Play-System-2-(cps2))
 * [CAPCOM Play System 3 (cps3)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/CAPCOM-Play-System-3-(cps3))
-* [MAME 2003 (mame2003)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/MAME-2003-(mame2003))
-* [MAME 2010 (mame)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/MAME-2010-(mame))
 
 The guides below are for ArkOS-G80CA; once they are above this marker, they are relevant.
 
