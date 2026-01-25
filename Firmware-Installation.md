@@ -12,43 +12,66 @@ Before flashing — **very important** to avoid bricking or failed installs:
 #### Step 1: Download the latest image from:  
    → [Releases page](https://github.com/southoz/dArkOS-G80CA-RE/releases)
 
-#### Step 2:  Extract the `.img` file using **7-Zip** (or similar)
-
-#### Step 3:  Check the hash (Optional but recommended).
-
-***a.*** Using Windows Powershell
-
-```
-PS C:\temp> Get-FileHash -Algorithm SHA1 -Path .\dArkOS_G80CA-RE_trixie_01142026.img
-
-Algorithm       Hash                                                                   Path
----------       ----                                                                   ----
-SHA1            0D41C6A4E66B491B0C1C39EA653BA0437ADACE61                               C:\temp
-```
-
-***b.*** Using the 7-Zip Shell plugin by holding Shift  →  right-clicking on the file image file  → 7-Zip  → CRC SHA  →  SHA 1
-
 <p align="center">
-<img width="376" height="150" alt="image" src="https://github.com/user-attachments/assets/bd72bdd0-7c18-4916-9864-8cb34149fa44" />
+<img width="641" height="392" alt="image" src="https://github.com/user-attachments/assets/aff0ba7d-bad0-4fbf-be25-ee53a4d3b58e" />
 </p>
 
+#### Step 2:  Extract the `.img` file using **7-Zip** (or similar)
+
+***a.*** Select the file, hold the `Shift` key and Right Click
+
+<p align="center">
+<img width="328" height="507" alt="image" src="https://github.com/user-attachments/assets/7c2de192-f7bd-4245-b7ac-253e7001a1c7" />
+</p>
+
+***b.*** Select "Extract to"
+
+<p align="center">
+<img width="460" height="296" alt="image" src="https://github.com/user-attachments/assets/d47d3936-b063-40c7-8319-e7fb80bbc370" />
+</p>
+
+***c.*** Image will now extract into the new folder.
+
+<p align="center">
+<img width="566" height="364" alt="image" src="https://github.com/user-attachments/assets/04e04631-6e37-4ca5-8278-11807cd7bd55" />
+</p>
+
+***d.*** Navigate into the new folder to view the image
+
+<p align="center">
+<img width="641" height="392"alt="image" src="https://github.com/user-attachments/assets/c2e6b762-7629-4953-82ab-a16bb1b02ec4" />
+</p>
+
+#### Step 3:  Check the hash (Optional but ***Highly recommended***).
+
+***a.*** Ensuring the image is not selected, hold the `Shift` key right-click into the folder and select "Open in Terminal" 
+
+***b.*** Run the command ` Get-FileHash -Algorithm SHA1 -Path .\dArkOS_G80CA-RE_trixie_01142026.img` and check the generated hash against the release page.
+
+<p align="center">
+<img width="730" height="320" alt="image" src="https://github.com/user-attachments/assets/6a14c654-70a8-46db-affd-1ad9ece29486" />
+</p>
+
+
 #### Step 4:  Flash the image to a good-quality microSD card using one of these tools (all confirmed working):
-   - USB Image Tool (My preference for working with images)
+   - [USB Image Tool](https://www.alexpage.de/usb-image-tool/download/) (My preference for working with images)
    - Raspberry Pi Imager
    - Rufus (Windows)
    - **Avoid** Balena Etcher if possible
+
+***a.*** Select the SD-Card Reader with the SD-Card, Click "Restore", select the image and click "Ok"
+
+<p align="center">
+<img width="420 height="350" alt="image" src="https://github.com/user-attachments/assets/e73c9863-8fbc-4d3b-b9ae-55e73597090b" />
+</p>
 
 #### Step 5:  **Panel 9 only.** Copy the dtb files from [here](https://github.com/southoz/dArkOS-G80CA-RE/tree/main/files/DTB/Panel9) to the BOOT partition.
 
 #### Step 6:  Insert the card (no second ROM card yet) → power on
 
-#### Step 7:  First boot:  
-   → Logo → Black Screen → Blue screen appears after 20 to 25 Seconds → device expands partitions → auto-reboots
+This video shows the entire first boot process [Youtube](https://www.youtube.com/watch?v=_CW7PDN13vg)
 
-#### Step 8:  Second boot:  
-   → Logo → Black Screen → Blue screen again → expands `roms.tar` to EASYROMS partition → auto-reboots
-
-#### Step 9:  Final boot → you should land in EmulationStation 
+#### Step 7:  Final boot → you should land in EmulationStation 
 
 ### Adding ROMs on Second SD Card (Optional)
 
