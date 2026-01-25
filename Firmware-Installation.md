@@ -9,14 +9,14 @@ Before flashing — **very important** to avoid bricking or failed installs:
 
 ## Step-by-Step Installation
 
-#### Step 1: Download the latest image from:  
+### Step 1: Download the latest image from:  
    → [Releases page](https://github.com/southoz/dArkOS-G80CA-RE/releases)
 
 <p align="center">
 <img width="641" height="392" alt="image" src="https://github.com/user-attachments/assets/aff0ba7d-bad0-4fbf-be25-ee53a4d3b58e" />
 </p>
 
-#### Step 2:  Extract the `.img` file using **7-Zip** (or similar)
+### Step 2:  Extract the `.img` file using **7-Zip** (or similar)
 
 ***a.*** Select the file, hold the `Shift` key and Right Click
 
@@ -42,7 +42,7 @@ Before flashing — **very important** to avoid bricking or failed installs:
 <img width="641" height="392"alt="image" src="https://github.com/user-attachments/assets/c2e6b762-7629-4953-82ab-a16bb1b02ec4" />
 </p>
 
-#### Step 3:  Check the hash (Optional but ***Highly recommended***).
+### Step 3:  Check the hash (Optional but ***Highly recommended***).
 
 ***a.*** Ensuring the image is not selected, hold the `Shift` key right-click into the folder and select "Open in Terminal" 
 
@@ -53,7 +53,7 @@ Before flashing — **very important** to avoid bricking or failed installs:
 </p>
 
 
-#### Step 4:  Flash the image to a good-quality microSD card using one of these tools (all confirmed working):
+### Step 4:  Flash the image to a good-quality microSD card using one of these tools (all confirmed working):
    - [USB Image Tool](https://www.alexpage.de/usb-image-tool/download/) (My preference for working with images)
    - Raspberry Pi Imager
    - Rufus (Windows)
@@ -65,15 +65,15 @@ Before flashing — **very important** to avoid bricking or failed installs:
 <img width="420 height="350" alt="image" src="https://github.com/user-attachments/assets/e73c9863-8fbc-4d3b-b9ae-55e73597090b" />
 </p>
 
-#### Step 5:  **Panel 9 only.** Copy the dtb files from [here](https://github.com/southoz/dArkOS-G80CA-RE/tree/main/files/DTB/Panel9) to the BOOT partition.
+### Step 5:  **Panel 9 only.** Copy the dtb files from [here](https://github.com/southoz/dArkOS-G80CA-RE/tree/main/files/DTB/Panel9) to the BOOT partition.
 
-#### Step 6:  Insert the card (no second ROM card yet) → power on
+### Step 6:  Insert the card (no second ROM card yet) → power on
 
 This video shows the entire first boot process [Youtube](https://www.youtube.com/watch?v=_CW7PDN13vg)
 
-#### Step 7:  Final boot → you should land in EmulationStation 
+### Step 7:  Final boot → you should land in EmulationStation 
 
-### Adding ROMs on Second SD Card (Optional)
+## Adding ROMs on Second SD Card (Optional)
 
 You can use a second SD card (SD2) to store your games (ROMs), BIOS files, and extra data. This keeps your main OS card (with themes and settings) uncluttered. However, on G80CA devices, there can sometimes be boot issues like missing themes if the cards aren't set up right. To avoid this, give your second SD card a unique name (label) like "ROMS2" – don't use "EASYROMS" like the main card.
 
