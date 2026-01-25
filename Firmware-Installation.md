@@ -116,7 +116,7 @@ You can use a second SD card (SD2) to store your games (ROMs), BIOS files, and e
   - press **Advanced**  
     <p align="center"><img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/d92b1205-8933-4264-b137-50e3ba77b966" /></p>
   - press **Switch to SD2 for Roms**. 
-    <p align="center"><img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/d92b1205-8933-4264-b137-50e3ba77b966" /></p>
+    <p align="center"><img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/dba9a0f0-e4cc-4eba-a1cb-41ccb7b232f2" /></p>
   - This sets up the card for games.  
 - Shutdown and eject the card.
 - **Add Your Games**: Copy your ROMs, BIOS, etc., to folders on the card.
