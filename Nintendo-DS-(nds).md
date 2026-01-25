@@ -64,6 +64,10 @@ Swap Layout will change between screens when a single screen is focused.
 
 ### Menu Controls
 
+<p align="center">
+<img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/7ca0ee9e-2727-40f9-859e-1a731a485425" />
+</p>
+
 The back button serves as a delete key in some submenus and should not be confused with the exit or previous menu options.
 
 | Drastic | G80CA-MB |
