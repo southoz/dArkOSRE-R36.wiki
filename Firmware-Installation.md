@@ -76,8 +76,10 @@ Before flashing — **very important** to avoid bricking or failed installs:
 This video shows the entire first boot process, which takes around 2 to 3 minutes.
 </p>
 
-
 ### Step 7:  Final boot → you should land in EmulationStation 
+<p align="center">
+<img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/2feab4c6-ad2c-4075-bfc2-09796d9d1195" />
+</p>
 
 ## Adding ROMs on Second SD Card (Optional)
 
@@ -108,8 +110,14 @@ You can use a second SD card (SD2) to store your games (ROMs), BIOS files, and e
 - Power off your G80CA completely.
 - Insert the prepared second SD card.
 - Power on.
-- In EmulationStation (the main menu), press **START** → **Options** → **Advanced** → **Switch to SD2 for Roms**.
-  - This sets up the card for games.
+- In EmulationStation (the main menu), 
+  - press **START** → **Options**  
+    <p align="center"><img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/f1be21b3-fe78-4919-b11c-58d8ee445ab6" /></p>
+  - press **Advanced**  
+    <p align="center"><img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/d92b1205-8933-4264-b137-50e3ba77b966" /></p>
+  - press **Switch to SD2 for Roms**. 
+    <p align="center"><img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/d92b1205-8933-4264-b137-50e3ba77b966" /></p>
+  - This sets up the card for games.  
 - Shutdown and eject the card.
 - **Add Your Games**: Copy your ROMs, BIOS, etc., to folders on the card.
 - Eject the card safely and remove it.
