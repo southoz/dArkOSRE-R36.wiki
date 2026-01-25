@@ -69,7 +69,13 @@ Before flashing — **very important** to avoid bricking or failed installs:
 
 ### Step 6:  Insert the card (no second ROM card yet) → power on
 
-This video shows the entire first boot process [Youtube](https://www.youtube.com/watch?v=_CW7PDN13vg)
+<p align="center">
+<a href="https://www.youtube.com/watch?v=_CW7PDN13vg">
+<img width="320" height="180" alt="image" src="https://github.com/user-attachments/assets/ba76b632-69e7-461a-8303-e75f11239da0" />
+</a><br>
+This video shows the entire first boot process, which takes around 2 to 3 minutes.
+</p>
+
 
 ### Step 7:  Final boot → you should land in EmulationStation 
 
