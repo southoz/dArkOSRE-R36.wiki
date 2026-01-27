@@ -7,6 +7,7 @@
 * [Audio and Screen Controls](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Audio-and-Screen-Control) 
 * [EmulationStation](https://github.com/southoz/dArkOS-G80CA-RE/wiki/EmulationStation)
 * [Retroarch Hotkeys](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Retroarch)
+* [Kodi](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Kodi)
 
 ### Help
 * [Missing partition in Windows](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Show-Hidden-Partitions-in-Windows)
