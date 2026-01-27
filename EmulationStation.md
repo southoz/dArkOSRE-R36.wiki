@@ -51,19 +51,8 @@ The table below lists the G80CA buttons relevant to navigating and controlling E
 - In file manager (Options > File Manager): L1/R1 for page up/down, X/Y for actions like copy/delete.
 - For kid/kiosk mode: Use Konami code (Up, Up, Down, Down, Left, Right, Left, Right, B, A on left analogue) to exit.
 
-## Common Hotkeys (dArkOS-Wide, Including During Games)
-These use the **Right Analogue Stick - R3** button as the modifier on G80CA/R36S devices:
-- **R3 + R1**: Increase volume. Hold for incremental changes. Affects all audio output (games, menus, system sounds).
-- **R3 + L1**: Decrease volume. Hold for incremental changes.
-- **R3 + L3**: Toggle mute. Silences all audio output. Press again (with R3) to unmute.
-- **R3 + D-Pad Up or R2**: Increase brightness. Hold for incremental changes. Brightens the screen for better visibility in bright environments.
-- **R3 + D-Pad Down or L2**: Decrease brightness. Hold for incremental changes. Dims the screen to save battery or reduce eye strain in low-light conditions.
-- **R3 + D-Pad Right**: Increase gamma. Tap for incremental changes. Adjusts screen gamma (range: 0.4 to 1.8). Adjustments are not permanent and reset to 1.0 on reboot.
-- **R3 + D-Pad Left**: Decrease gamma. Tap for incremental changes. Adjusts screen gamma (range: 0.4 to 1.8). Adjustments are not permanent and reset to 1.0 on reboot.
-
 ## Tips and Troubleshooting
 - **Controller Config**: If buttons feel off, go to Start > Input Device Settings to remap.
-- **Hotkey Change**: If you prefer Select over FN as the hotkey, access RetroArch settings (FN + X) and change the menu button.
 - **Large Libraries**: Enable "Parse Gamelists Only" (Start > Advanced) for faster loading.
 - **Resources**: Check the [ArkOS Wiki](https://github.com/christianhaitian/arkos/wiki) for more, or community forums like r/R36S on Reddit.
-- **Updates**: Use Options > Update ArkOS for the latest features.
+- **Updates**: Use Options > Update dArkOS for the latest features.
