@@ -1,4 +1,4 @@
-# Basics of dArkOS Kodi FCAMOD
+# dArkOS Kodi
 
 **Kodi 23.1** has been compiled and integrated into the Rk3326 version of dArkOS.
 
