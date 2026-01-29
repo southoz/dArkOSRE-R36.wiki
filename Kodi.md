@@ -21,14 +21,27 @@
 
 The table below lists the G80CA buttons relevant to navigating and controlling Kodi. 
 
-| Button    | Action in EmulationStation | Description/Notes |
-|-----------|----------------------------|-------------------|
-| <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/dpad_up.png" alt="D-Pad Up" height="50"> | Navigate Up | Move up in game lists, menus, or system carousels. |
-| <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/dpad_down.png" alt="D-Pad Down" height="50"> | Navigate Down | Move down in lists or menus. |
-| <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/dpad_left.png" alt="D-Pad Left" height="50"> | Navigate Left / Previous System | Move left in carousels or jump to previous system/letter. |
-| <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/dpad_right.png" alt="D-Pad Right" height="50"> | Navigate Right / Next System | Move right in carousels or jump to next system/letter. |
-| <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_a.png" alt="Button A" height="50"> | Confirm / Select | Launch a game, enter a menu, or confirm actions (e.g., in settings). |
-| <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_b.png" alt="Button B" height="50"> | Back / Cancel | Exit a menu, go back to previous screen, or cancel operations. |
+| G80CA Button          | Interface Navigation                  | Media Playback Controls               |
+|-----------------------|---------------------------------------|---------------------------------------|
+| <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_a.png" alt="Button A" height="50"> | Select (hold: ContextMenu)                                    | BackFullScreen (hold: Stop)               |
+| <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_b.png" alt="Button B" height="50"> |  Back         | Pause                                 |
+| <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_x.png" alt="Button X" height="50"> | ContextMenu                           | OSD                                   |
+| <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_y.png" alt="Button Y" height="50"> | FullScreen                            | FullScreen                            |
+| <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_l1.png" alt="Button L1" height="50"> | ActivateWindow(Videos, MovieTitles)   | AnalogRewind                          |
+| <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_r1.png" alt="Button R1" height="50"> | ActivateWindow(Videos, TVShowTitles)  | AnalogFastForward                     |
+| <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_l2.png" alt="Button L2" height="50"> | ScrollUp                              | AnalogRewind                          |
+| <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_r2.png" alt="Button R2" height="50"> | ScrollDown                            | AnalogFastForward                     |
+| <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_l3.png" alt="Thumb Left" height="50"> | Screenshot                            | ShowSubtitles                         |
+| <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_r3.png" alt="Thumb Right" height="50"> | ActivateWindow(Favourites)            | AspectRatio                           |
+| <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/dpad_up.png" alt="D-Pad Up" height="50"> | Up                                    | ChapterOrBigStepForward               |
+| <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/dpad_down.png" alt="D-Pad Down" height="50"> | Down                                  | ChapterOrBigStepBack                  |
+| <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/dpad_left.png" alt="D-Pad Left" height="50"> | Left                                  | StepBack                              |
+| <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/dpad_right.png" alt="D-Pad Right" height="50"> | Right                                 | StepForward                           |
+| <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_start.png" alt="Button Start" height="50"> | ActivateWindow(PlayerControls)        | Info                                  |
+| <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_select.png" alt="Button Select" height="50"> | PreviousMenu                          | OSD                                   |
+| <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_F1.png" alt="Button F1" height="50"> | ActivateWindow(Home)                  | OSD                                   |
+| <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/thumb_left.png" alt="Thumb Left" height="50"> | Analog Navigation (Up/Down/Left/Right)| Analog Seek (Back/Forward)            |
+| <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/thumb_right.png" alt="Thumb Right" height="50"> | Volume Control (Up/Down)              | —                                     |
 
 <img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/fed8929c-ef40-45e5-8909-3e2b32e8ae75" />
 <img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/d058c43d-de94-4b28-a2bf-b6d97a6fcc8d" />
