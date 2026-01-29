@@ -1,14 +1,17 @@
 # dArkOS Kodi
 
-**Kodi 23.1** has been compiled and integrated into the Rk3326 version of dArkOS.
+<p align="center">
+<img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/ea2ce915-3735-4c09-8e9d-bdbc6212df9b" />
+</p>
+
+**Kodi 21.3** has been compiled and integrated into the Rk3326 version of dArkOS.
 
 - Open through the Kodi System in Emulationstation.
 - Default mapping to `movies` and `music` folder on your ROMS card (ROMS2 is not yet tested).
-- Scan on start is disabled, so there is a need to scan content or use the Favourites to access your media.
-- The default dArkOS movie player is still used for movies in the movies folder in Emulationstation.
+- Kodi takes control of the system volume, so a script is run, pushing the volume to 100% on start and restoring the original value on exit.
+- Sound Amplification is set to 30dB by default and can be adjusted to suit headphone vs speaker users. 
 - Software rendering at 720p offers a great experiance and testing of media at 1080p 24FPS was solid.
-- Exit through the Kodi Power button.
-
+- Exit Kodi through the Kodi Power button.
 
 ## Navigation and Control Table
 
@@ -29,7 +32,6 @@ The table below lists the G80CA buttons relevant to navigating and controlling K
 
 <img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/fed8929c-ef40-45e5-8909-3e2b32e8ae75" />
 <img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/d058c43d-de94-4b28-a2bf-b6d97a6fcc8d" />
-<img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/ea2ce915-3735-4c09-8e9d-bdbc6212df9b" />
 <img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/cd670d09-1613-4caf-b28f-49d7a155e335" />
 <img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/156331d1-adb7-44b1-9a6d-80d0d6114046" />
 <img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/17cd4fb8-daf9-40fc-953c-24c2f8b7413e" />
