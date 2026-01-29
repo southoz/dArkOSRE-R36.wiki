@@ -26,3 +26,36 @@ The table below lists the G80CA buttons relevant to navigating and controlling K
 | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/dpad_right.png" alt="D-Pad Right" height="50"> | Navigate Right / Next System | Move right in carousels or jump to next system/letter. |
 | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_a.png" alt="Button A" height="50"> | Confirm / Select | Launch a game, enter a menu, or confirm actions (e.g., in settings). |
 | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_b.png" alt="Button B" height="50"> | Back / Cancel | Exit a menu, go back to previous screen, or cancel operations. |
+
+<img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/fed8929c-ef40-45e5-8909-3e2b32e8ae75" />
+<img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/d058c43d-de94-4b28-a2bf-b6d97a6fcc8d" />
+<img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/ea2ce915-3735-4c09-8e9d-bdbc6212df9b" />
+<img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/cd670d09-1613-4caf-b28f-49d7a155e335" />
+<img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/156331d1-adb7-44b1-9a6d-80d0d6114046" />
+<img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/17cd4fb8-daf9-40fc-953c-24c2f8b7413e" />
+<img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/7e45766e-3f92-4e3b-baf8-2e40112eb60c" />
+<img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/a9845f42-4d01-47fa-9ef1-284fa960dd3c" />
+<img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/e2fd4eda-0810-4de6-a891-9b6e656d24b1" />
+<img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/5c2b243b-b1ba-433c-95de-b19ddc6535c0" />
+<img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/da5967c8-8b62-48c9-9509-56ee58a46a90" />
+<img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/1b3d817b-04c8-491f-a55a-45b84eb47494" />
+<img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/38cc5521-750b-4aa5-8cd1-fb84e455ce30" />
+<img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/a92baaa0-74f8-4eab-9630-57fee47a46bd" />
+<img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/a5d84ec3-cb3c-4f96-beed-29435a68ba73" />
+<img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/e5ed5e66-2c84-43b3-b369-b6b97ab7781b" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
