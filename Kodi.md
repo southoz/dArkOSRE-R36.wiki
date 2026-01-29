@@ -43,21 +43,43 @@ The table below lists the G80CA buttons relevant to navigating and controlling K
 | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/thumb_left.png" alt="Thumb Left" height="50"> | Analog Navigation (Up/Down/Left/Right)| Analog Seek (Back/Forward)            | Previous/Next Preset (Left/Right)     |
 | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/thumb_right.png" alt="Thumb Right" height="50"> | Volume Up/Down                        | Volume Up/Down                        | Volume Up/Down                        |
 
-<img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/fed8929c-ef40-45e5-8909-3e2b32e8ae75" />
-<img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/d058c43d-de94-4b28-a2bf-b6d97a6fcc8d" />
-<img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/cd670d09-1613-4caf-b28f-49d7a155e335" />
-<img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/156331d1-adb7-44b1-9a6d-80d0d6114046" />
-<img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/17cd4fb8-daf9-40fc-953c-24c2f8b7413e" />
-<img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/7e45766e-3f92-4e3b-baf8-2e40112eb60c" />
-<img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/a9845f42-4d01-47fa-9ef1-284fa960dd3c" />
-<img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/e2fd4eda-0810-4de6-a891-9b6e656d24b1" />
-<img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/5c2b243b-b1ba-433c-95de-b19ddc6535c0" />
-<img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/da5967c8-8b62-48c9-9509-56ee58a46a90" />
-<img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/1b3d817b-04c8-491f-a55a-45b84eb47494" />
-<img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/38cc5521-750b-4aa5-8cd1-fb84e455ce30" />
-<img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/a92baaa0-74f8-4eab-9630-57fee47a46bd" />
-<img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/a5d84ec3-cb3c-4f96-beed-29435a68ba73" />
-<img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/e5ed5e66-2c84-43b3-b369-b6b97ab7781b" />
+## Starting Kodi
+
+- Select KODI System  
+<p align="center">
+<img width="480" height="360" alt="image" src="https://github.com/user-attachments/assets/fed8929c-ef40-45e5-8909-3e2b32e8ae75" />
+<p>  
+
+- Select KODI Entry  
+<p align="center">
+<img width="480" height="360" alt="image" src="https://github.com/user-attachments/assets/d058c43d-de94-4b28-a2bf-b6d97a6fcc8d" />
+<p>
+
+## First Start
+
+- KODI will scan the media folders and add Videos through the movie.db scraper for video and local file information for music. 
+
+<p align="center"><img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/cd670d09-1613-4caf-b28f-49d7a155e335" /><p>
+
+## Libaries
+
+- KODI will show the scraped library data after you go in and out of a library.
+ 
+<p align="center"><img width="480" height="360" alt="image" src="https://github.com/user-attachments/assets/17cd4fb8-daf9-40fc-953c-24c2f8b7413e" /><img width="480" height="360" alt="image" src="https://github.com/user-attachments/assets/7e45766e-3f92-4e3b-baf8-2e40112eb60c" /><p>
+
+## Favorites
+
+- Movies and Music folders have been added to Favourites for Quick Access. 
+
+<p align="center"><img width="480" height="360" alt="image" src="https://github.com/user-attachments/assets/156331d1-adb7-44b1-9a6d-80d0d6114046" /><p>
+
+
+## Playback
+
+- Select an Item from the Library to play the item and use the controls defined above to control playback
+
+<p align="center"><img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/a9845f42-4d01-47fa-9ef1-284fa960dd3c" /><p>
+
 
 
 
