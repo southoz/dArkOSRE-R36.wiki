@@ -23,12 +23,12 @@ The table below lists the G80CA buttons relevant to navigating and controlling K
 
 | G80CA Button          | Interface Navigation                  | Media Playback Controls               |
 |-----------------------|---------------------------------------|---------------------------------------|
-| <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_a.png" alt="Button A" height="50"> | Select (hold: ContextMenu)                                    | BackFullScreen (hold: Stop)               |
-| <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_b.png" alt="Button B" height="50"> |  Back         | Pause                                 |
+| <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_a.png" alt="Button A" height="50"> | Select (hold: ContextMenu)                                    | Pause              |
+| <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_b.png" alt="Button B" height="50"> | Back         | KODI GUI and Stop                                 |
 | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_x.png" alt="Button X" height="50"> | ContextMenu                           | OSD                                   |
-| <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_y.png" alt="Button Y" height="50"> | FullScreen                            | FullScreen                            |
-| <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_l1.png" alt="Button L1" height="50"> | ActivateWindow(Videos, MovieTitles)   | AnalogRewind                          |
-| <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_r1.png" alt="Button R1" height="50"> | ActivateWindow(Videos, TVShowTitles)  | AnalogFastForward                     |
+| <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_y.png" alt="Button Y" height="50"> | FullScreen                            | KODI GUI toggle                            |
+| <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_l1.png" alt="Button L1" height="50"> | ScrollUp   | AnalogRewind                          |
+| <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_r1.png" alt="Button R1" height="50"> | ScrollDown  | AnalogFastForward                     |
 | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_l2.png" alt="Button L2" height="50"> | ScrollUp                              | AnalogRewind                          |
 | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_r2.png" alt="Button R2" height="50"> | ScrollDown                            | AnalogFastForward                     |
 | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_l3.png" alt="Thumb Left" height="50"> | Screenshot                            | ShowSubtitles                         |
