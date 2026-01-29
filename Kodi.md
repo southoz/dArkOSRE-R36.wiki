@@ -7,11 +7,11 @@
 **Kodi 21.3** has been compiled and integrated into the Rk3326 version of dArkOS.
 
 - Open through the Kodi System in Emulationstation.
-- Default mapping to `movies` and `music` folder on your ROMS card (ROMS2 is not yet tested).
+- Default mapping to `movies` and `music` folders on your ROMS card.
 - Kodi takes control of the system volume, so a script is run, pushing the volume to 100% on start and restoring the original value on exit.
 - Sound Amplification is set to 30dB by default and can be adjusted to suit headphone vs speaker users. 
 - Software rendering at 720p offers a great experiance and testing of media at 1080p 24FPS was solid.
-- Exit Kodi through the Kodi Power button.
+- Exit Kodi through the Kodi Power button or L3 in the GUI or Video Playback.
 
 ## Navigation and Control Table
 
