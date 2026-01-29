@@ -25,8 +25,8 @@ The table below lists the G80CA buttons relevant to navigating and controlling K
 |-----------------------|---------------------------------------|---------------------------------------|
 | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_a.png" alt="Button A" height="50"> | Select (hold: ContextMenu)                                    | Pause              |
 | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_b.png" alt="Button B" height="50"> | Back         | KODI GUI and Stop                                 |
-| <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_x.png" alt="Button X" height="50"> | ContextMenu                           | OSD                                   |
-| <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_y.png" alt="Button Y" height="50"> | FullScreen                            | KODI GUI toggle                            |
+| <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_x.png" alt="Button X" height="50"> | ContextMenu                           | Video Controls and Settings                |
+| <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_y.png" alt="Button Y" height="50"> | FullScreen                            | KODI Menu toggle                            |
 | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_l1.png" alt="Button L1" height="50"> | ScrollUp   | AnalogRewind                          |
 | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_r1.png" alt="Button R1" height="50"> | ScrollDown  | AnalogFastForward                     |
 | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_l2.png" alt="Button L2" height="50"> | ScrollUp                              | AnalogRewind                          |
@@ -38,8 +38,8 @@ The table below lists the G80CA buttons relevant to navigating and controlling K
 | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/dpad_left.png" alt="D-Pad Left" height="50"> | Left                                  | StepBack                              |
 | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/dpad_right.png" alt="D-Pad Right" height="50"> | Right                                 | StepForward                           |
 | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_start.png" alt="Button Start" height="50"> | ActivateWindow(PlayerControls)        | Media Info                            |
-| <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_select.png" alt="Button Select" height="50"> | PreviousMenu                          | KODI GUI toggle                       |
-| <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_F1.png" alt="Button F1" height="50"> | ActivateWindow(Home)                  | OSD                                   |
+| <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_select.png" alt="Button Select" height="50"> | PreviousMenu                          | KODI Menu                             |
+| <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_F1.png" alt="Button F1" height="50"> | ActivateWindow(Home)                  | Video Controls and Settings           |
 | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/thumb_left.png" alt="Thumb Left" height="50"> | Analog Navigation (Up/Down/Left/Right)| Analog Seek (Back/Forward)            |
 | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/thumb_right.png" alt="Thumb Right" height="50"> | Volume Control (Up/Down)              | —                                     |
 
