@@ -41,7 +41,7 @@ The table below lists the G80CA buttons relevant to navigating and controlling K
 | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_start.png" alt="Button Start" height="50"> | Show Player Controls                  | Show Info                             | Show Info                             |
 | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_select.png" alt="Button Select" height="50"> | Go to Home                            | Toggle Fullscreen                     | Go to Home                            |
 | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_F1.png" alt="Button F1" height="50"> | Go to Home                            | Show OSD                              | Go to Home                            |
-| <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/thumb_left.png" alt="Thumb Left" height="50"> | Analog Navigation (Up/Down/Left/Right)| Analog Seek (Back/Forward)            | Previous/Next Preset (Left/Right)     |
+| <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/thumb_left.png" alt="Thumb Left" height="50"> | Analog Navigation (Up/Down/Left/Right)| Analogue Seek (Back/Forward)            | Previous/Next Preset (Left/Right)     |
 | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/thumb_right.png" alt="Thumb Right" height="50"> | Volume Up/Down                        | Volume Up/Down                        | Volume Up/Down                        |
 
 ## Starting Kodi
