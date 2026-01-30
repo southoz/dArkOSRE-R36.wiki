@@ -10,7 +10,7 @@
 * Hotkeys are supported, see below for details
 * 15 default screen views.
 * Unlimited customisable screen views.
-* 9 Background Borders.
+* [10 Background Border Options](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Nintendo-DS-(nds)#wallpapers).
 * 6 Pointer options.
 * **Freeze the second screen** for faster emulation (on by default - unfreeze with R2).
 * Autostart last save (off by default).
