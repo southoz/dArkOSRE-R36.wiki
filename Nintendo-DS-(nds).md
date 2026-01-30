@@ -8,7 +8,7 @@
 
 * **Advanced Drastic is not Drastic**, do not expect the screen manipulation to work in the same manner.
 * Hotkeys are supported, see below for details
-* 15 default screen views.
+* [15 default screen views](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Nintendo-DS-(nds)#views).
 * Unlimited customisable screen views.
 * [10 Background Border Options](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Nintendo-DS-(nds)#wallpapers).
 * 6 Pointer options.
