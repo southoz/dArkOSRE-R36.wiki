@@ -8,6 +8,7 @@
 
 - Open through the Kodi System in Emulationstation.
 - Default mapping to `movies` and `music` folders on your ROMS card.
+- Works with the Second SD Card after using the official Switch to SD 2 Script.
 - Kodi takes control of the system volume, so a script is run, pushing the system volume to 100% on start and restoring the original system volume on KODI exit.
 - Sound Amplification is set to 30dB by default and can be adjusted to suit headphone vs speaker users. 
 - Software rendering at 720p offers a great experiance and testing of media at 1080p 24FPS was solid.
