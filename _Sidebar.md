@@ -8,6 +8,7 @@
 * [EmulationStation](https://github.com/southoz/dArkOS-G80CA-RE/wiki/EmulationStation)
 * [Retroarch Hotkeys](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Retroarch)
 * [Kodi](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Kodi)
+* [PortMaster](https://github.com/southoz/dArkOS-G80CA-RE/wiki/PortMaster)
 
 ### Help
 * [Missing partition in Windows](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Show-Hidden-Partitions-in-Windows)
