@@ -18,6 +18,7 @@
 * Readable Menu
 
 ***
+
 ## Controls
 
 <p align="center">
@@ -79,3 +80,47 @@ The back button serves as a delete key in some submenus and should not be confus
 | Menu Down | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/dpad_down.png" alt="D-Pad Down" height="50"> |
 | Menu Left | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/dpad_right.png" alt="D-Pad Right" height="50"> |
 | Menu Right | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/dpad_right.png" alt="G80CA D-Pad Right" height="50"> |
+
+***
+
+## Views
+
+<p align="center">
+<img width="496" height="520" alt="image" src="https://github.com/user-attachments/assets/10f5f2f5-11cb-45c1-9a44-b7800efbc62f" />
+</p>
+
+
+***
+
+## Wallpapers
+
+<p align="center">
+<img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/1f30861d-b1f3-4c01-b6c5-fa4f6b6a10e2" />
+</p>
+<p align="center">
+<img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/840a732c-1dea-43fd-a760-95319bf8e729" />
+</p>
+<p align="center">
+<img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/1dfea205-c5eb-499b-b183-2cda5d93a8ab" />
+</p>
+<p align="center">
+<img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/2aefb11c-75b9-4730-a908-da5961a8c866" />
+</p>
+<p align="center">
+<img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/379f6819-2129-4882-a23f-33ca8f710820" />
+</p>
+<p align="center">
+<img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/3357e556-071d-490f-8348-66e429b69881" />
+</p>
+<p align="center">
+<img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/d882f3cf-5715-4c14-ad9a-b76523c78b4b" />
+</p>
+<p align="center">
+<img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/af8d14c7-425d-4149-ad86-784e9d70c58b" />
+</p>
+<p align="center">
+<img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/954010b5-d7fc-4380-bdb8-0f361f1b97a7" />
+</p>
+<p align="center">
+<img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/6d2f91cd-fddb-4200-be41-5666c7fccfa1" />
+</p>
