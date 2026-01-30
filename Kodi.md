@@ -12,6 +12,7 @@
 - Sound Amplification is set to 30dB by default and can be adjusted to suit headphone vs speaker users. 
 - Software rendering at 720p offers a great experiance and testing of media at 1080p 24FPS was solid.
 - Exit Kodi through the Kodi Power button or L3 in the GUI or Video Playback.
+- Kodi [Wiki](https://kodi.wiki/view/Video_library) that explains how to use the media player.
 
 ## Navigation and Control Table
 
