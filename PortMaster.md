@@ -44,11 +44,11 @@ For details and installation instructions for each port, see the [Website](https
 ## Port Master First Start
 
 - ### Installing a Port  
-  - press Select **Category**    
+  - Select **Category**    
     <p align="center"><img width="320" height="240" alt="image" src="https://github.com/user-attachments/assets/d7207834-03da-465f-9e38-f2e04239c479" /></p>
   - **Scroll** down and find your game and press **A**
     <p align="center"><img width="320" height="240" alt="image" src="https://github.com/user-attachments/assets/9e225118-6d90-44c2-91ca-9b976ae5e26b" /></p>
   - Press **A** to Install. 
     <p align="center"><img width="320" height="240" alt="image" src="https://github.com/user-attachments/assets/b900d254-d854-4645-8b4d-a3a25b403a87" /></p>
-  - **Visit the Website** and follow the game instructions. 
+  - **Visit the [Website](https://portmaster.games/)** and follow the game instructions. 
     <p align="center"><img width="614" height="263" alt="image" src="https://github.com/user-attachments/assets/aa9bec3f-7ae4-4dc5-9c1b-268ddfbd5fe3" /></p>
