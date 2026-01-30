@@ -41,7 +41,7 @@ For details and installation instructions for each port, see the [Website](https
     <p align="center"><img width="320" height="240" alt="image" src="https://github.com/user-attachments/assets/ecd190c8-b8a1-4d3d-bff8-9c5df737be05" />
 </p>
 
-## Port Master First Start
+## PortMaster Basics
 
 - ### Installing a Port  
   - Select **Category**    
