@@ -76,6 +76,8 @@ Before flashing — **very important** to avoid bricking or failed installs:
 This video shows the entire first boot process, which takes around 2 to 3 minutes.
 </p>
 
+If the screen is blank, then it is likely you have a Panel 9 device. Wait until the install is completed, or reflash the card and follow the Step 5 instructions
+
 ### Step 7:  Final boot → you should land in EmulationStation 
 <p align="center">
 <img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/2feab4c6-ad2c-4075-bfc2-09796d9d1195" />
