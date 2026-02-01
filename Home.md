@@ -9,7 +9,7 @@
 
 ## 🚀 Quick Overview
 - **Base**: Modified dArkOS RG351MP firmware with dArkOS hardware layer compatibility.
-- **Target**: G80CA-MB V1.2 clones (R36S-style devices with Panel 8 or 9 screens).
+- **Target**: G80C-MB V.1, G80CA-MB V1.2 and G80CA-MB V1.3 clones (R36S-style devices with Panel 8 or 9 screens).
 - **Key Enhancements**:
   - Function button integration.
   - Support for Hotkey Volume, Brightness and Gamma controls.
