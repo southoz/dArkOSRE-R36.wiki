@@ -26,7 +26,7 @@ Navigate to the boot directory and work on your target DTB file (replace `gameco
 ```
 cd /boot
 sudo cp gameconsole-r36s.dtb gameconsole-r36s.dtb.bak  # Backup
-dtc -I dtb -O dts -o gameconsole-r36s.dts gameconsole-r36s.dtb  # Decompile to DTS
+sudo dtc -I dtb -O dts -o gameconsole-r36s.dts gameconsole-r36s.dtb  # Decompile to DTS
 ```
 
 This creates an editable text file (`gameconsole-r36s.dts`).
@@ -42,7 +42,7 @@ Save and exit (`Ctrl+O`, Enter, `Ctrl+X` in nano).
 
 ### Step 5: Recompile and Replace the DTB
 ```
-dtc -I dts -O dtb -o gameconsole-r36s-new.dtb gameconsole-r36s.dts  # Recompile to DTB
+sudo dtc -I dts -O dtb -o gameconsole-r36s-new.dtb gameconsole-r36s.dts  # Recompile to DTB
 sudo mv gameconsole-r36s-new.dtb gameconsole-r36s.dtb  # Replace original
 sudo sync  # Ensure changes are written
 ```
