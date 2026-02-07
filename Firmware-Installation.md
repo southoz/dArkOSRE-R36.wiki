@@ -46,7 +46,7 @@ Before flashing — **very important** to avoid bricking or failed installs:
 
 ***a.*** Ensuring the image is not selected, hold the `Shift` key right-click into the folder and select "Open in Terminal" 
 
-***b.*** Run the command ` Get-FileHash -Algorithm SHA1 -Path .\dArkOS_G80CA-RE_trixie_01142026.img` and check the generated hash against the release page.
+***b.*** Run the command ` Get-FileHash -Algorithm SHA1 -Path .\dArkOS_G80CA-RE_trixie_01242026.img` and check the generated hash against the release page.
 
 <p align="center">
 <img width="730" height="320" alt="image" src="https://github.com/user-attachments/assets/6a14c654-70a8-46db-affd-1ad9ece29486" />
