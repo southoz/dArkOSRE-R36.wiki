@@ -65,7 +65,7 @@ Before flashing — **very important** to avoid bricking or failed installs:
 <img width="420 height="350" alt="image" src="https://github.com/user-attachments/assets/e73c9863-8fbc-4d3b-b9ae-55e73597090b" />
 </p>
 
-### Step 5:  **Panel 9 and other devices.** Copy the dtb files from [here](https://github.com/southoz/dArkOS-G80CA-RE/tree/main/files/DTB) to the BOOT partition.
+### Step 5:  **Update the dtb files** (not required for Panel 8 G80CA devices).
 
 #### R36S Clones
 
