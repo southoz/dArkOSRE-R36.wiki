@@ -77,7 +77,9 @@ Before flashing — **very important** to avoid bricking or failed installs:
 - [G80CA-MB V1.2-20250422 Panel 9](https://github.com/southoz/dArkOS-G80CA-RE/tree/main/files/DTB/G80CA-MB%20V1.2-20250422/Panel9)
 - [G80CA-MB V1.2-20250423 Panel 9](https://github.com/southoz/dArkOS-G80CA-RE/tree/main/files/DTB/G80CA-MB%20V1.2-20250423/Panel9) 
 - [R36S-V12 2023-08-18 Variant 1](https://github.com/southoz/dArkOS-G80CA-RE/tree/main/files/DTB/R36S-V12%202023-08-18/Variant%201) 
-- [R36S-V12 2023-08-18 Variant 2](https://github.com/southoz/dArkOS-G80CA-RE/tree/main/files/DTB/R36S-V12%202023-08-18/Variant%202) 
+- [R36S-V12 2023-08-18 Variant 2](https://github.com/southoz/dArkOS-G80CA-RE/tree/main/files/DTB/R36S-V12%202023-08-18/Variant%202)
+
+*Note some R36-V12 devices do not initialise audio, press the power button twice.
 
 #### Genuine R36S
 
@@ -85,7 +87,9 @@ Before flashing — **very important** to avoid bricking or failed installs:
 ***b.*** Copy the downloaded files to the BOOT partition on the SD Card  
 ***c.*** Delete the rg351v-uboot file from the BOOT partition  
 
-- [R36S-V21 2024-12-18](https://github.com/southoz/dArkOS-G80CA-RE/tree/main/files/DTB/R36S-V21%202024-12-18) 
+- [R36S-V21 2024-12-18](https://github.com/southoz/dArkOS-G80CA-RE/tree/main/files/DTB/R36S-V21%202024-12-18)
+
+*Note will work with any R36S by copying the original rk3326-rg351mp-linux.dtb to BOOT and renaming it to rk3326-g80ca-linux.dtb. You can use the above uboot however the panel timings have been updated to match the kernel dtb
 
 ### Step 6:  Insert the card (no second ROM card yet) → power on
 
