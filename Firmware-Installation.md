@@ -117,7 +117,7 @@ You can use a second SD card (SD2) to store your games (ROMs), BIOS files, and e
 - **Format It** (This erases everything on the card – back up first!):
   - **Windows**: 
     - Open File Explorer, right-click the SD card drive → Format.
-    - File system: exFAT (best for games).
+    - File system: exFAT.
     - Allocation unit: Default.
     - Volume label: Type "EASYROMS".
     - Quick format: Checked.
