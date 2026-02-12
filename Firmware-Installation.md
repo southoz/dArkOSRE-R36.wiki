@@ -67,12 +67,25 @@ Before flashing — **very important** to avoid bricking or failed installs:
 
 ### Step 5:  **Panel 9 and other devices.** Copy the dtb files from [here](https://github.com/southoz/dArkOS-G80CA-RE/tree/main/files/DTB) to the BOOT partition.
 
-- G80C-MB V1.1-20250319 [Panel 9](https://github.com/southoz/dArkOS-G80CA-RE/tree/main/files/DTB/G80C-MB%20V1.1-20250319/Panel9) thanks to filthyc0mmie
-- G80CA-MB V1.2-20250422 [Panel 9](https://github.com/southoz/dArkOS-G80CA-RE/tree/main/files/DTB/G80CA-MB%20V1.2-20250422/Panel9)
-- G80CA-MB V1.2-20250423 [Panel 9](https://github.com/southoz/dArkOS-G80CA-RE/tree/main/files/DTB/G80CA-MB%20V1.2-20250423/Panel9) 
-- R36S-V12 2023-08-18 [Variant 1](https://github.com/southoz/dArkOS-G80CA-RE/tree/main/files/DTB/R36S-V12%202023-08-18/Variant%201) with EMMC and AMP thanks to @erraja97
-- R36S-V12 2023-08-18 [Variant 2](https://github.com/southoz/dArkOS-G80CA-RE/tree/main/files/DTB/R36S-V12%202023-08-18/Variant%202) thanks to SethZero
-- R36S-V20 2025-05-18 [736MB RAM](https://github.com/southoz/dArkOS-G80CA-RE/tree/main/files/DTB/R36S-V20%202025-05-18/768MB) thanks to GreatestGoon (Long first boot).
+#### R36S Clones
+
+***a.*** Download the rg351v-uboot and rk3326-g80ca-linux.dtb files from the git links below (Click on the file and press the down arrow)  
+***b.*** Copy the downloaded files to the BOOT partition on the SD Card
+
+- [G80C-MB V1.1-20250319 Panel 8](https://github.com/southoz/dArkOS-G80CA-RE/tree/main/files/DTB/G80C-MB%20V1.1-20250319/Panel8)
+- [G80C-MB V1.1-20250319 Panel 9](https://github.com/southoz/dArkOS-G80CA-RE/tree/main/files/DTB/G80C-MB%20V1.1-20250319/Panel9)
+- [G80CA-MB V1.2-20250422 Panel 9](https://github.com/southoz/dArkOS-G80CA-RE/tree/main/files/DTB/G80CA-MB%20V1.2-20250422/Panel9)
+- [G80CA-MB V1.2-20250423 Panel 9](https://github.com/southoz/dArkOS-G80CA-RE/tree/main/files/DTB/G80CA-MB%20V1.2-20250423/Panel9) 
+- [R36S-V12 2023-08-18 Variant 1](https://github.com/southoz/dArkOS-G80CA-RE/tree/main/files/DTB/R36S-V12%202023-08-18/Variant%201) 
+- [R36S-V12 2023-08-18 Variant 2](https://github.com/southoz/dArkOS-G80CA-RE/tree/main/files/DTB/R36S-V12%202023-08-18/Variant%202) 
+
+#### Genuine R36S
+
+***a.*** Download the rg351mp-uboot and rk3326-g80ca-linux.dtb files from the git links below (Click on the file and press the down arrow)  
+***b.*** Copy the downloaded files to the BOOT partition on the SD Card  
+***c.*** Delete the rg351v-uboot file from the BOOT partition  
+
+- [R36S-V21 2024-12-18](https://github.com/southoz/dArkOS-G80CA-RE/tree/main/files/DTB/R36S-V21%202024-12-18) 
 
 ### Step 6:  Insert the card (no second ROM card yet) → power on
 
