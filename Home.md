@@ -18,7 +18,7 @@
   - Audio (speakers + headphones).
   - Optimised battery charging (800mAh) and shutdown voltages.
 
-## 🔋 LED Behavior
+## 🔋 Clone LED Behaviour
 The device's LED is fully managed by dArkOS Battery LED services.
 
 | Color     | Status                  |
@@ -26,6 +26,7 @@ The device's LED is fully managed by dArkOS Battery LED services.
 | **Blue**  | Normal operation (battery ≥20%) |
 | **Violet** & **Red** (blinking) | Low battery warning (<20%, or critically low voltage) |
 | **Pink** & **Blue** (blinking) | Charging (plugged in) |
+
 
 ## 📥 Installation & Updates
 - **Fresh Install**: [Firmware Installation Guide](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Firmware-Installation)
