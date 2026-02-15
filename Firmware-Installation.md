@@ -16,7 +16,7 @@ Before flashing — **very important** to avoid bricking or failed installs:
 <img width="641" height="392" alt="image" src="https://github.com/user-attachments/assets/aff0ba7d-bad0-4fbf-be25-ee53a4d3b58e" />
 </p>
 
-### Step 2:  Extract the `.img` file using **7-Zip** (or similar)
+### Step 2:  Extract the `.img` file using **7-Zip** [download](https://www.7-zip.org/)
 
 ***a.*** Select the file, hold the `Shift` key and Right Click
 
