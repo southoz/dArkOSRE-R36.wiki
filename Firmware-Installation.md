@@ -70,6 +70,8 @@ Before flashing — **very important** to avoid bricking or failed installs:
 #### R36S Clones
 
 ***a.*** Download the rg351v-uboot and rk3326-g80ca-linux.dtb files from the git links below (Click on the file and press the down arrow)  
+<img width="743" height="130" alt="image" src="https://github.com/user-attachments/assets/ef64eb8a-299e-4407-80ad-7fb4da11d7ce" />
+
 ***b.*** Copy the downloaded files to the BOOT partition on the SD Card
 
 - [G80C-MB V1.1-20250319 Panel 8](https://github.com/southoz/dArkOS-G80CA-RE/tree/main/files/DTB/G80C-MB%20V1.1-20250319/Panel8)
