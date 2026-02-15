@@ -12,7 +12,7 @@ Before flashing — **very important** to avoid bricking or failed installs:
 ### Step 1: Download the latest image from:  
    → Goto the [Releases page](https://github.com/southoz/dArkOS-G80CA-RE/releases) and download the latest release.
 
-* Do not extract the file yet or use WINRAR; move on to step 2.
+* **Do not extract/unzip the file yet, or use WinRAR**; move onto step two
 
 <p align="center">
 <img width="641" height="392" alt="image" src="https://github.com/user-attachments/assets/aff0ba7d-bad0-4fbf-be25-ee53a4d3b58e" />
