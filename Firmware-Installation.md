@@ -10,7 +10,7 @@ Before flashing — **very important** to avoid bricking or failed installs:
 ## Step-by-Step Installation
 
 ### Step 1: Download the latest image from:  
-   → [Releases page](https://github.com/southoz/dArkOS-G80CA-RE/releases)
+   → Goto the [Releases page](https://github.com/southoz/dArkOS-G80CA-RE/releases) and download the latest release.
 
 * Do not extract the file yet or use WINRAR; move on to step 2.
 
