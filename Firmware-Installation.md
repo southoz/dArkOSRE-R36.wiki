@@ -103,7 +103,7 @@ Before flashing — **very important** to avoid bricking or failed installs:
 ***a.*** Download the rg351v-uboot, rg351p-uboot and rk3326-g80ca-linux.dtb files from the git links below (Click on the file and press the down arrow)  
 ***b.*** Copy the downloaded files to the BOOT partition on the SD Card  
 
-- [Y3506_V04_20250529](https://github.com/southoz/dArkOS-G80CA-RE/tree/main/files/DTB/R36S-V21%202024-12-18)
+- [Y3506_V04_20250529](https://github.com/southoz/dArkOS-G80CA-RE/tree/main/files/DTB/Y3506_V04_20250529)
 
 ### Step 6:  Insert the card (no second ROM card yet) → power on
 
