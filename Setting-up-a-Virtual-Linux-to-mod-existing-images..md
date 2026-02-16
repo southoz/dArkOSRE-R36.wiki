@@ -1,4 +1,4 @@
-# Setting Up Xubuntu 24.04 LTS Virtual Machine in VirtualBox (with USB SD Card Reader + dArkOS/ArkOS .img Mounting)
+# Setting Up Xubuntu 24.04 LTS Virtual Machine in VirtualBox
 
 This guide sets up **Xubuntu 24.04 LTS** in VirtualBox, emphasizing **USB passthrough** for an **SD card reader** (to access microSD cards flashed with dArkOS / ArkOS) and mounting raw `.img` files from those distros.
 
