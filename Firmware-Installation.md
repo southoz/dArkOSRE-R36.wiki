@@ -2,6 +2,7 @@
 
 Before flashing — **very important** to avoid bricking or failed installs:
 
+- Use a good quality SD Card, see this [Reddit Post](https://www.reddit.com/r/R36S/comments/1r5zvqm/why_a_good_quality_sd_card_is_important/) as to why.
 - **Do NOT** have the charger plugged in during the first-boot process
 - **Remove the Second SD Card** if installed and wait until the installation is complete before re-inserting.
 - The ArkOS Wiki recommends **avoiding Balena Etcher** for this device (many users report failures)
