@@ -109,6 +109,8 @@ If you have the `.img` file on host → share folder to guest (or copy via USB),
 
 These are **raw disk images** (not single partitions), so use **loop devices** + **offset** or **kpartx** to access partitions.
 
+These images can be mounted as read only in Thundar by right clicking on the file and selecting **Mount Image**
+
 ### Method 1: Simple (Recommended) — Using `kpartx` (auto-detects partitions)
 
 1. Install tools:
@@ -119,7 +121,7 @@ These are **raw disk images** (not single partitions), so use **loop devices** +
 
 2. Mount the image:
    ```bash
-   sudo losetup -f --show ArkOS.img    # -P creates partition devices; outputs e.g. /dev/loop0
+   sudo losetup -f --show ArkOS.img    #outputs e.g. /dev/loop0
    # Example output: /dev/loop0
    sudo kpartx -av /dev/loop0              # creates /dev/mapper/loop0p1, loop0p2, etc.
    lsblk                                   # see partitions
