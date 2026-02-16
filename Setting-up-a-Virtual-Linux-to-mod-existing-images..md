@@ -17,15 +17,61 @@ Xubuntu 24.04 mounts removable USB devices (including SD cards via reader) under
 - Downloaded dArkOS/ArkOS `.img.xz` → extract to `.img` (use `unxz` or 7-Zip on host first)
 - ~8–16 GB free space in VM for mounting large images
 
-## Step 1–5: VM Creation, Settings, Installation, Guest Additions
+## Step 1: VirtualBox + Extension Pack Setup
 
-(Follow previous guide sections: Create VM, enable USB 3.0 (xHCI), EFI, 4–8 GB RAM, install Xubuntu, add Guest Additions.)
+1. Install/update **VirtualBox** (7.1.x recommended) from https://www.virtualbox.org/
+2. Download the **Extension Pack** (.vbox-extpack) from the same page — exact version match required.
+3. Install it: VirtualBox → **File** → **Tools** → **Extension Pack Manager** → **Install** → select file → accept license.
+   - This enables USB 3.0 (xHCI), better stability, and advanced features.
 
-**Key USB setting reminder**:
-- VM Settings → USB → Enable USB Controller → USB 3.0 (xHCI)
-- Plug reader + SD card into host → unmount from host if needed → VM menu: Devices → USB → select your card reader (e.g. "Generic USB Mass Storage")
+**Tip**: Restart VirtualBox after installing the pack.
 
-In guest → card appears as `/dev/sdX` (check with `lsblk`), auto-mounts under `/media/$USER/` if formatted (FAT/exFAT/ext4).
+## Step 2: Create the Xubuntu 24.04 VM
+
+1. VirtualBox → **New**
+2. Name: e.g. `Xubuntu 24.04`
+   - ISO: select your Xubuntu-24.04-desktop-amd64.iso
+   - Type: Linux / Version: Ubuntu (64-bit)
+3. RAM: 4096–8192 MB (4–8 GB)
+   - CPUs: 2–4
+4. Hard disk: Create virtual hard disk now → VDI → Dynamically allocated → 40–80 GB
+5. Finish — VM created.
+
+## Step 3: Important VM Settings (USB Focus)
+
+Right-click VM → **Settings**
+
+- **System** → Motherboard: Enable **EFI** (recommended for 24.04)
+- **Display** → Screen: Video Memory 128 MB, Enable **3D Acceleration**
+- **Storage**: Confirm ISO attached to optical drive
+- **USB** (critical!):
+  - Enable **USB Controller**
+  - Choose **USB 3.0 (xHCI) Controller** (requires Extension Pack)
+  - (Optional) Click USB + icon → add filters for frequent devices (auto-attach on plug-in)
+- **Shared Folders** (optional): Add for easy host↔guest file copy
+
+OK to save.
+
+## Step 4: Install Xubuntu 24.04
+
+1. Start VM → boot to live session → **Install Xubuntu**
+2. Follow installer: language, keyboard, normal install, erase disk (virtual disk only), set username/password.
+3. Reboot — eject ISO if prompted (or Settings → Storage → remove it).
+
+You now have a clean Xubuntu 24.04 desktop.
+
+## Step 5: Install VirtualBox Guest Additions
+
+Guest Additions improve resolution, mouse integration, clipboard, shared folders — strongly recommended.
+
+In the running VM:
+
+1. VirtualBox menu: **Devices** → **Insert Guest Additions CD image**
+2. Open terminal (`Ctrl+Alt+T`):
+
+   ```bash
+   sudo apt update
+   sudo apt install build-essential dkms linux-headers-$(uname -r)
 
 ## Step 6: Accessing SD Cards via USB Card Reader
 
