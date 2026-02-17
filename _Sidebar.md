@@ -60,7 +60,7 @@
 
 * [G80CA Joystick Mapping](https://github.com/southoz/dArkOS-G80CA-RE/wiki/G80CA-Joystick)
 * [Working with DTB Files](https://github.com/southoz/dArkOS-G80CA-RE/wiki/z-Working-with-DTB-Files)
-* [Linux Virtual enviroment](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Setting-up-a-Virtual-Linux-to-mod-existing-images.)
+* [Linux Virtual enviroment](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Setting-up-a-Virtual-Linux-to-mod-existing-images)
 
 ### In development
 
