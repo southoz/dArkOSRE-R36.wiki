@@ -98,7 +98,9 @@ Before flashing — **very important** to avoid bricking or failed installs:
 
 - [R36S-V21 2024-12-18](https://github.com/southoz/dArkOS-G80CA-RE/tree/main/files/DTB/R36S-V21%202024-12-18)
 
-*Note will work with any R36S by copying the original rk3326-rg351mp-linux.dtb to BOOT and renaming it to rk3326-g80ca-linux.dtb. You can use the above uboot however the panel timings have been updated to match the kernel dtb
+*Note will work with any R36S device by copying:
+- the original rg351mp-uboot.dtb to the BOOT partition.
+- the original rk3326-rg351mp-linux.dtb to BOOT and renaming it to rk3326-g80ca-linux.dtb. 
 
 #### Soy Sauce R36S
 
