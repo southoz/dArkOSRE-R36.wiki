@@ -98,6 +98,8 @@ Before flashing — **very important** to avoid bricking or failed installs:
 
 - [R36S-V21 2024-12-18](https://github.com/southoz/dArkOS-G80CA-RE/tree/main/files/DTB/R36S-V21%202024-12-18)
 
+*Note will work with any R36S by copying the original rk3326-rg351mp-linux.dtb to BOOT and renaming it to rk3326-g80ca-linux.dtb. You can use the above uboot however the panel timings have been updated to match the kernel dtb
+
 #### Soy Sauce R36S
 
 ***a.*** Download the rg351v-uboot, rg351p-uboot and rk3326-g80ca-linux.dtb files from the git links below (Click on the file and press the down arrow)  
@@ -123,7 +125,7 @@ If the screen is blank, then it is likely you have a Panel 9 device. Wait until 
 
 ## Adding ROMs on Second SD Card (Optional)
 
-You can use a second SD card (SD2) to store your games (ROMs), BIOS files, and extra data. This keeps your main OS card (with themes and settings) uncluttered. However, on G80CA devices, there can sometimes be boot issues like missing themes if the cards aren't set up right. To avoid this, give your second SD card a unique name (label) like "ROMS2" – don't use "EASYROMS" like the main card.
+You can use a second SD card (SD2) to store your games (ROMs), BIOS files, and extra data. This keeps your main OS card (with themes and settings) uncluttered. 
 
 #### Step 1: Prepare Your Second SD Card on Your Computer
 
@@ -147,7 +149,7 @@ You can use a second SD card (SD2) to store your games (ROMs), BIOS files, and e
 
 #### Step 2: Switch to the Second SD Card on Your Device
 
-- Power off your G80CA completely.
+- Power off your device completely.
 - Insert the prepared second SD card.
 - Power on.
 - In EmulationStation (the main menu), 
