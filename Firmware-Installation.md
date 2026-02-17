@@ -125,7 +125,7 @@ If the screen is blank, then it is likely you have a Panel 9 device. Wait until 
 
 ## Adding ROMs on Second SD Card (Optional)
 
-You can use a second SD card (SD2) to store your games (ROMs), BIOS files, and extra data. This keeps your main OS card (with themes and settings) uncluttered. 
+You can use a second SD card (SD2) to store your games (ROMs), BIOS files, and extra data. This keeps your main OS card (with themes and settings) uncluttered. On R36S device, there can sometimes be boot issues like missing themes if the cards aren't set up right. To avoid this, give your second SD card a unique name (label) like "ROMS2" – don't use "EASYROMS" like the main card.
 
 #### Step 1: Prepare Your Second SD Card on Your Computer
 
