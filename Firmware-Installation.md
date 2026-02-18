@@ -97,6 +97,7 @@ Before flashing — **very important** to avoid bricking or failed installs:
 ***c.*** Delete the rg351v-uboot file from the BOOT partition  
 
 - [R36S-V21 2024-12-18](https://github.com/southoz/dArkOS-G80CA-RE/tree/main/files/DTB/R36S-V21%202024-12-18)
+- [R36Sxx-V21 2024-12-18](https://github.com/southoz/dArkOS-G80CA-RE/tree/main/files/DTB/R36xx-V21%202024-12-18)
 
 *Note will work with any R36S device by copying:
 - the original rg351mp-uboot.dtb to the BOOT partition.
