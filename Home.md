@@ -1,15 +1,15 @@
-# 🕹️ dArkOS-G80CA-RE Wiki
+# 🕹️ dArkOS-RE Wiki
 
 <p align="center">
 <img width="408" height="640" alt="image" src="https://github.com/user-attachments/assets/d0334598-9296-466f-8e6e-4ca2e15daf70" />
 </p>
 
 **Customized dArkOS Operating System for G80C and G80CA-MB R36S clones**
-**Bringing the bests dArkOS experience to your G80CA.** Perfect for retro emulation on G80CA hardware with tweaks for seamless performance, controls, and battery management.
+**Bringing the bests dArkOS experience to your R36S, R36S Clone and Soy Sauce Variants** Perfect for retro emulation on G80CA hardware with tweaks for seamless performance, controls, and battery management.
 
 ## 🚀 Quick Overview
 - **Base**: Modified dArkOS RG351MP Operating System with dArkOS hardware layer compatibility.
-- **Target**: G80C-MB V.1, G80CA-MB V1.2 and G80CA-MB V1.3 clones (R36S-style devices with Panel 8 or 9 screens).
+- **Target**: Originals R36S, R36S Clones and Soy Sauce Variants.
 - **Key Enhancements**:
   - Function button integration.
   - Support for Hotkey Volume, Brightness and Gamma controls.
