@@ -5,6 +5,7 @@
 </p>
 
 **Customized dArkOS Operating System for R36S, R36S Clone and Soy Sauce Variants**  
+
 **Bringing the bests dArkOS experience to your R36S, R36S Clone and Soy Sauce Variants** Perfect for retro emulation on R36S hardware with tweaks for seamless performance, controls, and battery management.
 
 ## 🚀 Quick Overview
