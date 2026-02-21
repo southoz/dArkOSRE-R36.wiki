@@ -96,6 +96,7 @@ Before flashing — **very important** to avoid bricking or failed installs:
 ***b.*** Copy the downloaded files to the BOOT partition on the SD Card  
 ***c.*** Delete the rg351v-uboot file from the BOOT partition  
 
+- [R36S-V12 2023-08-18](https://github.com/southoz/dArkOS-G80CA-RE/tree/main/files/DTB/R36S-V12%202023-08-18/Original)
 - [R36S-V21 2024-12-18](https://github.com/southoz/dArkOS-G80CA-RE/tree/main/files/DTB/R36S-V21%202024-12-18)
 - [R36Sxx-V21 2024-12-18](https://github.com/southoz/dArkOS-G80CA-RE/tree/main/files/DTB/R36xx-V21%202024-12-18)
 
