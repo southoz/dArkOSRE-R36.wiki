@@ -4,8 +4,8 @@
 <img width="408" height="640" alt="image" src="https://github.com/user-attachments/assets/d0334598-9296-466f-8e6e-4ca2e15daf70" />
 </p>
 
-**Customized dArkOS Operating System for G80C and G80CA-MB R36S clones**
-**Bringing the bests dArkOS experience to your R36S, R36S Clone and Soy Sauce Variants** Perfect for retro emulation on G80CA hardware with tweaks for seamless performance, controls, and battery management.
+**Customized dArkOS Operating System for R36S, R36S Clone and Soy Sauce Variants**  
+**Bringing the bests dArkOS experience to your R36S, R36S Clone and Soy Sauce Variants** Perfect for retro emulation on R36S hardware with tweaks for seamless performance, controls, and battery management.
 
 ## 🚀 Quick Overview
 - **Base**: Modified dArkOS RG351MP Operating System with dArkOS hardware layer compatibility.
