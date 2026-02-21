@@ -38,7 +38,8 @@ Genuine R36S and SoySauce LED will be converted via dtb edits to OS-controlled i
   - Dual-SD setup recommended (OS on right slot, ROMs on left EASYROMS).
 
 ## ⚠️ Known Limitations & Issues
-- USB Tethering
+- So many Clone Variants need to be discovered.
+- R36H needs custom control mapping for emulator menu access.
 
 ## 🛠️ Troubleshooting
 Common fixes at your fingertips:
