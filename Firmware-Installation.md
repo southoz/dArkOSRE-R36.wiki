@@ -136,6 +136,9 @@ You can use a second SD card (SD2) to store your games (ROMs), BIOS files, and e
 #### Step 1: Prepare Your Second SD Card on Your Computer
 
 - **Get a Good SD Card**: Use a high-quality one (e.g., SanDisk or Samsung, 64GB+). Insert it into your computer.
+- **Remove all existing partitions if you have used the card before**
+  - **Windows**: see [this](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Show-Hidden-Partitions-in-Windows) page on how to load Disk Manager. 
+     - **Do not delete your Windows hard drive.**
 - **Format It** (This erases everything on the card – back up first!):
   - **Windows**: 
     - Open File Explorer, right-click the SD card drive → Format.
