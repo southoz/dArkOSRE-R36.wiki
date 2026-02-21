@@ -28,6 +28,8 @@ The device's LED is fully managed by dArkOS Battery LED services.
 | **Violet** & **Red** (blinking) | Low battery warning (<20%, or critically low voltage) |
 | **Pink** & **Blue** (blinking) | Charging (plugged in) |
 
+Genuine R36S and SoySauce LED will be converted via dtb edits to OS-controlled in future dtb and Operating System releases.
+
 
 ## 📥 Installation & Updates
 - **Fresh Install**: [Operating System Installation Guide](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Firmware-Installation)
@@ -46,15 +48,15 @@ Common fixes at your fingertips:
 | **Black Screen** | Hold power button 10s, release, press 2s to reboot. |
 | **Fuzzy lines / Wrong display** | Power off, remove battery 10min, reflash with correct DTB (Panel 8/9). |
 | **Grey overlays/shaders** | WIP guide coming—disable via config edits (inspired by upstream dArkOS). |
-| **Stuck on logo** | Verify image hash, reflash, try new SD card (SanDisk/Kingston recommended). |
+| **Stuck on logo** | Verify the image hash, reflash, and try a new SD card (SanDisk/Kingston recommended). |
 
 ## 🌐 Resources
 - [Repository](https://github.com/southoz/dArkOS-G80CA-RE) – Source, files, & updates.
 - [Upstream dArkOS](https://github.com/christianhaitian/dArkOS)
 - Communities: r/R36S, r/SBCGaming, Retro Handhelds Discord.
 
-**Credits**: Built on aArkOS & dArkOS – huge thanks to christianhaitian & the community!
+**Credits**: Built on ArkOS & dArkOS – huge thanks to christianhaitian & the community!
 
 ---
 
-*Last updated: Jan 8, 2026. Questions? Open an issue or ping @southoz.* ✨
+*Last updated: Jan 8, 2026. Questions? Open an issue or ping @southoz and the handhelds discord* ✨
