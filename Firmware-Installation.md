@@ -109,6 +109,7 @@ Before flashing — **very important** to avoid bricking or failed installs:
 ***b.*** Copy the downloaded files to the BOOT partition on the SD Card  
 
 - [Y3506_V04_20250529](https://github.com/southoz/dArkOS-G80CA-RE/tree/main/files/DTB/Y3506_V04_20250529)
+- [Y3506_V05_20251215 2551](https://github.com/southoz/dArkOS-G80CA-RE/tree/main/files/DTB/Y3506_V05_20251215/2551)
 - [Y3506_V05_20251215 2601](https://github.com/southoz/dArkOS-G80CA-RE/tree/main/files/DTB/Y3506_V05_20251215/2601)
 
 ### Step 6:  Insert the card (no second ROM card yet) → power on
