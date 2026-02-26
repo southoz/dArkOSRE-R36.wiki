@@ -76,7 +76,7 @@ Loading images appear during system boot or game launches. They can be static (J
    - **JPG (Static)**: Use a 640x480 image. Convert from BMP if needed using GIMP (File > Export As > JPG).
    - **GIF (Animated)**: Create or download a GIF (e.g., via ezgif.com). Ensure it's optimized for size.
    - **ASCII Art**: Create a text file with ASCII characters representing an image. Use online generators like text-image.com.
-   - Note: MP4 is also supported for video loading screens, but focus on JPG/GIF/ASCII as per request.
+   - MP4 is also supported for video loading screens, but focus on JPG/GIF/ASCII, as you really don't want to slow down the loading screen.
 
 2. **Replace Files**:
    - Insert the SD card into your computer.
