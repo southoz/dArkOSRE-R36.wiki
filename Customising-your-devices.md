@@ -1,6 +1,6 @@
 # Customising R36S or Clone Devices on dArkOS
 
-You hate my theme, well, great news, it's only the wrapping on the box, and once you open the box, you can throw the wrapping and the box away! I will, however, send my rage pack of dropbears to chase you down!
+You hate my theme, well, great news, it's only the wrapping on the box, and once you open the box, you can throw the wrapping and the box away! I will, however, send my rageing pack of dropbears to chase you down!
 
 This theme is adapted from the Original RetroOZ theme used back in the day, so if you want to see a bit of history, check this [video](https://www.youtube.com/watch?v=7u0gES0Ao3A&t=21s&pp=ygUHcmV0cm9veg%3D%3D)
 
