@@ -46,6 +46,8 @@ EmulationStation (ES) is the frontend for launching games, and themes customise 
 1. **Access UI Settings**:
    - Boot into dArkOS and launch EmulationStation.
    - Press the Start button to open the main menu.
+     <p align="center"><img width="320" height="240" alt="image" src="https://github.com/user-attachments/assets/6e8c5ddb-4260-40c8-b482-e3e0281fbd78" />
+</p>
    - Navigate to "UI Settings" > "Theme Set."
 
 2. **Select a Pre-Installed Theme**:
@@ -95,7 +97,9 @@ Loading images appear during system boot or game launches. They can be static (J
 In EmulationStation, loading images are controlled via UI settings and tie into the same `launchimages` folder.
 
 1. **Enable/Disable**:
-   - In ES main menu: UI Settings > "Game Launching" or "Loading Screen" options.
+   - In ES main menu: UI Settings > "Game Loading Image Mode".
+     <p align="center"><img width="320" height="240" alt="image" src="https://github.com/user-attachments/assets/8c9e4431-9943-4cf3-944a-88e73aa50242" />
+</p>  
    - Choose to enable animated loading screens (for GIF/MP4) or disable entirely.
 
 2. **Select Type**:
