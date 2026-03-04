@@ -68,25 +68,27 @@ Before flashing — **very important** to avoid bricking or failed installs:
 <img width="420 height="350" alt="image" src="https://github.com/user-attachments/assets/e73c9863-8fbc-4d3b-b9ae-55e73597090b" />
 </p>
 
-### Step 5:  **Update the dtb files** (not required for Panel 8 G80CA devices).
-
-#### R36S Clones
-
-***a.*** Download the rg351v-uboot and rk3326-g80ca-linux.dtb files from the git links below (Click on the file and press the down arrow)  
+### Step 5:  **Update the dtb files** (files are being rebuilt for the R36S Control service).
 
 <p align="center">
 <img width="743" height="130" alt="image" src="https://github.com/user-attachments/assets/ef64eb8a-299e-4407-80ad-7fb4da11d7ce" />
 </p>
 
+#### R36S Clones
+
+***a.*** Download the rg351v-uboot and rk3326-g80ca-linux.dtb files from the git links below (Click on the file and press the down arrow)  
 ***b.*** Copy the downloaded files to the BOOT partition on the SD Card
 
 - [G80C-MB V1.1-20250319 Panel 8](https://github.com/southoz/dArkOS-G80CA-RE/tree/main/files/DTB/G80C-MB%20V1.1-20250319/Panel8)
 - [G80C-MB V1.1-20250319 Panel 9](https://github.com/southoz/dArkOS-G80CA-RE/tree/main/files/DTB/G80C-MB%20V1.1-20250319/Panel9)
+- [G80CA-MB V1.2-20250422 Panel 8](https://github.com/southoz/dArkOS-G80CA-RE/issues/49)
 - [G80CA-MB V1.2-20250422 Panel 9](https://github.com/southoz/dArkOS-G80CA-RE/tree/main/files/DTB/G80CA-MB%20V1.2-20250422/Panel9)
-- [G80CA-MB V1.2-20250423 Panel 9](https://github.com/southoz/dArkOS-G80CA-RE/tree/main/files/DTB/G80CA-MB%20V1.2-20250423/Panel9) 
+- [G80CA-MB V1.2-20250423 Panel 8](https://github.com/southoz/dArkOS-G80CA-RE/issues/49)
+- [G80CA-MB V1.2-20250423 Panel 9](https://github.com/southoz/dArkOS-G80CA-RE/tree/main/files/DTB/G80CA-MB%20V1.2-20250423/Panel9)
+- [G80CA-MB V1.3-20251212 Panel 8](https://github.com/southoz/dArkOS-G80CA-RE/issues/49) 
 - [R36S-V12 2023-08-18 Variant 1](https://github.com/southoz/dArkOS-G80CA-RE/tree/main/files/DTB/R36S-V12%202023-08-18/Variant%201) 
 - [R36S-V12 2023-08-18 Variant 2](https://github.com/southoz/dArkOS-G80CA-RE/tree/main/files/DTB/R36S-V12%202023-08-18/Variant%202)
-- [R36S-V12 2023-08-18 Variant 3](https://github.com/southoz/dArkOS-G80CA-RE/tree/main/files/DTB/R36S-V12%202023-08-18/Variant%203)
+- [R36S-V12 2023-08-18 Variant 3](https://github.com/southoz/dArkOS-G80CA-RE/issues/49)
 
 *Note some R36-V12 devices do not initialise audio, press the power button twice.
 
@@ -97,22 +99,21 @@ Before flashing — **very important** to avoid bricking or failed installs:
 ***c.*** Delete the rg351v-uboot file from the BOOT partition  
 
 - [R36S Plus-V20 2025-03-18](https://github.com/southoz/dArkOS-G80CA-RE/tree/main/files/DTB/R36S%20Plus-V20%202025-03-18)
-- [R36S-V12 2023-08-18](https://github.com/southoz/dArkOS-G80CA-RE/tree/main/files/DTB/R36S-V12%202023-08-18/Original)
-- [R36S-V21 2024-12-18](https://github.com/southoz/dArkOS-G80CA-RE/tree/main/files/DTB/R36S-V21%202024-12-18)
+- [R36S-V12 2023-08-18](https://github.com/southoz/dArkOS-G80CA-RE/issues/49)
+- [R36S-V21 2024-12-18](https://github.com/southoz/dArkOS-G80CA-RE/issues/49)
+- [R36S-V22 2024-12-18](https://github.com/southoz/dArkOS-G80CA-RE/issues/49)
 - [R36Sxx-V21 2024-12-18](https://github.com/southoz/dArkOS-G80CA-RE/tree/main/files/DTB/R36xx-V21%202024-12-18)
-
-*Note will work with any R36S device by copying:
-- the original rg351mp-uboot.dtb to the BOOT partition.
-- the original rk3326-rg351mp-linux.dtb to BOOT and renaming it to rk3326-g80ca-linux.dtb. 
 
 #### Soy Sauce R36S
 
 ***a.*** Download the rg351v-uboot, rg351p-uboot and rk3326-g80ca-linux.dtb files from the git links below (Click on the file and press the down arrow)  
 ***b.*** Copy the downloaded files to the BOOT partition on the SD Card  
 
-- [Y3506_V04_20250529](https://github.com/southoz/dArkOS-G80CA-RE/tree/main/files/DTB/Y3506_V04_20250529)
-- [Y3506_V05_20251215 2551](https://github.com/southoz/dArkOS-G80CA-RE/tree/main/files/DTB/Y3506_V05_20251215/2551)
-- [Y3506_V05_20251215 2601](https://github.com/southoz/dArkOS-G80CA-RE/tree/main/files/DTB/Y3506_V05_20251215/2601)
+- [Y3506_V03_20241104](https://github.com/southoz/dArkOS-G80CA-RE/issues/49)
+- [Y3506_V03_20250317](https://github.com/southoz/dArkOS-G80CA-RE/issues/49)
+- [Y3506_V04_20250529](https://github.com/southoz/dArkOS-G80CA-RE/issues/49)
+- [Y3506_V05_20251215 2551](https://github.com/southoz/dArkOS-G80CA-RE/issues/49)
+- [Y3506_V05_20251215 2601](https://github.com/southoz/dArkOS-G80CA-RE/issues/49)
 
 ### Step 6:  Insert the card (no second ROM card yet) → power on
 
