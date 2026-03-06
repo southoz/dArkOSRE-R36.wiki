@@ -1,5 +1,8 @@
 [Home](https://github.com/southoz/dArkOS-G80CA-RE/wiki)
 
+###
+* [R36 Control Centre]
+
 ### Guides
 
 * [Firmware Installation](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Firmware-Installation)
