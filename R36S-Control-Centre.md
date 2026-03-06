@@ -27,16 +27,17 @@ To install
 |----------------|----------------|---------------|---------------|
 | G80CA-MB V1.2-20250422 Panel 8  | clone  | completed | southoz |
 | G80CA-MB V1.2-20250423 Panel 8  | clone  | completed | 66dude |
-| G80CA-MB V1.3-20251212 Panel 8  | clone  | completed | (untested) |
+| G80CA-MB V1.3-20251212 Panel 8  | clone  | untested | (untested) |
+| R36S-V12 2023-08-18  Variant 2 Panel 1 | clone  | untested | (untested) |
 | R36S-V12 2023-08-18  Variant 3 Panel A | clone  | completed | southoz |
-| Y3506_V03_20241104 | soysauce   | completed | (untested) |
+| Y3506_V03_20241104 | soysauce   | untested  | (untested) |
 | Y3506_V03_20250317 | soysauce   | completed | darrynmelck |
-| Y3506_V04_20250529 | soysauce   | completed | (untested) |
-| Y3506_V05_20251215 2511 | soysauce   | completed | (untested) |
+| Y3506_V04_20250529 | soysauce   | untested | (untested) |
+| Y3506_V05_20251215 2511 | soysauce   | untested| (untested) |
 | Y3506_V05_20251215 2601 | soysauce   | completed | southoz |
 | R36S-V12 2023-08-18 | r36s | completed | southoz  |
 | R36S-V21 2024-12-18 | r36s | completed | southoz |
-| R36S-V22 2024-12-18 | r36s | completed | (untested) |
+| R36S-V22 2024-12-18 | r36s | untested | (untested) |
 
 Notes:
 - Released SoySauce dtbs have had uhs removed from the SD Card to increase compatibility. This does not affect speed as proven here https://github.com/southoz/dArkOS-G80CA-RE/issues/28#issuecomment-3976696239
