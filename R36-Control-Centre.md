@@ -23,7 +23,7 @@ To install
 2. Copy the script and tar to the ports folder on your ROMS card.
 3. Load Emulationstation and run it from the ports.
 
-**The following dtbs are included in release 0.2**
+**The following dtbs are included in release 0.3**
 
 Here's the updated table with all URLs removed from the first column (keeping only the motherboard ID / variant / panel text):
 
@@ -33,8 +33,6 @@ Here's the updated table with all URLs removed from the first column (keeping on
 | R36S-V12 2023-08-18                     | r36s      | :white_check_mark: completed | :white_check_mark: southoz |
 | R36S-V21 2024-12-18                     | r36s      | :white_check_mark: completed | :white_check_mark: southoz |
 | R36S-V22 2024-12-18                     | r36s      | :warning: untested |                 |
-| R36S Plus-V20 2025-03-18                | r36s      | :x: development |                 |
-| R36XX-V21 2024-12-18                    | r36s      | :x: development |                 |
 | G80C-MB V1.1-20250319 Panel 8           | clone     | :warning: untested |                 |
 | G80C-MB V1.1-20250319 Panel 9           | clone     | :warning: untested |                 |
 | G80CA-MB V1.2-20250422 Panel 8          | clone     | :white_check_mark: completed | :white_check_mark: southoz |
