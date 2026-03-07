@@ -29,7 +29,7 @@ Here's the updated table with all URLs removed from the first column (keeping on
 
 | Motherboard ID (Variant/Panel)          | Type      | Status          | Tester          |
 |-----------------------------------------|-----------|-----------------|-----------------|
-| R36H                                    | r36s      | :x: development |                 |
+| HL-R36H-V20 2024-05-18                  | r36s      | :warning: untested | :warning: function button  |
 | R36S-V12 2023-08-18                     | r36s      | :white_check_mark: completed | :white_check_mark: southoz |
 | R36S-V21 2024-12-18                     | r36s      | :white_check_mark: completed | :white_check_mark: southoz |
 | R36S-V22 2024-12-18                     | r36s      | :warning: untested |                 |
