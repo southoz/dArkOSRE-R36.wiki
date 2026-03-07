@@ -14,7 +14,7 @@ This service provides the basis for the goal of supporting any variant of the R3
 - Device list updated
 - Logging to /boot/
 
-[DTB-LED.zip](https://github.com/user-attachments/files/25807126/DTB-LED.zip)
+[DTB-LED.zip](https://github.com/user-attachments/files/25820046/DTB-LED.zip)
 
 The Zip contains the updated dtb files for the supported devices listed below, the installation script, and the tar files.
 
