@@ -12,7 +12,7 @@ This service provides the basis for the goal of supporting any variant of the R3
 -  User interface "R36S Control" under "Options"
 -  Logging to /roms/
 
-[DTB-LED.zip](https://github.com/user-attachments/files/25734781/DTB-LED.zip)
+[DTB-LED.zip](https://github.com/user-attachments/files/25807126/DTB-LED.zip)
 
 The Zip contains the updated dtb files for the supported devices listed below, the installation script, and the tar files.
 
@@ -23,21 +23,30 @@ To install
 
 **The following dtbs are included in release 0.2**
 
-| Hardware | Type      | Status | Tester |
+| Motherboard ID (Variant/Panel) | Type | Status | Tester |
 |----------------|----------------|---------------|---------------|
-| G80CA-MB V1.2-20250422 Panel 8  | clone  | completed | southoz |
-| G80CA-MB V1.2-20250423 Panel 8  | clone  | completed | 66dude |
-| G80CA-MB V1.3-20251212 Panel 8  | clone  | untested | (untested) |
-| R36S-V12 2023-08-18  Variant 2 Panel 1 | clone  | untested | (untested) |
-| R36S-V12 2023-08-18  Variant 3 Panel A | clone  | completed | southoz |
-| Y3506_V03_20241104 | soysauce   | untested  | (untested) |
-| Y3506_V03_20250317 | soysauce   | completed | darrynmelck |
-| Y3506_V04_20250529 | soysauce   | untested | (untested) |
-| Y3506_V05_20251215 2511 | soysauce   | untested| (untested) |
-| Y3506_V05_20251215 2601 | soysauce   | completed | southoz |
-| R36S-V12 2023-08-18 | r36s | completed | southoz  |
-| R36S-V21 2024-12-18 | r36s | completed | southoz |
-| R36S-V22 2024-12-18 | r36s | untested | (untested) |
+| [R36H](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Firmware-Installation/#genuine-r36s) | r36s | :x: development | |
+| [R36S-V12 2023-08-18](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Firmware-Installation/#genuine-r36s) | r36s | :white_check_mark: completed | :white_check_mark: southoz  |
+| [R36S-V21 2024-12-18](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Firmware-Installation/#genuine-r36s) | r36s | :white_check_mark: completed | :white_check_mark: southoz |
+| [R36S-V22 2024-12-18](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Firmware-Installation/#genuine-r36s) | r36s | :warning: untested |  |
+| [R36S Plus-V20 2025-03-18](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Firmware-Installation/#genuine-r36s) | r36s | :x: development | |
+| [R36XX-V21 2024-12-18](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Firmware-Installation/#genuine-r36s)| r36s | :x: development | |
+| [G80C-MB V1.1-20250319 Panel 8](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Firmware-Installation/#r36s-clones)  | clone  | :warning: untested |  |
+| [G80C-MB V1.1-20250319 Panel 9](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Firmware-Installation/#r36s-clones)  | clone  | :warning: untested |  |
+| [G80CA-MB V1.2-20250422 Panel 8](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Firmware-Installation/#r36s-clones) | clone  | :white_check_mark: completed | :white_check_mark: southoz |
+| [G80CA-MB V1.2-20250422 Panel 9](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Firmware-Installation/#r36s-clones) | clone  | :warning: untested |  |
+| [G80CA-MB V1.2-20250422 Panel 8](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Firmware-Installation/#r36s-clones)  | clone  |:white_check_mark: completed | :white_check_mark: southoz |
+| [G80CA-MB V1.2-20250422 Panel 9](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Firmware-Installation/#r36s-clones) | clone  | :warning: untested |  |
+| [G80CA-MB V1.2-20250423 Panel 8](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Firmware-Installation/#r36s-clones) | clone  | :white_check_mark: completed | :white_check_mark: 66dude |
+| [G80CA-MB V1.3-20251212 Panel 8](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Firmware-Installation/#r36s-clones) | clone  | :warning: untested |  |
+| [R36S-V12 2023-08-18  Variant 1 Panel 3](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Firmware-Installation/#r36s-clones) | clone  | :warning: untested |  |
+| [R36S-V12 2023-08-18  Variant 2 Panel 1](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Firmware-Installation/#r36s-clones) | clone  | :warning: untested |  |
+| [R36S-V12 2023-08-18  Variant 3 Panel A](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Firmware-Installation/#r36s-clones) | clone  | :white_check_mark: completed | :white_check_mark: southoz |
+| [Y3506_V03_20241104](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Firmware-Installation#soy-sauce-r36s) | soysauce   | :warning: untested |  |
+| [Y3506_V03_20250317](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Firmware-Installation#soy-sauce-r36s) | soysauce   | :white_check_mark: completed | :white_check_mark: darrynmelck |
+| [Y3506_V04_20250529](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Firmware-Installation#soy-sauce-r36s) | soysauce   | :warning: untested |  |
+| [Y3506_V05_20251215 2551](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Firmware-Installation#soy-sauce-r36s) | soysauce   | :warning: untested |  |
+| [Y3506_V05_20251215 2601](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Firmware-Installation#soy-sauce-r36s) | soysauce   | :white_check_mark: completed | :white_check_mark: southoz |
 
 Notes:
 - Released SoySauce dtbs have had uhs removed from the SD Card to increase compatibility. This does not affect speed as proven here https://github.com/southoz/dArkOS-G80CA-RE/issues/28#issuecomment-3976696239
