@@ -58,13 +58,6 @@ Notes:
 - The control centre will work with any dtb file; however, the device is treated as unknown and may be affected by the LED configuration in the DTB file. 
 - Unknown dtb files are given access to all LED scripts while known devices are presented with only compatible scripts.
 
-**The following dtbs will be in release 0.3 shortly**
-
-| Hardware | Type      | Status | Tester |
-|----------------|----------------|---------------|---------------|
-
-
-
 ### **Overview**
 
 To resolve the issue of supporting clones, genuine R36S devices, and soysauce models, 
