@@ -6,11 +6,13 @@ This service provides the basis for the goal of supporting any variant of the R3
 2. If there is a configuration and the hardware is different, it updates the configuration and applies the default hardware settings.
 3.  If there is a configuration and the hardware is the same, apply the configuration file, except change the selected LED service file.
 
-### **Version 0.2** Initial Testing Release
--  Controls LED Services for clones, R36S and soysauce.
--  Controls Gamma Setting
--  User interface "R36S Control" under "Options"
--  Logging to /roms/
+### **Version 0.3** Initial Testing Release
+- Controls LED Services for clones, R36S and soysauce.
+- Controls Gamma Setting
+- User interface "R36 Control" under "Options"
+- Updated dtb files included.
+- Device list updated
+- Logging to /boot/
 
 [DTB-LED.zip](https://github.com/user-attachments/files/25807126/DTB-LED.zip)
 
