@@ -1,7 +1,7 @@
 [Home](https://github.com/southoz/dArkOS-G80CA-RE/wiki)
 
 ###
-* [R36 Control Centre](https://github.com/southoz/dArkOSRE-R36/wiki/R36S-Control-Centre)
+* [R36 Control Centre](https://github.com/southoz/dArkOSRE-R36/wiki/R36-Control-Centre)
 
 ### Guides
 
