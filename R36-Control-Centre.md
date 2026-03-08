@@ -13,6 +13,7 @@ This service provides the basis for the goal of supporting any variant of the R3
 - Updated dtb files included.
 - Device list updated
 - Logging to /boot/
+- Optional intrgrated test image [dArkOSRE-R36_trixie_03082026 Beta Image](https://mega.nz/file/xmZlWLYa#lT7ul4fVQEVA_5607uLjWDCUVBkLwasy2ig9kNgCjHI) 
 
 [DTB-LED.zip](https://github.com/user-attachments/files/25820046/DTB-LED.zip)
 
@@ -22,8 +23,6 @@ To install
 1.  Replace the dtb files and boot.ini for your device from the zip
 2. Copy the script and tar to the ports folder on your ROMS card.
 3. Load Emulationstation and run it from the ports.
-
-[dArkOSRE-R36_trixie_03082026 Beta Image](https://mega.nz/file/xmZlWLYa#lT7ul4fVQEVA_5607uLjWDCUVBkLwasy2ig9kNgCjHI) with Version 0.3 integrated.
 
 **The following dtbs are included in release 0.3**
 
