@@ -1,11 +1,5 @@
 This service provides the basis for the goal of supporting any variant of the R36S with dArkOS RE.
 
- On early boot, the configuration service checks the device tree and:
-
-1. If there is no config, reference the r36s_device file with default settings, create a config for the supported device and apply the default hardware settings
-2. If there is a configuration and the hardware is different, it updates the configuration and applies the default hardware settings.
-3.  If there is a configuration and the hardware is the same, apply the configuration file, except change the selected LED service file.
-
 ### **Version 0.3** Updated DTBs and supported devices.
 - Controls LED Services for clones, R36S and soysauce.
 - Controls Gamma Setting
@@ -65,6 +59,12 @@ To resolve the issue of supporting clones, genuine R36S devices, and soysauce mo
 - The default Audio Path is SPK_HP, and some devices require it to be set to SPK unless the Headphones are plugged in.
 - Kodi amplification needs to be initially set per device.
 - Some of the Clone V12 devices have an audio initialisation issue and need to go through a sleep-wake cycle to initialise audio.
+
+On early boot, the configuration service checks the device tree and:
+
+1. If there is no config, reference the r36s_device file with default settings, create a config for the supported device and apply the default hardware settings
+2. If there is a configuration and the hardware is different, it updates the configuration and applies the default hardware settings.
+3.  If there is a configuration and the hardware is the same, apply the configuration file, except change the selected LED service file.
 
 **Note** Genuine R36S devices use PMIC control over the Green or System LEDs so they are never available to the system.
 
