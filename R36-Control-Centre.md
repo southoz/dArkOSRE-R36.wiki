@@ -9,7 +9,7 @@ This service provides the basis for the goal of supporting any variant of the R3
 - Logging to /boot/
 - Optional intrgrated test image [dArkOSRE-R36_trixie_03082026 Beta Image](https://mega.nz/file/E2RmlCSA#JAOcR7lI6jfb93tsT4AUlB1J9Ad32LCuTcJTNZefWLM) 
 
-[DTB-LED.zip](https://github.com/user-attachments/files/25820046/DTB-LED.zip)
+[DTB-LED.zip](https://github.com/user-attachments/files/25827714/DTB-LED.zip)
 
 The Zip contains the updated dtb files for the supported devices listed below, the installation script, and the tar files.
 
