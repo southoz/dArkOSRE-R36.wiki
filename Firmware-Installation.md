@@ -101,7 +101,8 @@ Before flashing — **very important** to avoid bricking or failed installs:
 ***c.*** Delete the rg351v-uboot file from the BOOT partition  
 
 - [HL-R36H-V20 2024-05-18](https://github.com/southoz/dArkOS-G80CA-RE/wiki/R36-Control-Centre)
-- [R36S-V12 2023-08-18](https://github.com/southoz/dArkOS-G80CA-RE/wiki/R36-Control-Centre)
+- [R36S-V12 2023-08-18 Panel 0](https://github.com/southoz/dArkOS-G80CA-RE/wiki/R36-Control-Centre)
+- [R36S-V12 2023-08-18 Panel 4](https://github.com/southoz/dArkOS-G80CA-RE/wiki/R36-Control-Centre)
 - [R36S-V21 2024-12-18](https://github.com/southoz/dArkOS-G80CA-RE/wiki/R36-Control-Centre)
 - [R36S-V22 2024-12-18](https://github.com/southoz/dArkOS-G80CA-RE/wiki/R36-Control-Centre)
 - [R36Sxx-V21 2024-12-18](https://github.com/southoz/dArkOS-G80CA-RE/wiki/R36-Control-Centre)
