@@ -23,6 +23,8 @@ To install
 2. Copy the script and tar to the ports folder on your ROMS card.
 3. Load Emulationstation and run it from the ports.
 
+[dArkOSRE-R36_trixie_03082026 Beta Image](https://mega.nz/file/xmZlWLYa#lT7ul4fVQEVA_5607uLjWDCUVBkLwasy2ig9kNgCjHI) with Version 0.3 integrated.
+
 **The following dtbs are included in release 0.3**
 
 Here's the updated table with all URLs removed from the first column (keeping only the motherboard ID / variant / panel text):
@@ -50,7 +52,7 @@ Here's the updated table with all URLs removed from the first column (keeping on
 | Y3506_V05_20251215 2551                 | soysauce  | :warning: untested |                 |
 | Y3506_V05_20251215 2601                 | soysauce  | :white_check_mark: completed | :white_check_mark: southoz |
 
-Let me know if you'd like any other changes (sorting, grouping by status/type, etc.).
+
 Notes:
 - Released SoySauce dtbs have had uhs removed from the SD Card to increase compatibility. This does not affect speed as proven here https://github.com/southoz/dArkOS-G80CA-RE/issues/28#issuecomment-3976696239
 - The control centre will work with any dtb file; however, the device is treated as unknown and may be affected by the LED configuration in the DTB file. 
