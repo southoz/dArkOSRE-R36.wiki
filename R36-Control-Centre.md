@@ -25,7 +25,8 @@ Here's the updated table with all URLs removed from the first column (keeping on
 | Motherboard ID (Variant/Panel)          | Type      | Status          | Tester          |
 |-----------------------------------------|-----------|-----------------|-----------------|
 | HL-R36H-V20 2024-05-18                  | r36s      | :warning: untested | :warning: function button  |
-| R36S-V12 2023-08-18                     | r36s      | :white_check_mark: completed | :white_check_mark: southoz |
+| R36S-V12 2023-08-18 Panel 0             | r36s      | :white_check_mark: completed | :white_check_mark: southoz |
+| R36S-V12 2023-08-18 Panel 4             | r36s      | :warning: untested |                 |
 | R36S-V21 2024-12-18                     | r36s      | :white_check_mark: completed | :white_check_mark: southoz |
 | R36S-V22 2024-12-18                     | r36s      | :warning: untested |                 |
 | G80C-MB V1.1-20250319 Panel 8           | clone     | :warning: untested |                 |
