@@ -100,6 +100,31 @@ Before flashing — **very important** to avoid bricking or failed installs:
 
 2. Copy the files from the path below to the root of the BOOT partition.
 
+
+| Motherboard ID (Variant/Panel)              | Type     | Path in BOOT partition                             |
+|---------------------------------------------|----------|----------------------------------------------------|
+| HL-R36H-V20 2024-05-18                      | r36s     | dtb/r36s/HL-R36H-V20 2024-05-18                    |
+| R36S-V12 2023-08-18 Panel 0                 | r36s     | dtb/r36s/R36S-V12 2023-08-18 Panel 0               |
+| R36S-V12 2023-08-18 Panel 4                 | r36s     | dtb/r36s/R36S-V12 2023-08-18 Panel 4               |
+| R36S-V21 2024-12-18                         | r36s     | dtb/r36s/R36S-V21 2024-12-18                       |
+| R36S-V22 2024-12-18                         | r36s     | dtb/r36s/R36S-V22 2024-12-18                       |
+| G80C-MB V1.1-20250319 Panel 8               | clone    | dtb/clone/G80C-MB V1.1-20250319 Panel 8            |
+| G80C-MB V1.1-20250319 Panel 9               | clone    | dtb/clone/G80C-MB V1.1-20250319 Panel 9            |
+| G80CA-MB V1.2-20250422 Panel 8              | clone    | dtb/clone/G80CA-MB V1.2-20250422 Panel 8           |
+| G80CA-MB V1.2-20250422 Panel 9              | clone    | dtb/clone/G80CA-MB V1.2-20250422 Panel 9           |
+| G80CA-MB V1.2-20250423 Panel 8              | clone    | dtb/clone/G80CA-MB V1.2-20250423 Panel 8           |
+| G80CA-MB V1.2-20250423 Panel 9              | clone    | dtb/clone/G80CA-MB V1.2-20250423 Panel 9           |
+| G80CA-MB V1.3-20251212 Panel 8              | clone    | dtb/clone/G80CA-MB V1.3-20251212 Panel 8           |
+| R36S-V12 2023-08-18 Variant 1 Panel 3       | clone    | dtb/clone/R36S-V12 2023-08-18 Variant 1 Panel 3    |
+| R36S-V12 2023-08-18 Variant 2 Panel 1       | clone    | dtb/clone/R36S-V12 2023-08-18 Variant 2 Panel 1    |
+| R36S-V12 2023-08-18 Variant 3 Panel A       | clone    | dtb/clone/R36S-V12 2023-08-18 Variant 3 Panel A    |
+| Y3506_V03_20241104                          | soysauce | dtb/soysauce/Y3506_V03_20241104                    |
+| Y3506_V03_20241210                          | soysauce | dtb/soysauce/Y3506_V03_20241210                    |
+| Y3506_V03_20250317                          | soysauce | dtb/soysauce/Y3506_V03_20250317                    |
+| Y3506_V04_20250529                          | soysauce | dtb/soysauce/Y3506_V04_20250529                    |
+| Y3506_V05_20251215 2551                     | soysauce | dtb/soysauce/Y3506_V05_20251215 2551               |
+| Y3506_V05_20251215 2601                     | soysauce | dtb/soysauce/Y3506_V05_20251215 2601               |
+
 ### Step 6:  Insert the card (no second ROM card yet) → power on
 
 <p align="center">
