@@ -92,16 +92,16 @@ Main options:
 |-----------|-----------|-----------|-----------|-----------|-----------|
 | Clone_Blue_30_Purple_10_Red.py | TBA | :red_circle: | >30% :large_blue_circle: | >10% Purple | <=10% :red_circle: |
 | Clone_Off_30_Purple_10_Red.py | TBA | :red_circle: | >30% Off | >10% Purple | <=10% :red_circle: |
-| Clone_Off_10_Red.py | TBA| :red_circle: | NA | >10% Off | <=10% :red_circle: |
-| Clone_PMIC_Controlled.py | TBA | :red_circle: | NA | NA | NA |
+| Clone_Off_10_Red.py | TBA| :red_circle: |   | >10% Off | <=10% :red_circle: |
+| Clone_PMIC_Controlled.py | TBA | :red_circle: |  |   |   |
 | SoySauce_Blue_30_Pink_10_Red.py | TBA | :red_circle: | >30% :large_blue_circle: | >10% Pink | <=10% :red_circle: |
 | SoySauce_Off_30_Pink_10_Red .py | TBA | :red_circle: | >30% Off | >10% Pink | <=10% :red_circle: |
-| SoySauce_Off_10_Red.py | TBA | :red_circle: | NA | >10% Off | <=10% :red_circle: |
-| SoySauce_PMIC_Controlled.py | TBA | :red_circle: | NA | NA | NA |
-| R36S_Green_30_Red.py | TBA | Orange | NA | >30% :green_circle::large_blue_circle: | <=30% :red_circle: |
-| R36S_Green_20_Red.py | TBA | Orange | NA | >20% :green_circle::large_blue_circle: | <=20% :red_circle: |
-| R36S_Green_10_Red.py | TBA | Orange | NA | >10% :green_circle::large_blue_circle: | <=10% :red_circle: |
-| R36S_PMIC_Controlled.py | TBA | Red | NA | NA | NA |
+| SoySauce_Off_10_Red.py | TBA | :red_circle: |   | >10% Off | <=10% :red_circle: |
+| SoySauce_PMIC_Controlled.py | TBA | :red_circle: |   |   |   |
+| R36S_Green_30_Red.py | TBA | Orange |   | >30% :green_circle::large_blue_circle: | <=30% :red_circle: |
+| R36S_Green_20_Red.py | TBA | Orange |   | >20% :green_circle::large_blue_circle: | <=20% :red_circle: |
+| R36S_Green_10_Red.py | TBA | Orange |   | >10% :green_circle::large_blue_circle: | <=10% :red_circle: |
+| R36S_PMIC_Controlled.py | TBA | Red |   |   |   |
 
 ## Important Notes & Warnings
 
