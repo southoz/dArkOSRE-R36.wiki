@@ -71,7 +71,7 @@ Before flashing — **very important** to avoid bricking or failed installs:
 ### Step 5:  **Update the dtb files** (files are being rebuilt for the R36S Control service).
 
 #### Windows
-1. Double-click on "SELECT DEVICE" in the boot partition.
+1. Double-click on "SELECT MODEL" in the boot partition.
 
 <p align="center">
 <img width="792" height="871" alt="image" src="https://github.com/user-attachments/assets/a3dea2a1-5569-4ba9-b34d-32d233a57f4f" />
