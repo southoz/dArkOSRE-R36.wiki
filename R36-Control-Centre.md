@@ -108,18 +108,18 @@ Main options:
 |
 | File | Fully Charged | On Charger | Battery | Battery | Battery |
 |-----------|-----------|-----------|-----------|-----------|-----------|
-| Clone_Blue_30_Purple_10_Red.py | TBA | Red | >30% Blue | >10% Purple | <=10% Red |
-| Clone_Off_30_Purple_10_Red.py | TBA | Red | >30% Off | >10% Purple | <=10% Red |
-| Clone_Off_10_Red.py | Battery | TBA | NA | >10% Off | <=10% Red |
-| Clone_PMIC_Controlled.py | TBA | Red | NA | NA | NA |
-| SoySauce_Blue_30_Pink_10_Red.py | TBA | Red | >30% Blue | >10% Pink | <=10% Red |
-| SoySauce_Off_30_Pink_10_Red .py | TBA | Red | >30% Off | >10% Pink | <=10% Red |
-| SoySauce_Off_10_Red.py | TBA | Red | NA | >10% Off | <=10% Red |
-| SoySauce_PMIC_Controlled.py | TBA | Red | NA | NA | NA |
+| Clone_Blue_30_Purple_10_Red.py | TBA | :red_circle: | >30% Blue | >10% Purple | <=10% Red |
+| Clone_Off_30_Purple_10_Red.py | TBA | :red_circle: | >30% Off | >10% Purple | <=10% Red |
+| Clone_Off_10_Red.py | TBA| :red_circle: | NA | >10% Off | <=10% Red |
+| Clone_PMIC_Controlled.py | TBA | :red_circle: | NA | NA | NA |
+| SoySauce_Blue_30_Pink_10_Red.py | TBA | :red_circle: | >30% Blue | >10% Pink | <=10% Red |
+| SoySauce_Off_30_Pink_10_Red .py | TBA | :red_circle: | >30% Off | >10% Pink | <=10% Red |
+| SoySauce_Off_10_Red.py | TBA | :red_circle: | NA | >10% Off | <=10% Red |
+| SoySauce_PMIC_Controlled.py | :red_circle: | Red | NA | NA | NA |
 | R36S_Green_30_Red.py | TBA | Orange | NA | >30% Blue/Green | <=30% Red |
 | R36S_Green_20_Red.py | TBA | Orange | NA | >20% Blue/Green | <=20% Red |
 | R36S_Green_10_Red.py | TBA | Orange | NA | >10% Blue/Green | <=10% Red |
-| R36S | TBA | Red | NA | NA | NA |
+| R36S_PMIC_Controlled.py | TBA | Red | NA | NA | NA |
 
 ## Important Notes & Warnings
 
