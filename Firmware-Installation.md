@@ -70,53 +70,35 @@ Before flashing — **very important** to avoid bricking or failed installs:
 
 ### Step 5:  **Update the dtb files** (files are being rebuilt for the R36S Control service).
 
+#### Windows
+1. Double-click on "SELECT DEVICE" in the boot partition.
+
 <p align="center">
-<img width="743" height="130" alt="image" src="https://github.com/user-attachments/assets/ef64eb8a-299e-4407-80ad-7fb4da11d7ce" />
+<img width="792" height="871" alt="image" src="https://github.com/user-attachments/assets/a3dea2a1-5569-4ba9-b34d-32d233a57f4f" />
 </p>
 
-***Important: if the link below takes you to the R36S Control page, you need to follow the instructions and download the zip file with your dtb.***
+2. Enter the number that matches your device and press Enter.
 
-#### R36S Clones
+<p align="center">
+<img width="1011" height="695" alt="image" src="https://github.com/user-attachments/assets/a10b73f3-0b40-4bef-84b3-dfea07e8a7c2" />
+</p>
 
-***a.*** Download the rg351v-uboot and rk3326-g80ca-linux.dtb files from the git links below (Click on the file and press the down arrow)  
-***b.*** Copy the downloaded files to the BOOT partition on the SD Card
+3. Press Y to confirm.
 
-- [G80C-MB V1.1-20250319 Panel 8](https://github.com/southoz/dArkOS-G80CA-RE/wiki/R36-Control-Centre)
-- [G80C-MB V1.1-20250319 Panel 9](https://github.com/southoz/dArkOS-G80CA-RE/wiki/R36-Control-Centre)
-- [G80CA-MB V1.2-20250422 Panel 8](https://github.com/southoz/dArkOS-G80CA-RE/wiki/R36-Control-Centre)
-- [G80CA-MB V1.2-20250422 Panel 9](https://github.com/southoz/dArkOS-G80CA-RE/wiki/R36-Control-Centre)
-- [G80CA-MB V1.2-20250423 Panel 8](https://github.com/southoz/dArkOS-G80CA-RE/wiki/R36-Control-Centre)
-- [G80CA-MB V1.2-20250423 Panel 9](https://github.com/southoz/dArkOS-G80CA-RE/wiki/R36-Control-Centre)
-- [G80CA-MB V1.3-20251212 Panel 8](https://github.com/southoz/dArkOS-G80CA-RE/wiki/R36-Control-Centre)
-- [R36S-V12 2023-08-18 Variant 1](https://github.com/southoz/dArkOS-G80CA-RE/wiki/R36-Control-Centre) 
-- [R36S-V12 2023-08-18 Variant 2](https://github.com/southoz/dArkOS-G80CA-RE/wiki/R36-Control-Centre)
-- [R36S-V12 2023-08-18 Variant 3](https://github.com/southoz/dArkOS-G80CA-RE/wiki/R36-Control-Centre)
+<p align="center">
+<img width="637" height="373" alt="image" src="https://github.com/user-attachments/assets/9cb51490-bed8-4fb8-928f-bdab96cca127" />
+</p>
 
-*Note some R36-V12 devices do not initialise audio, press the power button twice.
+4. Press any key to exit.
 
-#### Genuine R36S
+<p align="center">
+<img width="626" height="433" alt="image" src="https://github.com/user-attachments/assets/4d082100-5e81-4f76-8c88-86b4d8d846fb" />
+</p>
 
-***a.*** Download the rg351mp-uboot and rk3326-g80ca-linux.dtb files from the git links below (Click on the file and press the down arrow)  
-***b.*** Copy the downloaded files to the BOOT partition on the SD Card  
-***c.*** Delete the rg351v-uboot file from the BOOT partition  
+#### MAC and Linux
+1. Delete all the files from the root that have a .dtb extension.
 
-- [HL-R36H-V20 2024-05-18](https://github.com/southoz/dArkOS-G80CA-RE/wiki/R36-Control-Centre)
-- [R36S-V12 2023-08-18 Panel 0](https://github.com/southoz/dArkOS-G80CA-RE/wiki/R36-Control-Centre)
-- [R36S-V12 2023-08-18 Panel 4](https://github.com/southoz/dArkOS-G80CA-RE/wiki/R36-Control-Centre)
-- [R36S-V21 2024-12-18](https://github.com/southoz/dArkOS-G80CA-RE/wiki/R36-Control-Centre)
-- [R36S-V22 2024-12-18](https://github.com/southoz/dArkOS-G80CA-RE/wiki/R36-Control-Centre)
-- [R36Sxx-V21 2024-12-18](https://github.com/southoz/dArkOS-G80CA-RE/wiki/R36-Control-Centre)
-
-#### Soy Sauce R36S
-
-***a.*** Download the rg351v-uboot, rg351p-uboot and rk3326-g80ca-linux.dtb files from the git links below (Click on the file and press the down arrow)  
-***b.*** Copy the downloaded files to the BOOT partition on the SD Card  
-
-- [Y3506_V03_20241104](https://github.com/southoz/dArkOS-G80CA-RE/wiki/R36-Control-Centre)
-- [Y3506_V03_20250317](https://github.com/southoz/dArkOS-G80CA-RE/wiki/R36-Control-Centre)
-- [Y3506_V04_20250529](https://github.com/southoz/dArkOS-G80CA-RE/wiki/R36-Control-Centre)
-- [Y3506_V05_20251215 2551](https://github.com/southoz/dArkOS-G80CA-RE/wiki/R36-Control-Centre)
-- [Y3506_V05_20251215 2601](https://github.com/southoz/dArkOS-G80CA-RE/wiki/R36-Control-Centre)
+2. Copy the files from the path below to the root of the BOOT partition.
 
 ### Step 6:  Insert the card (no second ROM card yet) → power on
 
