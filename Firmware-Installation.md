@@ -74,13 +74,13 @@ Before flashing — **very important** to avoid bricking or failed installs:
 1. Double-click on "SELECT MODEL" in the boot partition.
 
 <p align="center">
-<img width="792" height="871" alt="image" src="https://github.com/user-attachments/assets/a3dea2a1-5569-4ba9-b34d-32d233a57f4f" />
+<img width="400" height="425" alt="image" src="https://github.com/user-attachments/assets/a3dea2a1-5569-4ba9-b34d-32d233a57f4f" />
 </p>
 
 2. Enter the number that matches your device and press Enter.
 
 <p align="center">
-<img width="1011" height="695" alt="image" src="https://github.com/user-attachments/assets/a10b73f3-0b40-4bef-84b3-dfea07e8a7c2" />
+<img width="800" height="700" alt="image" src="https://github.com/user-attachments/assets/a10b73f3-0b40-4bef-84b3-dfea07e8a7c2" />
 </p>
 
 3. Press Y to confirm.
