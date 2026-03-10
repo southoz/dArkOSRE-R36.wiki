@@ -101,7 +101,7 @@ Main options:
 | R36S_Green_30_Red.py | TBA | Orange |   | >30% :green_circle::large_blue_circle: | <=30% :red_circle: |
 | R36S_Green_20_Red.py | TBA | Orange |   | >20% :green_circle::large_blue_circle: | <=20% :red_circle: |
 | R36S_Green_10_Red.py | TBA | Orange |   | >10% :green_circle::large_blue_circle: | <=10% :red_circle: |
-| R36S_PMIC_Controlled.py | TBA | Red |   |   |   |
+| R36S_PMIC_Controlled.py | TBA | :red_circle: |   |   |   |
 
 ## Important Notes & Warnings
 
