@@ -7,18 +7,7 @@ This service provides the basis for the goal of supporting any variant of the R3
 - Updated dtb files included.
 - Device list updated
 - Logging to /boot/
-- Optional intrgrated test image [dArkOSRE-R36_trixie_03082026 Beta Image](https://mega.nz/file/E2RmlCSA#JAOcR7lI6jfb93tsT4AUlB1J9Ad32LCuTcJTNZefWLM) 
 
-[DTB-LED.zip](https://github.com/user-attachments/files/25827714/DTB-LED.zip)
-
-The Zip contains the updated dtb files for the supported devices listed below, the installation script, and the tar files.
-
-To install
-1.  Replace the dtb files and boot.ini for your device from the zip
-2. Copy the script and tar to the ports folder on your ROMS card.
-3. Load Emulationstation and run it from the ports.
-
-**The following dtbs are included in release 0.3**
 
 Here's the updated table with all URLs removed from the first column (keeping only the motherboard ID / variant / panel text):
 
