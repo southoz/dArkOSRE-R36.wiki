@@ -156,17 +156,26 @@ You can use a second SD card (SD2) to store your games (ROMs), BIOS files, and e
     - Open File Explorer, right-click the SD card drive → Format.
     - File system: exFAT.
     - Allocation unit: Default.
-    - Volume label: Type "EASYROMS".
+    - Volume label: Type "ROMS".
     - Quick format: Checked.
     - Click Start.
   - **Mac**:
     - Open Disk Utility (search in Spotlight).
     - Select your SD card on the left (be careful – pick the right one!).
     - Click Erase.
-    - Name: "EASYROMS" (or unique name).
+    - Name: "ROMS" (or unique name).
     - Format: exFAT.
     - Scheme: Master Boot Record.
     - Click Erase.
+- **Copy the Original Folder Structure**:
+  - Option 1: From the original card
+    - Insert the Firmware SD Card
+    - Select all the Files in the EASYROMS Partition and copy them to an empty folder.
+    - Insert the ROMS card
+    - Copy all the folders from the empty folder to the ROMS Card
+  - Option 2: Download the ROMS folder template.
+    - Download the ROMS template ZIP from [here]()
+    - Extract the contents of the ZIP file to the ROMS SD Card.
 
 #### Step 2: Switch to the Second SD Card on Your Device
 
