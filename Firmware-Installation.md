@@ -174,7 +174,7 @@ You can use a second SD card (SD2) to store your games (ROMs), BIOS files, and e
     - Insert the ROMS card
     - Copy all the folders from the empty folder to the ROMS Card
   - Option 2: Download the ROMS folder template.
-    - Download the ROMS template ZIP from [here]()
+    - Download the ROMS template ZIP from [here](https://mega.nz/file/Mj4TgYZY#J1T14t0z0eYc17WjveZGMNIEbZ4F6a3YI2nAgV-YpWc)
     - Extract the contents of the ZIP file to the ROMS SD Card.
 
 #### Step 2: Switch to the Second SD Card on Your Device
