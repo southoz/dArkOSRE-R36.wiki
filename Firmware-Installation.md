@@ -70,6 +70,12 @@ Before flashing — **very important** to avoid bricking or failed installs:
 
 ### Step 5:  **Update the dtb files** (files are being rebuilt for the R36S Control service).
 
+####  **Update device pack** only required if your device is listed under the device pack on the releases page.
+
+1. Delete the dtb folder in the BOOT Partition
+
+2. Unzip Device Pack.zip to the BOOT partition.
+
 #### Windows
 1. Double-click on "SELECT MODEL" in the boot partition.
 
