@@ -1,10 +1,8 @@
 # Customising R36S or Clone Devices on dArkOS
 
-You hate my theme, well, great news, it's only the wrapping on the box, and once you open the box, you can throw the wrapping and the box away! I will, however, send my rageing pack of dropbears to chase you down!
-
 This theme is adapted from the Original RetroOZ theme used back in the day, so if you want to see a bit of history, check this [video](https://www.youtube.com/watch?v=7u0gES0Ao3A&t=21s&pp=ygUHcmV0cm9veg%3D%3D)
 
-This guide focuses on customising your R36S or similar clone devices running dArkOS, a custom OS based on ArkOS for retro handhelds. The instructions cover replacing the boot logo, changing EmulationStation themes, and updating loading images. Note that dArkOS shares many similarities with ArkOS, so these steps are adapted accordingly. Always consider a backup before making changes.
+This guide focuses on customising your R36S or similar clone devices running dArkOSRE, a custom OS based on dArkOS for retro handhelds. The instructions cover replacing the boot logo, changing EmulationStation themes, updating loading images and the background music. Note that dArkOS shares many similarities with ArkOS, so these steps are adapted accordingly. Always consider a backup before making changes.
 
 ## 1. Customising the Boot Logo (logo.bmp) on the BOOT Partition
 
