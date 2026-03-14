@@ -111,4 +111,7 @@ In EmulationStation, loading images are controlled via UI settings and tie into 
    - Use Plymouth Theme tools (e.g., Plymouth Theme Creator script) for custom animations from GIFs, with speed adjustments.
    - Restart ES after changes for them to take effect.
 
-**Tips**: If issues arise (e.g., black screens), verify file formats and resolutions. For dArkOS-specific quirks, check community forums like Reddit's r/R36S.
+## 4. Updating the Background Music
+1. The background music is located in the `bgmusic` folder on the ROMS card.
+
+2. Either delete or replace the included file.
