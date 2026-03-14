@@ -122,13 +122,17 @@ Before flashing — **very important** to avoid bricking or failed installs:
 | G80CA-MB V1.2-20250423 Panel 8              | clone    | dtb/clone/G80CA-MB V1.2-20250423 Panel 8           |
 | G80CA-MB V1.2-20250423 Panel 9              | clone    | dtb/clone/G80CA-MB V1.2-20250423 Panel 9           |
 | G80CA-MB V1.3-20251212 Panel 8              | clone    | dtb/clone/G80CA-MB V1.3-20251212 Panel 8           |
-| R36S-V12 2023-08-18 Variant 1 Panel 3       | clone    | dtb/clone/R36S-V12 2023-08-18 Variant 1 Panel 3    |
-| R36S-V12 2023-08-18 Variant 2 Panel 1       | clone    | dtb/clone/R36S-V12 2023-08-18 Variant 2 Panel 1    |
+| R36S-V12 2023-08-18 Variant 1 Panel 3 A     | clone    | dtb/clone/R36S-V12 2023-08-18 Variant 1 Panel 3 A  |
+| R36S-V12 2023-08-18 Variant 1 Panel 8 A     | clone    | dtb/clone/R36S-V12 2023-08-18 Variant 1 Panel 8 A  |
+| R36S-V12 2023-08-18 Variant 2 Panel 1       | clone    | dtb/clone/R36S-V12 2023-08-18 Variant 2 Panel 1    | 
+| R36S-V12 2023-08-18 Variant 2 Panel 1 A     | clone    | dtb/clone/R36S-V12 2023-08-18 Variant 2 Panel 1 A  | 
 | R36S-V12 2023-08-18 Variant 3 Panel A       | clone    | dtb/clone/R36S-V12 2023-08-18 Variant 3 Panel A    |
 | R36S-V12 2023-08-18 Variant 3 Panel 3       | clone    | dtb/clone/R36S-V12 2023-08-18 Variant 3 Panel 3    |
 | Y3506_V03_20241104                          | soysauce | dtb/soysauce/Y3506_V03_20241104                    |
 | Y3506_V03_20241210                          | soysauce | dtb/soysauce/Y3506_V03_20241210                    |
 | Y3506_V03_20250317                          | soysauce | dtb/soysauce/Y3506_V03_20250317                    |
+| Y3506_V04_20250529 2533                     | soysauce | dtb/soysauce/Y3506_V04_20250529 2533               |
+| Y3506_V04_20250529 2537                     | soysauce | dtb/soysauce/Y3506_V04_20250529 2537               |
 | Y3506_V04_20250529 2548                     | soysauce | dtb/soysauce/Y3506_V04_20250529 2548               |
 | Y3506_V05_20251215 2551                     | soysauce | dtb/soysauce/Y3506_V05_20251215 2551               |
 | Y3506_V05_20251215 2601                     | soysauce | dtb/soysauce/Y3506_V05_20251215 2601               |
