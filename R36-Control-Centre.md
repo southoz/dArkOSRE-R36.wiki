@@ -105,12 +105,19 @@ Main options:
 
 ## Important Notes & Warnings
 
-- **Genuine R36S** often use **PMIC-controlled** LEDs (Green/Orange) → limited userspace control. Scripts focus on Red warning.
+- **Genuine R36S** often use **PMIC-controlled** LEDs (Green/Blue) → limited userspace control. Scripts focus on Red warning.
 - **Soy Sauce DTBs** have UHS removed from SD card → better compatibility (no speed loss — see linked test).
 - **Audio init issues** on some V12 clones → may need sleep/wake cycle (handled in some ogage binaries).
 - If LEDs don't work → check DTB has no conflicting GPIO definitions.
 - Unknown hardware → defaults to clone-like behavior + full script list.
 - Logs: `/boot/darkosre_device.log`
+
+| DTB File | Status      |
+|----------------|----------------|
+| G80CA-MB V1.2-20250422 Panel 8  | Completed, GPIO Pin 0 Blue, GPIO Pin 17 Red  |
+| R36S-V12 2023-08-18  Variant 3 Panel A | Completed, GPIO Pin 0 Blue, GPIO Pin 17 Red  |
+| Y3506_V05_20251215 2601 | Completed, GPIO Pin 0 Blue, GPIO Pin 1 Red   |
+| R36S-V21 2024-12-18 | Completed, GPIO Pin 77 Red, PMIC Controlled Green |
 
 ## Contributing / Testing
 
