@@ -86,7 +86,7 @@ Before flashing — **very important** to avoid bricking or failed installs:
 2. Enter the number that matches your device and press Enter.
 
 <p align="center">
-<img width="1018" height="707" alt="image" src="https://github.com/user-attachments/assets/f08f18fa-224e-4f53-87ae-51af762ed74b" />
+<img width="1042" height="683" alt="image" src="https://github.com/user-attachments/assets/57b1af7b-1eda-49e1-9e7a-a92e07890411" />
 </p>
 
 3. Press Y to confirm.
