@@ -75,7 +75,9 @@ The Rice video plugin, while fast, does not support on-screen display of mupen64
 
 ### Emulator Hotkeys
 
-These combinations allow quick access to emulator features like saving/loading states and fast-forwarding.
+These combinations allow quick access to emulator features like saving/loading states.
+
+#### Default controls - R36S style (with function button mapped to emulator's menu)
 
 | Action          | Key/Combination                                                                 |
 |-----------------|---------------------------------------------------------------------------------|
@@ -86,6 +88,19 @@ These combinations allow quick access to emulator features like saving/loading s
 | Load State      | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_select.png" alt="Select" height="50"> + <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_a.png" alt="A" height="50"> (Right) |
 | Prev State      | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_select.png" alt="Select" height="50"> + <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_y.png" alt="Y" height="50"> (Left) |
 | Next State      | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_select.png" alt="Select" height="50"> + <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_x.png" alt="X" height="50"> (Top) |
+| Screenshot      | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_select.png" alt="Select" height="50"> + <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_select.png" alt="Select" height="50"> |
+
+#### No Function - configuration for devices with no function button
+
+| Action          | Key/Combination                                                                 |
+|-----------------|---------------------------------------------------------------------------------|
+| Pause     | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_select.png" alt="Select" height="50"> + <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_x.png" alt="X" height="50"> (Top)  |
+| Quit PSP        | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_select.png" alt="Select" height="50"> + <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_start.png" alt="Start" height="50"> |
+| Reset PSP       | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_select.png" alt="Select" height="50"> + <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_y.png" alt="Y" height="50"> (Left) |
+| Save State      | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_select.png" alt="Select" height="50"> + <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_b.png" alt="B" height="50"> (Bottom) |
+| Load State      | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_select.png" alt="Select" height="50"> + <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_a.png" alt="A" height="50"> (Right) |
+| Prev State      | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_select.png" alt="Select" height="50"> + <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_l2.png" alt="L2" height="50"> |
+| Next State      | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_select.png" alt="Select" height="50"> + <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_r2.png" alt="R2" height="50"> |
 | Screenshot      | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_select.png" alt="Select" height="50"> + <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_select.png" alt="Select" height="50"> |
 
 ***
