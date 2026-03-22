@@ -41,12 +41,24 @@
 
 
 ### Emulator Menu Controls
+
+#### Default controls - R36S style (with function button mapped to emulator's menu)
+
 | Action | Key/Combination |
 |--------------|------------------------------|
 | Menu | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_F1.png" alt="Function Button" height="50"><br>Function | 
 | Select | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_a.png" alt="A Button" height="50"><br>A Button | 
 | Back | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_b.png" alt="B Button" height="50"><br>B Button | 
 | Exit | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_b.png" alt="B Button" height="50"><br>B Button | 
+
+#### No Function - configuration for devices with no function button
+
+| Action | Key/Combination |
+|--------------|------------------------------|
+| Menu | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_select.png" alt="Select Button" height="50"><br>Select Button | 
+| Select | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_a.png" alt="A Button" height="50"><br>A Button | 
+| Back | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_b.png" alt="B Button" height="50"><br>B Button | 
+| Exit | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_b.png" alt="B Button" height="50"><br>B Button |
 
 *** 
 
