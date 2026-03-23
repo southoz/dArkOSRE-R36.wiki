@@ -27,7 +27,7 @@
 
 ### Emulator Game Controls
 
-| NDS | G80CA-MB |
+| NDS | R36 |
 |-|-|
 | A Button | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_a.png" alt="Button A" height="50"> |
 | B Button | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_b.png" alt="Button B" height="50"> |
@@ -53,7 +53,8 @@ Swap Layout will change between screens when a single screen is focused.
 
 | Action  | Key |
 |-|-|
-| Drastic Menu | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_F1.png" alt="Button F1" height="50">  | 
+| Drastic Menu | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_F1.png" alt="Button F1" height="50">  |
+| Drastic Menu<br>No Function | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_F1.png" alt="Button F1" height="50">  |  
 | Quit Drastic  | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_select.png" alt="Select" height="50"> + <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_start.png" alt="Start" height="50"> |
 | Freeze / Unfreeze<br>Second Screen</br> | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_r2.png" alt="Button R2" height="50"> | 
 | Switch NDS Screens | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_l2.png" alt="Button L2" height="50"> | 
@@ -71,7 +72,7 @@ Swap Layout will change between screens when a single screen is focused.
 
 The back button serves as a delete key in some submenus and should not be confused with the exit or previous menu options.
 
-| Drastic | G80CA-MB |
+| Drastic | R36 |
 |-|-|
 | Select | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_a.png" alt="Button A" height="50"> |
 | Back/Delete | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_b.png" alt="Button B" height="50"> |
