@@ -7,6 +7,7 @@
 | Linux Path | /roms/nds |
 
 * **Advanced Drastic is not Drastic**, do not expect the screen manipulation to work in the same manner.
+* Original Drastic is selectable through the EmulationStation Emulator Menu for NDS.
 * Hotkeys are supported, see below for details
 * [15 default screen views](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Nintendo-DS-(nds)#views).
 * Unlimited customisable screen views.
