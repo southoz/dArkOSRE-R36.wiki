@@ -9,6 +9,6 @@
 - Update Soy Sauce variants to fix Audio.
 - Updated Mupen64Plus configuration file (not finished, need to move saves onto the SD Card and update Switch to SD2)
 - Fresh compile from source with updated Portmaster [libraries](https://github.com/christianhaitian/dArkOS/commit/c3344134e4963992e026008ad18389697ba34152)
-- Added Red LED only to Genuine R36 Variants.
+- Added "Red LED only" to Genuine R36 Variants.
 
 [Mega](https://mega.nz/file/R3gnyI6A#Z0pFtWD1Tn1EOE0XwPf6JWDj3EWdEQeRbywiPmuOnkA)
