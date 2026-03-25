@@ -11,4 +11,4 @@
 - Fresh compile from source with updated Portmaster [libraries](https://github.com/christianhaitian/dArkOS/commit/c3344134e4963992e026008ad18389697ba34152) thanks to bmdhacks
 - Added "Red LED only" to Genuine R36 Variants.
 
-[Mega](https://mega.nz/file/R3gnyI6A#Z0pFtWD1Tn1EOE0XwPf6JWDj3EWdEQeRbywiPmuOnkA)
+[Mega](https://mega.nz/file/5nZRBKZZ#H_CsBj0UCznXRwJ7a5dasLMWN6c-H2tS3PakKK9grG0)
