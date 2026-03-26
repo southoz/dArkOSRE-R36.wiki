@@ -201,6 +201,21 @@ You can use a second SD card (SD2) to store your games (ROMs), BIOS files, and e
 - Eject the card safely and remove it.
 - After starting, your games should show up. Themes (from the main card) should still work.
 
+#### Tools Folder
+
+The Script has been updated to keep the Tools mounted on the Firmware SD Card. Tools unlike ROMS are devices specific and enhance the operating systems.
+
+If you want to move the Tools mount to the second card:
+- Edit fstab  
+```
+sudo nano /etc/fstab
+```
+- Update the tools entry  
+```
+/roms2/tools /opt/system/Tools none nofail,x-systemd.device-timeout=7,bind
+```
+- Reboot
+
 **Tips**: 
 - Use the same format (exFAT) for easy file copying from your computer.
 - If you mess up, run **Switch to Main SD for Roms** to go back.
