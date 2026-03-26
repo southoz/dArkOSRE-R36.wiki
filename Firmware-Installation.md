@@ -6,7 +6,7 @@ Before flashing — **very important** to avoid bricking or failed installs:
 - **Do NOT** have the charger plugged in during the first-boot process
 - **Remove the Second SD Card** if installed and wait until the installation is complete before re-inserting.
 - The ArkOS Wiki recommends **avoiding Balena Etcher** for this device (many users report failures)
-- If you use the **Second SD Card**, follow the instructions below.
+- If you use the **Second SD Card**, follow the instructions [here](https://github.com/southoz/dArkOSRE-R36/wiki/Firmware-Installation#adding-roms-on-second-sd-card-optional).
 
 ## Step-by-Step Installation
 
