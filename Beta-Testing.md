@@ -5,8 +5,13 @@
   - [Nintendo 64 (n64)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Nintendo-64-(n64))
   - [Nintendo DS (nds)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Nintendo-DS-(nds))
   - [Sega Saturn (saturn)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Sega-Saturn-(saturn))
-- Add R36S V30
-- Add G80D 2 Chip Clone
+- Add HL-R36H-V20 2024-05-18
+- Add R36H-V21 2024-11-18
+- Add R36S-V30 2025-11-18
+- Add G80D-MB V1.0-20250609 Panel 8
+- Add R36S-V20 2025-05-18 2541
+- Add R36S-V20 2025-05-18 2548
+- Add R36S-V20 2025-05-18 2549
 - Updated R36 V12 and V21 dtbs to enable SD2 mounting.
 - Update Soy Sauce variants to fix Audio.
 - Updated Mupen64Plus configuration file (not finished, need to move saves onto the SD Card and update Switch to SD2)
