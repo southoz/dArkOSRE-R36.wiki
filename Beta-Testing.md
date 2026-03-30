@@ -16,6 +16,7 @@
 - Updated R36 Plus, R36 V12 and V21 dtbs to enable SD2 mounting.
 - Update Soy Sauce variants to fix Audio.
 - Update Boot Logo for 640x480 and 720x720
+- Added Retroarch cheats thanks to SjslTech
 - Replaced the default theme with customised Colorful V2 with refined video files (Still has some missing systems and 720x720 modifications)
 - Updated Mupen64Plus configuration file (not finished, need to move saves onto the SD Card and update Switch to SD2)
 - Fresh compile from source with updated Portmaster [libraries](https://github.com/christianhaitian/dArkOS/commit/c3344134e4963992e026008ad18389697ba34152) thanks to bmdhacks
