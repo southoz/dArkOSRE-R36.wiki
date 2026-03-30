@@ -12,11 +12,14 @@
 - Add R36S-V20 2025-05-18 2541
 - Add R36S-V20 2025-05-18 2548
 - Add R36S-V20 2025-05-18 2549
-- Updated R36 V12 and V21 dtbs to enable SD2 mounting.
+- Started work on the R36 Plus.
+- Updated R36 Plus, R36 V12 and V21 dtbs to enable SD2 mounting.
 - Update Soy Sauce variants to fix Audio.
+- Update Boot Logo for 640x480 and 720x720
+- Replaced the default theme with customised Colorful V2 with refined video files (Still has some missing systems and 720x720 modifications)
 - Updated Mupen64Plus configuration file (not finished, need to move saves onto the SD Card and update Switch to SD2)
 - Fresh compile from source with updated Portmaster [libraries](https://github.com/christianhaitian/dArkOS/commit/c3344134e4963992e026008ad18389697ba34152) thanks to bmdhacks
 - Added "Red LED only" to Genuine R36 Variants.
-- Started work on the R36 Plus.
 
-[Mega](https://mega.nz/file/5uYjhYoB#vCS6p9a6IU1W6WeOzw-nUZnTXLJAR9tsZuabH1KI7uI)
+
+[Mega](https://mega.nz/file/hv5CHLrY#EhJRV7v2KLR7xCEZusZpKp8oYwYZX-lKw5f7cTyAsSU)
