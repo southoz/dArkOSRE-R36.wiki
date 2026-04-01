@@ -6,7 +6,7 @@
   - [Nintendo DS (nds)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Nintendo-DS-(nds))
   - [Sega Saturn (saturn)](https://github.com/southoz/dArkOS-G80CA-RE/wiki/Sega-Saturn-(saturn))
 - Add HL-R36H-V20 2024-05-18
-- Add R36H-V21 2024-11-18
+- Add HL-R36H-V21 2024-11-18
 - Add R36S-V30 2025-11-18
 - Add G80D-MB V1.0-20250609 Panel 8
 - Add R36S-V20 2025-05-18 2541
