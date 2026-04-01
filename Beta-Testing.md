@@ -15,7 +15,9 @@
 - Started work on the R36 Plus.
 - Updated R36 Plus, R36 V12 and V21 dtbs to enable SD2 mounting.
 - Update Soy Sauce variants to fix Audio.
-- Replaced the default theme with customised Colorful V2 with refined video files (Still has some missing systems and 720x720 modifications)
+- Replaced the default theme with customised Colorful V2 with refined video files 
+  - Still has some missing systems and 720x720 modifications.
+  - Need to Rebuild Emulationstation "options" menu as its sitting in the top left corner.
 - Update Boot Logo for 640x480 and 720x720
 - Update Loading Screen
 - Added Retroarch cheats thanks to SjslTech
