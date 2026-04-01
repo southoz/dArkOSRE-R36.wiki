@@ -23,4 +23,4 @@
 - Added "Red LED only" to Genuine R36 Variants.
 
 
-[Mega](https://mega.nz/file/hv5CHLrY#EhJRV7v2KLR7xCEZusZpKp8oYwYZX-lKw5f7cTyAsSU)
+[Mega](https://mega.nz/file/hv5CHLrY#EhJRV7v2KLR7xCEZusZpKp8oYwYZX-lKw5f7cTyAsSU) [Google](https://drive.google.com/file/d/1kWyxIJlJNR_mN9i5IlXOFJkqVpvDhIum/view?usp=sharing)
