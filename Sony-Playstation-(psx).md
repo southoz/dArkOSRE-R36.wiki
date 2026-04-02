@@ -10,6 +10,7 @@
 
 * Controller remap has been created to default to dualshock controller.
 * Show BIOS has been enabled in Core Options for nostalgia reasons.
+* The **default controller** is set to dualshock, either use L1+R1 to swap between digital / analogue or select the controller in the quick menu.
 
 ***
 
