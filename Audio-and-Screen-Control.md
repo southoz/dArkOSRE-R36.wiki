@@ -14,7 +14,7 @@ Hold **R3** (right thumbstick press) while pressing the secondary buttons listed
 
 | Button/Combination | Image | Action | Description/Notes |
 |--------------------|-------|--------|-------------------|
-| R3 (Hotkey Modifier) | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_r3.png" alt="Thumb Right" height="50"> | Hold to Enable Controls | Press and hold this to modify audio and screen settings with secondary buttons. Release after adjustment. Used system-wide, including during gameplay. |
+| R3 (Hotkey Modifier) | <img src="https://raw.githubusercontent.com/southoz/dArkOS-G80CA-RE/main/resources/wiki/button_r3.png" alt="Thumb Right" height="50"> | Hold to Enable Controls | Press and hold this to modify audio and screen settings with secondary buttons. Release after adjustment. Used system-wide, including during gameplay. Will shut down the system when used in combination with the power button. |
 
 ## Audio Controls
 These adjust volume levels or toggle mute while holding the Hotkey (R3).
