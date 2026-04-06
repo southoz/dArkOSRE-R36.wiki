@@ -1,6 +1,6 @@
 # Audio and Screen Controls in dArkOS
 
-The **ogage** process in dArkOS handles audio and screen adjustments on the G80CA handheld device. These controls are accessed by holding the **Hotkey (R3)** button (right thumbstick press) as a modifier, then pressing the corresponding secondary buttons for volume, mute, or brightness changes. This system-wide hotkey setup allows quick adjustments without exiting games or menus in EmulationStation-FCAMOD.
+The **ogage** process in dArkOS handles audio and screen adjustments on the R36S, Clones, Soysauce and variant handheld devices. These controls are accessed by holding the **Hotkey (R3)** button (right thumbstick press) as a modifier, then pressing the corresponding secondary buttons for volume, mute, or brightness changes. This system-wide hotkey setup allows quick adjustments without exiting games or menus in EmulationStation-FCAMOD.
 
 Note: These mappings are based on dArkOS defaults for the G80CA on the dArkOSRE firmware. These controls are hard-coded in the ogage binary file and can not be modified. The ogage process runs in the background to manage hardware-level changes efficiently. For emulator-specific audio settings, refer to RetroArch or the standalone emulator's config.
 
