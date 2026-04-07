@@ -1,3 +1,11 @@
+# dArkOSRE-R36 04062026
+
+- New Kernel
+  - Battery capacity calculation fixes
+- Fixed R36S-V21 2024-12-18 2550 - 60Hz node 
+- Fixed R36S-V21 2024-12-18 2551 - 60Hz node 
+- Fixed R36S-V21 2024-12-18 2552 - 60Hz node 
+
 # dArkOSRE-R36 03222026
 
 - Support for R36H control scheme
