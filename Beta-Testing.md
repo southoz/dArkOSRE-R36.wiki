@@ -41,6 +41,7 @@
   - Some models hold the Speak Control through a dtb binding.
   - Removal of binding from dtb and passing gpio control to r36_config and ogage to turn speaker off and on.
   - Non-standard headphone detection across the DTBs required a full check and republish of each DTB (sad)
+
 Motherboard ID (Variant/Panel) | Type | Status |
 |----------------|----------------|---------------|
 | HL-R36H-V20 2024-05-18 | r36s | :warning: untested |
