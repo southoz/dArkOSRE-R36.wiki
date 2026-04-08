@@ -33,10 +33,10 @@
 
 - New Kernel
   - Battery capacity calculation fixes
-- Fixed R36S-V21 2024-12-18 2550 - 60Hz node 
-- Fixed R36S-V21 2024-12-18 2551 - 60Hz node 
-- Fixed R36S-V21 2024-12-18 2552 - 60Hz node 
-
+- Fixed 60Hz Screen Refresh
+  - R36S-V21 2024-12-18 2550
+  - R36S-V21 2024-12-18 2551
+  - R36S-V21 2024-12-18 2552
 - Headphone Detection and Speaker control
   - Some models hold the Speak Control through a dtb binding.
   - Removal of binding from dtb and passing gpio control to r36_config and ogage to turn speaker off and on.
