@@ -55,7 +55,7 @@ Motherboard ID (Variant/Panel) | Type | Status |
 | R36S-V22 2024-12-18 | r36s | :warning: untested |
 | R36S-V30 2025-11-18 | r36s | :warning: untested |
 | R36S-Y02 2024-12-18 | r36s | :warning: untested |
-| R36S Plus-V20 2025-03-18 | r36s | :warning: untested |
+| R36S Plus-V20 2025-03-18 | r36s | :white_check_mark: completed |
 | R36XX-V21 2024-12-18 | r36s | :warning: untested |
 | G80C-MB V1.1-20250319 Panel 8 | clone | :warning: untested |
 | G80C-MB V1.1-20250319 Panel 9 | clone | :warning: untested |
