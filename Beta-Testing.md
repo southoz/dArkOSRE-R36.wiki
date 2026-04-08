@@ -84,3 +84,5 @@ Motherboard ID (Variant/Panel) | Type | Status |
 | Y3506_V04_20250529 2548 | soysauce | :warning: untested |
 | Y3506_V05_20251215 2551 | soysauce | :white_check_mark: untested |
 | Y3506_V05_20251215 2601 | soysauce | :white_check_mark: completed |
+
+[Mega](https://mega.nz/file/M6h3EJrD#mcjJUnPw3LWVnppTHjcXq9dQ-TlkQkCEdinCYCQHxJs)
