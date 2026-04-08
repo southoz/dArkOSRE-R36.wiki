@@ -1,11 +1,3 @@
-# dArkOSRE-R36 04062026
-
-- New Kernel
-  - Battery capacity calculation fixes
-- Fixed R36S-V21 2024-12-18 2550 - 60Hz node 
-- Fixed R36S-V21 2024-12-18 2551 - 60Hz node 
-- Fixed R36S-V21 2024-12-18 2552 - 60Hz node 
-
 # dArkOSRE-R36 03222026
 
 - Support for R36H control scheme
@@ -35,3 +27,59 @@
 
 
 [Mega](https://mega.nz/file/Fy4kSbhB#BTlSMPuCpRlwTyWeTGRnsHPbWhUJxGfAbz_zWfG3X0k) [Google](https://drive.google.com/file/d/1kWyxIJlJNR_mN9i5IlXOFJkqVpvDhIum/view?usp=sharing)
+
+
+# dArkOSRE-R36 04062026
+
+- New Kernel
+  - Battery capacity calculation fixes
+- Fixed R36S-V21 2024-12-18 2550 - 60Hz node 
+- Fixed R36S-V21 2024-12-18 2551 - 60Hz node 
+- Fixed R36S-V21 2024-12-18 2552 - 60Hz node 
+
+- Headphone Detection and Speaker control
+  - Some models hold the Speak Control through a dtb binding.
+  - Removal of binding from dtb and passing gpio control to r36_config and ogage to turn speaker off and on.
+  - Non-standard headphone detection across the DTBs required a full check and republish of each DTB (sad)
+Motherboard ID (Variant/Panel) | Type | Status |
+|----------------|----------------|---------------|
+| HL-R36H-V20 2024-05-18 | r36s | :warning: untested |
+| HL-R36H-V21 2024-11-18 | r36s | :warning: untested |
+| R36S Plus-V20 2025-03-18 | r36s | :warning: untested |
+| R36S-V12 2023-08-18 Panel 0 | r36s | :white_check_mark: completed |
+| R36S-V12 2023-08-18 Panel 4 | r36s | :white_check_mark: completed |
+| R36S-V21 2024-12-18 2550 | r36s | :warning: [Beta Testing](https://github.com/southoz/dArkOSRE-R36/wiki/Beta-Testing) |
+| R36S-V21 2024-12-18 2551 | r36s | :warning: [Beta Testing](https://github.com/southoz/dArkOSRE-R36/wiki/Beta-Testing) |
+| R36S-V21 2024-12-18 2552 | r36s | :warning: [Beta Testing](https://github.com/southoz/dArkOSRE-R36/wiki/Beta-Testing) |
+| R36S-V22 2024-12-18 | r36s | :warning: untested |
+| R36S-V30 2025-11-18 | r36s | :warning: [Beta Testing](https://github.com/southoz/dArkOSRE-R36/wiki/Beta-Testing) |
+| R36S-Y02 2024-12-18 | r36s | :warning: untested |
+| R36S Plus-V20 2025-03-18 | r36s | :x: development |
+| R36XX-V21 2024-12-18 | r36s | :white_check_mark: completed |
+| G80C-MB V1.1-20250319 Panel 8 | clone | :warning: untested |
+| G80C-MB V1.1-20250319 Panel 9 | clone | :warning: untested |
+| G80CA-MB V1.2-20250422 Panel 8 | clone | :white_check_mark: completed |
+| G80CA-MB V1.2-20250422 Panel 9 | clone | :warning: untested |
+| G80CA-MB V1.2-20250423 Panel 8 | clone | :warning: untested  |
+| G80CA-MB V1.2-20250423 Panel 9 | clone | :warning: untested |
+| G80CA-MB V1.3-20251212 Panel 8 | clone | :warning: untested  |
+| G80D-MB V1.0-20250609 Panel 8 | clone | :warning: untested  |
+| GR36S-MB V1.4-2025-07-30 R36 Ultra | clone | :warning: untested  |
+| R36S-V12 2023-08-18 R36Max | clone | :warning: untested  |
+| R36S-V12 2023-08-18 Variant 1 Panel 3 A | clone | :warning: untested |
+| R36S-V12 2023-08-18 Variant 1 Panel 8 A | clone | :warning: untested |
+| R36S-V12 2023-08-18 Variant 2 Panel 1 | clone | :warning: untested |
+| R36S-V12 2023-08-18 Variant 2 Panel 1 A | clone | :warning: untested |
+| R36S-V12 2023-08-18 Variant 3 Panel A | clone | :warning: untested |
+| R36S-V12 2023-08-18 Variant 3 Panel 3 | clone | :warning: untested |
+| R36S-V20 2025-05-18 2541 | clone | :warning: untested |
+| R36S-V20 2025-05-18 2548 | clone | :warning: untested |
+| R36S-V20 2025-05-18 2549 | clone | :warning: untested |
+| Y3506_V03_20241104 | soysauce | :warning: untested |
+| Y3506_v03_20241210 | soysauce | :warning: untested |
+| Y3506_V03_20250317 | soysauce | :warning: untested |
+| Y3506_V04_20250529 2533 | soysauce | :warning: untested |
+| Y3506_V04_20250529 2537 | soysauce | :warning: untested |
+| Y3506_V04_20250529 2548 | soysauce | :warning: untested |
+| Y3506_V05_20251215 2551 | soysauce | :warning: untested |
+| Y3506_V05_20251215 2601 | soysauce | :white_check_mark: completed |
