@@ -47,16 +47,16 @@ Motherboard ID (Variant/Panel) | Type | Status |
 | HL-R36H-V20 2024-05-18 | r36s | :warning: untested |
 | HL-R36H-V21 2024-11-18 | r36s | :warning: untested |
 | R36S Plus-V20 2025-03-18 | r36s | :warning: untested |
-| R36S-V12 2023-08-18 Panel 0 | r36s | :white_check_mark: completed |
-| R36S-V12 2023-08-18 Panel 4 | r36s | :white_check_mark: completed |
-| R36S-V21 2024-12-18 2550 | r36s | :warning: [Beta Testing](https://github.com/southoz/dArkOSRE-R36/wiki/Beta-Testing) |
-| R36S-V21 2024-12-18 2551 | r36s | :warning: [Beta Testing](https://github.com/southoz/dArkOSRE-R36/wiki/Beta-Testing) |
-| R36S-V21 2024-12-18 2552 | r36s | :warning: [Beta Testing](https://github.com/southoz/dArkOSRE-R36/wiki/Beta-Testing) |
+| R36S-V12 2023-08-18 Panel 0 | r36s | :warning: untested |
+| R36S-V12 2023-08-18 Panel 4 | r36s | :warning: untested |
+| R36S-V21 2024-12-18 2550 | r36s | :warning: untested |
+| R36S-V21 2024-12-18 2551 | r36s | :warning: untested |
+| R36S-V21 2024-12-18 2552 | r36s | :warning: untested |
 | R36S-V22 2024-12-18 | r36s | :warning: untested |
-| R36S-V30 2025-11-18 | r36s | :warning: [Beta Testing](https://github.com/southoz/dArkOSRE-R36/wiki/Beta-Testing) |
+| R36S-V30 2025-11-18 | r36s | :warning: untested |
 | R36S-Y02 2024-12-18 | r36s | :warning: untested |
-| R36S Plus-V20 2025-03-18 | r36s | :x: development |
-| R36XX-V21 2024-12-18 | r36s | :white_check_mark: completed |
+| R36S Plus-V20 2025-03-18 | r36s | :warning: untested |
+| R36XX-V21 2024-12-18 | r36s | :warning: untested |
 | G80C-MB V1.1-20250319 Panel 8 | clone | :warning: untested |
 | G80C-MB V1.1-20250319 Panel 9 | clone | :warning: untested |
 | G80CA-MB V1.2-20250422 Panel 8 | clone | :white_check_mark: completed |
