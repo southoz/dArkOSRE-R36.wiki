@@ -49,9 +49,9 @@ Motherboard ID (Variant/Panel) | Type | Status |
 | R36S Plus-V20 2025-03-18 | r36s | :warning: untested |
 | R36S-V12 2023-08-18 Panel 0 | r36s | :warning: untested |
 | R36S-V12 2023-08-18 Panel 4 | r36s | :warning: untested |
-| R36S-V21 2024-12-18 2550 | r36s | :warning: untested |
-| R36S-V21 2024-12-18 2551 | r36s | :warning: untested |
-| R36S-V21 2024-12-18 2552 | r36s | :warning: untested |
+| R36S-V21 2024-12-18 2550 | r36s | :white_check_mark: no change |
+| R36S-V21 2024-12-18 2551 | r36s | :white_check_mark: no change |
+| R36S-V21 2024-12-18 2552 | r36s | :white_check_mark: no change |
 | R36S-V22 2024-12-18 | r36s | :warning: untested |
 | R36S-V30 2025-11-18 | r36s | :warning: untested |
 | R36S-Y02 2024-12-18 | r36s | :warning: untested |
