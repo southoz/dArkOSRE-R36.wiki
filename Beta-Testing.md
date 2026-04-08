@@ -71,7 +71,7 @@ Motherboard ID (Variant/Panel) | Type | Status |
 | R36S-V12 2023-08-18 Variant 1 Panel 8 A | clone | :warning: untested |
 | R36S-V12 2023-08-18 Variant 2 Panel 1 | clone | :warning: untested |
 | R36S-V12 2023-08-18 Variant 2 Panel 1 A | clone | :warning: untested |
-| R36S-V12 2023-08-18 Variant 3 Panel A | clone | :warning: untested |
+| R36S-V12 2023-08-18 Variant 3 Panel A | clone | :white_check_mark: completed |
 | R36S-V12 2023-08-18 Variant 3 Panel 3 | clone | :warning: untested |
 | R36S-V20 2025-05-18 2541 | clone | :warning: untested |
 | R36S-V20 2025-05-18 2548 | clone | :warning: untested |
