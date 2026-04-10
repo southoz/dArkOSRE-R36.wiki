@@ -39,6 +39,7 @@
   - R36S-V21 2024-12-18 2552
 - Fix freej2me-plus thanks to steveme6
 - Updated PortMaster Installer to April 26 version thanks to CodingFox007
+- Add "Time Control" to Disable NTP / enable NTP and set the time manually for Pokémon games that need explicit time values. 
 - Headphone Detection and Speaker control
   - Some models hold the Speak Control through a dtb binding.
   - Removal of binding from dtb and passing gpio control to r36_config and ogage to turn speaker off and on.
