@@ -1,4 +1,9 @@
 # R36 LED & Config Service for dArkOS RE
+
+<p align=center>
+<img width="480" height="360" alt="image" src="https://github.com/user-attachments/assets/4d3fcc46-50c1-4120-836e-257287909c5c" />
+</p>
+
 **Customisable Battery Warning LEDs + Full Hardware Detection for R36S / SoySauce / Clones**
 
 We are building a **fully customisable LED service** for the R36S device family on RK3326 DarkOS RE.  
