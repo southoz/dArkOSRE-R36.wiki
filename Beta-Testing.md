@@ -17,7 +17,7 @@
 - Update Soy Sauce variants to fix Audio.
 - Replaced the default theme with customised Colorful V2 with refined video files 
   - Still has some missing systems and 720x720 modifications.
-  - Need to Rebuild Emulationstation "options" menu as its sitting in the top left corner.
+  - Need to rebuild Emulationstation "options" menu as its sitting in the top left corner.
 - Update Boot Logo for 640x480 and 720x720
 - Update Loading Screen
 - Added Retroarch cheats thanks to SjslTech
@@ -39,10 +39,11 @@
   - R36S-V21 2024-12-18 2552
 - Fix freej2me-plus thanks to steveme6
 - Updated PortMaster Installer to April 26 version thanks to CodingFox007
-- Add "Time Control" to Disable NTP / enable NTP and set the time manually for Pokémon games that need explicit time values. 
+- Add "Time Control" in R36 Control to Disable NTP / enable NTP and set the time manually for Pokémon games that need explicit time values. 
+- Add PSX Pad Test in R36 Control to test buttons and joysticks.
 - Headphone Detection and Speaker control
   - Some models hold the Speak Control through a dtb binding.
-  - Removal of binding from dtb and passing gpio control to r36_config and ogage to turn speaker off and on.
+  - Removal of binding from dtb and passing GPIO control to r36_config and ogage to turn the speaker off and on.
   - Non-standard headphone detection across the DTBs required a full check and republish of each DTB (sad)
 
 Motherboard ID (Variant/Panel) | Type | Status |
