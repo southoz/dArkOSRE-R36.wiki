@@ -107,8 +107,10 @@ Launch from **EmulationStation → Options → R36 Control** (or run `sudo /usr/
 
 ### Main Menu <a name="main-menu"></a>
 
-![Screenshot: Main Menu](images/r36-control-main.png)  
-*(Insert screenshot here)*
+<p align=center>
+<img width="480" height="360" alt="image" src="https://github.com/user-attachments/assets/4d3fcc46-50c1-4120-836e-257287909c5c" />
+</p>
+
 
 Options:
 1. Select Battery LED Warning Type
@@ -123,8 +125,9 @@ Options:
 Scans `/usr/local/bin/r36_config/batt_life_warning/` for scripts prefixed with your variant (`R36S_`, `SoySauce_`, `Clone_`).  
 Select one → service stops, new script is copied to `/usr/local/bin/batt_life_warning.py`, service restarts, and `active_script` is saved.
 
-![Screenshot: LED Selection](images/r36-led-selection.png)  
-*(Insert screenshot here)*
+<p align=center>
+<img width="480" height="360" alt="image" src="https://github.com/user-attachments/assets/eea8ca3a-bd89-4402-831e-2ca84baf81bd" />
+</p>
 
 ### 2. Adjust Gamma Correction <a name="gamma"></a>
 
@@ -133,8 +136,9 @@ Value is saved to config and written to `/dev/shm/CURRENT_GAMMA`.
 **Changes apply on next reboot.**  
 **Live preview tip:** Hold **R3 + D-Pad Left/Right** (if your gamma tool supports runtime adjustment).
 
-![Screenshot: Gamma Menu](images/r36-gamma-menu.png)  
-*(Insert screenshot here)*
+<p align=center>
+<img width="480" height="360" alt="image" src="https://github.com/user-attachments/assets/fd63cc87-6dd0-40e7-97eb-0e3b7ef0d1fc" />
+</p>
 
 ### 3. Audio Controls <a name="audio"></a>
 
@@ -147,8 +151,9 @@ Submenu:
   - Set fixed % (10–100 in 5% steps) → saved as `alsa_volume` and applied every boot  
   - **Clear** → removes persistent volume (use normal volume controls)
 
-![Screenshot: Audio Submenu](images/r36-audio-menu.png)  
-*(Insert screenshot here)*
+<p align=center>
+<img width="480" height="360" alt="image" src="https://github.com/user-attachments/assets/0261015b-a026-4308-a92a-3b77c053db3d" />
+</p>
 
 ### 4. Utilities <a name="utilities"></a>
 
@@ -161,8 +166,9 @@ Submenu:
 - **Select Video Profile**  
   Scans `/usr/local/bin/r36_config/video/*.ini` and applies resolution-specific tweaks.
 
-![Screenshot: Utilities Submenu](images/r36-utilities-menu.png)  
-*(Insert screenshot here)*
+<p align=center>
+<img width="480" height="320" alt="image" src="https://github.com/user-attachments/assets/ff6ee7cc-555d-4eef-a383-f557963c9dc2" />
+</p>
 
 ### 5. Time Control (Pokémon / RTC Games) <a name="time-control"></a>
 
@@ -170,12 +176,13 @@ Controller-only (joystick navigation):
 - **Enable NTP**
 - **Disable NTP** (stops + disables `systemd-timesyncd`)
 - **Set system clock & date**  
-  - Calendar dialog (date)  
+  - Calendar dialogue (date)  
   - Timebox dialog (HH:MM:SS) — Left/Right moves fields, Up/Down changes digits  
   Uses `sudo date` + `hwclock -w`
 
-![Screenshot: Time Control Menu](images/r36-time-menu.png)  
-*(Insert screenshot here)*
+<p align=center>
+<img width="480" height="360" alt="image" src="https://github.com/user-attachments/assets/3d7eb7bd-ed0b-406e-877c-f009d42542b1" />
+</p>
 
 ---
 
