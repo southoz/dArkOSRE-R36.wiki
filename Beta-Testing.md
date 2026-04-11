@@ -68,7 +68,7 @@ Motherboard ID (Variant/Panel) | Type | Status |
 | G80CA-MB V1.2-20250423 Panel 9 | clone | :warning: untested |
 | G80CA-MB V1.3-20251212 Panel 8 | clone | :warning: untested  |
 | G80D-MB V1.0-20250609 Panel 8 | clone | :warning: untested  |
-| GR36S-MB V1.4-2025-07-30 R36 Ultra | clone | :warning: untested  |
+| GR36S-MB V1.4-2025-07-30 R36 Ultra | clone | :white_check_mark: completed |
 | R36S-V12 2023-08-18 R36Max | clone | :warning: untested  |
 | R36S-V12 2023-08-18 Variant 1 Panel 3 A | clone | :warning: untested |
 | R36S-V12 2023-08-18 Variant 1 Panel 8 A | clone | :warning: untested |
