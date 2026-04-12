@@ -92,4 +92,4 @@ Y3506_V04_20250529 2548 | soysauce | |  
 Y3506_V05_20251215 2551 | soysauce | :white_check_mark: | :white_check_mark: |
 Y3506_V05_20251215 2601 | soysauce | :white_check_mark: | :white_check_mark: |
 
-[Mega](https://mega.nz/file/E2Jw3CZS#92ZEZJj2DpmksXn0SB5uvhC7EMdZ5LcM_C84KWojWl4)
+[Mega](https://mega.nz/file/U2oVlDLQ#jZpD-zmt3YJw-K2-4x4W94vhiKoIA8zUYxDJyX9JBEU)
