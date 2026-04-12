@@ -87,7 +87,7 @@ Y3506_V03_20250317 | soysauce | |   
 Y3506_V04_20250529 2533 | soysauce | |    
 Y3506_V04_20250529 2537 | soysauce | |    
 Y3506_V04_20250529 2548 | soysauce | |  
-Y3506_V05_20251215 2551 | soysauce | :white_check_mark: untested | :white_check_mark: |
-Y3506_V05_20251215 2601 | soysauce | :white_check_mark: completed | :white_check_mark: |
+Y3506_V05_20251215 2551 | soysauce | :white_check_mark: | :white_check_mark: |
+Y3506_V05_20251215 2601 | soysauce | :white_check_mark: | :white_check_mark: |
 
 [Mega](https://mega.nz/file/cmxVSJCB#0kslNNFwbVZEaS6AvM3A6wFh3JzMPwMX-1O42FnjP_Y)
