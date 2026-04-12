@@ -57,7 +57,7 @@ HL-R36H-V21 2024-11-18 | r36s | :white_check_mark: no change |  
 R36S Plus-V20 2025-03-18 | r36s | :white_check_mark: no change |  
 R36S-V12 2023-08-18 Panel 0 | r36s | :white_check_mark: no change |  
 R36S-V12 2023-08-18 Panel 4 | r36s | :white_check_mark: no change |  
-R36S-V21 2024-12-18 2550 | r36s | :white_check_mark: no change |  
+R36S-V21 2024-12-18 2550 | r36s | :white_check_mark: no change | :white_check_mark: | 
 R36S-V21 2024-12-18 2551 | r36s | :white_check_mark: no change |  
 R36S-V21 2024-12-18 2552 | r36s | :white_check_mark: no change |  
 R36S-V22 2024-12-18 | r36s | :white_check_mark: no change |  
