@@ -42,13 +42,15 @@
 - Updated PortMaster Installer to April 26 version thanks to CodingFox007.
 - Add "Time Control" in R36 Control to Disable NTP / enable NTP and set the time manually for Pokémon games that need explicit time values. 
 - Add PSX Pad Test in R36 Control to test buttons and joysticks.
+
 - Headphone Detection and Speaker control
   - Some models hold the Speak Control through a dtb binding.
   - Removal of binding from dtb and passing GPIO control to r36_config and ogage to turn the speaker off and on.
   - Non-standard headphone detection across the DTBs required a full check and republish of each DTB (sad)
+- OTG Switch Supply - https://github.com/southoz/dArkOSRE-R36/wiki/DTB-Elements#fixing-the-otg_switch-supply
 
 
-Motherboard ID (Variant/Panel) | Type | GPIO Spk/Hp | OTG Switcn
+Motherboard ID (Variant/Panel) | Type | GPIO Spk/Hp | OTG Switcing |
 -- | -- | -- | --
 HL-R36H-V20 2024-05-18 | r36s | :white_check_mark: no change |  
 HL-R36H-V21 2024-11-18 | r36s | :white_check_mark: no change |  
@@ -90,4 +92,4 @@ Y3506_V04_20250529 2548 | soysauce | |  
 Y3506_V05_20251215 2551 | soysauce | :white_check_mark: | :white_check_mark: |
 Y3506_V05_20251215 2601 | soysauce | :white_check_mark: | :white_check_mark: |
 
-[Mega](https://mega.nz/file/cmxVSJCB#0kslNNFwbVZEaS6AvM3A6wFh3JzMPwMX-1O42FnjP_Y)
+[Mega](https://mega.nz/file/E2Jw3CZS#92ZEZJj2DpmksXn0SB5uvhC7EMdZ5LcM_C84KWojWl4)
