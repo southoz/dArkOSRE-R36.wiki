@@ -47,46 +47,47 @@
   - Removal of binding from dtb and passing GPIO control to r36_config and ogage to turn the speaker off and on.
   - Non-standard headphone detection across the DTBs required a full check and republish of each DTB (sad)
 
-Motherboard ID (Variant/Panel) | Type | Status |
-|----------------|----------------|---------------|
-| HL-R36H-V20 2024-05-18 | r36s | :white_check_mark: no change |
-| HL-R36H-V21 2024-11-18 | r36s | :white_check_mark: no change |
-| R36S Plus-V20 2025-03-18 | r36s | :white_check_mark: no change |
-| R36S-V12 2023-08-18 Panel 0 | r36s | :white_check_mark: no change |
-| R36S-V12 2023-08-18 Panel 4 | r36s | :white_check_mark: no change |
-| R36S-V21 2024-12-18 2550 | r36s | :white_check_mark: no change |
-| R36S-V21 2024-12-18 2551 | r36s | :white_check_mark: no change |
-| R36S-V21 2024-12-18 2552 | r36s | :white_check_mark: no change |
-| R36S-V22 2024-12-18 | r36s | :white_check_mark: no change |
-| R36S-V30 2025-11-18 | r36s | :white_check_mark: no change |
-| R36S-Y02 2024-12-18 | r36s | :white_check_mark: no change |
-| R36XX-V21 2024-12-18 | r36s | :white_check_mark: no change |
-| G80C-MB V1.1-20250319 Panel 8 | clone | :warning: untested |
-| G80C-MB V1.1-20250319 Panel 9 | clone | :warning: untested |
-| G80CA-MB V1.2-20250422 Panel 8 | clone | :white_check_mark: completed |
-| G80CA-MB V1.2-20250422 Panel 9 | clone | :warning: untested |
-| G80CA-MB V1.2-20250423 Panel 8 | clone | :warning: untested  |
-| G80CA-MB V1.2-20250423 Panel 9 | clone | :warning: untested |
-| G80CA-MB V1.3-20251212 Panel 8 | clone | :warning: untested  |
-| G80D-MB V1.0-20250609 Panel 8 | clone | :warning: untested  |
-| GR36S-MB V1.4-2025-07-30 R36 Ultra | clone | :white_check_mark: completed |
-| R36S-V12 2023-08-18 R36Max | clone | :warning: untested  |
-| R36S-V12 2023-08-18 Variant 1 Panel 3 A | clone | :warning: untested |
-| R36S-V12 2023-08-18 Variant 1 Panel 8 A | clone | :warning: untested |
-| R36S-V12 2023-08-18 Variant 2 Panel 1 | clone | :warning: untested |
-| R36S-V12 2023-08-18 Variant 2 Panel 1 A | clone | :warning: untested |
-| R36S-V12 2023-08-18 Variant 3 Panel A | clone | :white_check_mark: completed |
-| R36S-V12 2023-08-18 Variant 3 Panel 3 | clone | :warning: untested |
-| R36S-V20 2025-05-18 2541 | clone | :warning: untested |
-| R36S-V20 2025-05-18 2548 | clone | :warning: untested |
-| R36S-V20 2025-05-18 2549 | clone | :warning: untested |
-| Y3506_V03_20241104 | soysauce | :warning: untested |
-| Y3506_v03_20241210 | soysauce | :warning: untested |
-| Y3506_V03_20250317 | soysauce | :warning: untested |
-| Y3506_V04_20250529 2533 | soysauce | :warning: untested |
-| Y3506_V04_20250529 2537 | soysauce | :warning: untested |
-| Y3506_V04_20250529 2548 | soysauce | :warning: untested |
-| Y3506_V05_20251215 2551 | soysauce | :white_check_mark: untested |
-| Y3506_V05_20251215 2601 | soysauce | :white_check_mark: completed |
+
+Motherboard ID (Variant/Panel) | Type | GPIO Spk/Hp | OTG Switcn
+-- | -- | -- | --
+HL-R36H-V20 2024-05-18 | r36s | :white_check_mark: no change |  
+HL-R36H-V21 2024-11-18 | r36s | :white_check_mark: no change |  
+R36S Plus-V20 2025-03-18 | r36s | :white_check_mark: no change |  
+R36S-V12 2023-08-18 Panel 0 | r36s | :white_check_mark: no change |  
+R36S-V12 2023-08-18 Panel 4 | r36s | :white_check_mark: no change |  
+R36S-V21 2024-12-18 2550 | r36s | :white_check_mark: no change |  
+R36S-V21 2024-12-18 2551 | r36s | :white_check_mark: no change |  
+R36S-V21 2024-12-18 2552 | r36s | :white_check_mark: no change |  
+R36S-V22 2024-12-18 | r36s | :white_check_mark: no change |  
+R36S-V30 2025-11-18 | r36s | :white_check_mark: no change |  
+R36S-Y02 2024-12-18 | r36s | :white_check_mark: no change |  
+R36XX-V21 2024-12-18 | r36s | :white_check_mark: no change |  
+G80C-MB V1.1-20250319 Panel 8 | clone | :white_check_mark:| :white_check_mark: |
+G80C-MB V1.1-20250319 Panel 9 | clone | |  
+G80CA-MB V1.2-20250422 Panel 8 | clone | |   
+G80CA-MB V1.2-20250422 Panel 9 | clone | |  
+G80CA-MB V1.2-20250423 Panel 8 | clone | |  
+G80CA-MB V1.2-20250423 Panel 9 | clone | |   
+G80CA-MB V1.3-20251212 Panel 8 | clone | |    
+G80D-MB V1.0-20250609 Panel 8 | clone | |  
+GR36S-MB V1.4-2025-07-30 R36 Ultra | clone | :white_check_mark: completed | :white_check_mark: | 
+R36S-V12 2023-08-18 R36Max | clone | |  
+R36S-V12 2023-08-18 Variant 1 Panel 3 A | clone | |  
+R36S-V12 2023-08-18 Variant 1 Panel 8 A | clone | |   
+R36S-V12 2023-08-18 Variant 2 Panel 1 | clone | |  
+R36S-V12 2023-08-18 Variant 2 Panel 1 A | clone | |   
+R36S-V12 2023-08-18 Variant 3 Panel A | clone | :white_check_mark: completed |  
+R36S-V12 2023-08-18 Variant 3 Panel 3 | clone | |    
+R36S-V20 2025-05-18 2541 | clone | |   
+R36S-V20 2025-05-18 2548 | clone | |    
+R36S-V20 2025-05-18 2549 | clone | |   
+Y3506_V03_20241104 | soysauce | |    
+Y3506_v03_20241210 | soysauce | |    
+Y3506_V03_20250317 | soysauce | |   
+Y3506_V04_20250529 2533 | soysauce | |    
+Y3506_V04_20250529 2537 | soysauce | |    
+Y3506_V04_20250529 2548 | soysauce | |  
+Y3506_V05_20251215 2551 | soysauce | :white_check_mark: untested | :white_check_mark: |
+Y3506_V05_20251215 2601 | soysauce | :white_check_mark: completed | :white_check_mark: |
 
 [Mega](https://mega.nz/file/cmxVSJCB#0kslNNFwbVZEaS6AvM3A6wFh3JzMPwMX-1O42FnjP_Y)
