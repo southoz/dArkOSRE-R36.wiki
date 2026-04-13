@@ -74,7 +74,7 @@ G80CA-MB V1.2-20250423 Panel 9 | clone | |   
 G80CA-MB V1.3-20251212 Panel 8 | clone | |    
 G80D-MB V1.0-20250609 Panel 8 | clone | |  
 GR36S-MB V1.4-2025-07-30 R36 Ultra | clone | :white_check_mark: | :white_check_mark: | 
-R36S-V12 2023-08-18 R36Max | clone | |  
+R36S-V12 2023-08-18 R36Max | clone | :white_check_mark: | :white_check_mark: |  
 R36S-V12 2023-08-18 Variant 1 Panel 3 A | clone | |  
 R36S-V12 2023-08-18 Variant 1 Panel 8 A | clone | |   
 R36S-V12 2023-08-18 Variant 2 Panel 1 | clone | |  
