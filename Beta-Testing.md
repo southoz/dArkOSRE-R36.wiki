@@ -38,6 +38,7 @@
   - R36S-V21 2024-12-18 2551
   - R36S-V21 2024-12-18 2552
 - R36 ultra Support (Wifi requires a new kernel to support RK915 Wireless).
+- R36 Max Support
 - Fix freej2me-plus thanks to steveme6.
 - Updated PortMaster Installer to April 26 version thanks to CodingFox007.
 - Add "Time Control" in R36 Control to Disable NTP / enable NTP and set the time manually for Pokémon games that need explicit time values. 
