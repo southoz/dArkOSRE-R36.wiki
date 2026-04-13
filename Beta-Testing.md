@@ -80,9 +80,9 @@ R36S-V12 2023-08-18 Variant 2 Panel 1 | clone | |  
 R36S-V12 2023-08-18 Variant 2 Panel 1 A | clone | |   
 R36S-V12 2023-08-18 Variant 3 Panel A | clone | :white_check_mark: | :white_check_mark: |
 R36S-V12 2023-08-18 Variant 3 Panel 3 | clone | |    
-R36S-V20 2025-05-18 2541 | clone | |   
-R36S-V20 2025-05-18 2548 | clone | |    
-R36S-V20 2025-05-18 2549 | clone | |   
+R36S-V20 2025-05-18 2541 | clone | :white_check_mark:| :white_check_mark: |  
+R36S-V20 2025-05-18 2548 | clone | :white_check_mark:| :white_check_mark: |   
+R36S-V20 2025-05-18 2549 | clone | :white_check_mark:| :white_check_mark: |  
 Y3506_V03_20241104 | soysauce | |    
 Y3506_v03_20241210 | soysauce | |    
 Y3506_V03_20250317 | soysauce | |   
