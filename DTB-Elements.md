@@ -1,6 +1,29 @@
+### The `charger` 
 
+### The `bat_low_gpio` 
 
-### Fixing the `otg_switch-supply` 
+**The `bat_low_gpio` property in this RK817 charger node (for RK3326-based devices) specifies the GPIO line that the RK817 PMIC uses to signal a **low-battery condition** to the SoC.**
+
+### Purpose
+- The RK817 PMIC monitors battery voltage internally.
+- When the voltage drops below a configured low-battery threshold (usually set via `bat-low-threshold` in the companion `rk817,battery` node, e.g. `<0x1e>` = 30 in some units), the PMIC asserts this GPIO.
+- This GPIO acts as a hardware interrupt/signal to the Linux kernel’s `rk817_charger` driver (in `drivers/power/supply/rk817_charger.c`).
+- The kernel then uses it to trigger low-battery events: on-screen warnings, notifications, power-saving actions, or a safe shutdown to protect the battery and prevent data loss/crashes.
+
+### How it’s defined
+The value `<0x66 0x0d 0x00>` follows the standard Rockchip GPIO binding format:
+- `0x66` → phandle to the GPIO controller (usually the SoC’s GPIO bank).
+- `0x0d` → pin number within that bank.
+- `0x00` → flags (active-high/low, etc.).
+
+It is wired (or configured via the PMIC) to the RK817’s low-battery output pin, similar to how `dc_det_gpio` detects DC/charger plug-in.
+
+### Where you’ll also see it
+In most RK3326 + RK817 device trees (e.g. R36S/RG351 handhelds, Quartz64, etc.), it appears either in the `charger` node (as in your snippet) or the `battery` sub-node under the RK817 PMIC. It works together with the OCV table (`ocv_table`) and other battery properties to give accurate fuel-gauge and low-battery behavior.
+
+In short: it’s the hardware low-battery alert pin — essential for proper battery management and user notifications on these devices. If it’s missing or points to the wrong pin, you often get incorrect battery reporting or no low-battery warnings.
+
+### The `otg_switch-supply` 
 
 #### What is `otg_switch-supply`?
 
