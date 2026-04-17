@@ -37,7 +37,7 @@
   - R36S-V21 2024-12-18 2550
   - R36S-V21 2024-12-18 2551
   - R36S-V21 2024-12-18 2552
-- R36 ultra Support (Wifi requires a new kernel to support RK915 Wireless).
+- R36 ultra Support (No LED Joystick Support).
 - R36 Max Support
 - Advanced Drastic 
   - Rescale Views for 720x720 and set Wallpaper to None (not scalled for 720x720) with R36 Control.
