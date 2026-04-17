@@ -47,6 +47,8 @@
 - Add "Time Control" in R36 Control to Disable NTP / enable NTP and set the time manually for Pokémon games that need explicit time values. 
 - Add PSX Pad Test in R36 Control to test buttons and joysticks.
 
+[Mega](https://mega.nz/file/t24RGRAJ#9wvGCBh4gEt02UvQSMRKoA4cW_5V7jsJpAmc4KkdkuI)
+
 - Headphone Detection and Speaker control
   - Some models hold the Speak Control through a dtb binding.
   - Removal of binding from dtb and passing GPIO control to r36_config and ogage to turn the speaker off and on.
@@ -96,4 +98,3 @@ Y3506_V04_20250529 2548 | soysauce | |  
 Y3506_V05_20251215 2551 | soysauce | :white_check_mark: | :white_check_mark: |
 Y3506_V05_20251215 2601 | soysauce | :white_check_mark: | :white_check_mark: |
 
-[Mega](https://mega.nz/file/UuYiiTAT#XMJxZtoHzdXEKm8mmRXhZsRfPuD0ACoybrhGQM7OXsU)
