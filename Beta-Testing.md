@@ -67,7 +67,7 @@ R36S-V21 2024-12-18 2550 | r36s | :white_check_mark: no change | :white_check_ma
 R36S-V21 2024-12-18 2551 | r36s | :white_check_mark: no change |  
 R36S-V21 2024-12-18 2552 | r36s | :white_check_mark: no change |  
 R36S-V22 2024-12-18 | r36s | :white_check_mark: no change |  
-R36S-V30 2025-11-18 | r36s | :white_check_mark: no change |  
+R36S-V30 2025-11-18 | r36s | :white_check_mark: no change | :white_check_mark: | 
 R36S-Y02 2024-12-18 | r36s | :white_check_mark: no change |  
 R36XX-V21 2024-12-18 | r36s | :white_check_mark: no change |  
 G80C-MB V1.1-20250319 Panel 8 | clone | :white_check_mark:| :white_check_mark: |
