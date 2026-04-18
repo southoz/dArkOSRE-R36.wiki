@@ -95,6 +95,7 @@ Y3506_V03_20250317 | soysauce | |   
 Y3506_V04_20250529 2533 | soysauce | |    
 Y3506_V04_20250529 2537 | soysauce | |    
 Y3506_V04_20250529 2548 | soysauce | |  
+Y3506_V04_20250529 2548 Panel 2| soysauce | | 
 Y3506_V05_20251215 2551 | soysauce | :white_check_mark: | :white_check_mark: |
 Y3506_V05_20251215 2601 | soysauce | :white_check_mark: | :white_check_mark: |
 
