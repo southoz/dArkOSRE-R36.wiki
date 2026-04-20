@@ -37,6 +37,7 @@
   - R36S-V21 2024-12-18 2550
   - R36S-V21 2024-12-18 2551
   - R36S-V21 2024-12-18 2552
+- R36 Plus batch 2551 support (batch 2515 and 2538 have battery issues).
 - R36 ultra Support (No LED Joystick Support).
 - R36 Max Support
 - Advanced Drastic 
