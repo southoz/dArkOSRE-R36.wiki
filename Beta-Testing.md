@@ -37,7 +37,7 @@
   - R36S-V21 2024-12-18 2550
   - R36S-V21 2024-12-18 2551
   - R36S-V21 2024-12-18 2552
-- R36 Plus batch 2551 support (batch 2515 and 2538 have battery issues).
+- R36 Plus batch 2551 support (batch 2515 and 2538 have battery and charging issues on the 2551 dtb files).
 - R36 ultra Support (No LED Joystick Support).
 - R36 Max Support
 - Advanced Drastic 
@@ -61,7 +61,7 @@ Motherboard ID (Variant/Panel) | Type | GPIO Spk/Hp | OTG Switcing |
 -- | -- | -- | --
 HL-R36H-V20 2024-05-18 | r36s | :white_check_mark: no change | :white_check_mark: |  
 HL-R36H-V21 2024-11-18 | r36s | :white_check_mark: no change | :white_check_mark: |  
-R36S Plus-V20 2025-03-18 | r36s | :white_check_mark: no change | :white_check_mark: | 
+R36S Plus-V20 2025-03-18 2551 | r36s | :white_check_mark: no change | :white_check_mark: | 
 R36S-V12 2023-08-18 Panel 0 | r36s | :white_check_mark: no change | :white_check_mark: |
 R36S-V12 2023-08-18 Panel 4 | r36s | :white_check_mark: no change |  
 R36S-V21 2024-12-18 2550 | r36s | :white_check_mark: no change | :white_check_mark: | 
