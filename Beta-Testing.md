@@ -29,7 +29,7 @@
 [Mega](https://mega.nz/file/Fy4kSbhB#BTlSMPuCpRlwTyWeTGRnsHPbWhUJxGfAbz_zWfG3X0k) [Google](https://drive.google.com/file/d/1kWyxIJlJNR_mN9i5IlXOFJkqVpvDhIum/view?usp=sharing)
 
 
-# dArkOSRE-R36 04262026
+# dArkOSRE-R36 04062026
 
 - Per Variant Kernel
 - Fixed 60Hz Screen Refresh
