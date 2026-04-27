@@ -29,7 +29,7 @@
 [Mega](https://mega.nz/file/Fy4kSbhB#BTlSMPuCpRlwTyWeTGRnsHPbWhUJxGfAbz_zWfG3X0k) [Google](https://drive.google.com/file/d/1kWyxIJlJNR_mN9i5IlXOFJkqVpvDhIum/view?usp=sharing)
 
 
-# dArkOSRE-R36 04062026
+# dArkOSRE-R36 04262026
 
 - Per Variant Kernel
 - Fixed 60Hz Screen Refresh
@@ -47,7 +47,7 @@
 - Add "Time Control" in R36 Control to Disable NTP / enable NTP and set the time manually for Pokémon games that need explicit time values. 
 - Add PSX Pad Test in R36 Control to test buttons and joysticks.
 
-[Mega](https://mega.nz/file/t24RGRAJ#9wvGCBh4gEt02UvQSMRKoA4cW_5V7jsJpAmc4KkdkuI)
+[Mega](https://mega.nz/file/YjYTQSYb#o6bIQWCN_NRtTsJzkt0PgHvLF23cLVtgcz2K27mvCzI)
 
 - Headphone Detection and Speaker control
   - Some models hold the Speak Control through a dtb binding.
